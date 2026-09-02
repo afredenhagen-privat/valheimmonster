@@ -9,7 +9,7 @@ export interface Kreatur {
   biome: string[]
   /** Character.Faction-Schluessel wie "ForestMonsters". */
   faction: string
-  typ: 'boss' | 'zaehmbar' | 'gegner'
+  typ: 'boss' | 'zaehmbar' | 'passiv' | 'gegner'
   health: number
   /** Laufgeschwindigkeit (m_runSpeed). */
   speed: number

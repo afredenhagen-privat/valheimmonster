@@ -26,6 +26,8 @@ export function GuessInput({ data, state, lang, disabled, onGuess }: Props) {
   const [aktiv, setAktiv] = useState(0)
   const [meldung, setMeldung] = useState<string | null>(null)
   const [fokus, setFokus] = useState(false)
+  // Wohin die Vorschlagsliste aufklappt und wie hoch sie werden darf.
+  const [klappe, setKlappe] = useState({ nachOben: false, maxHoehe: 288 })
   const inputRef = useRef<HTMLInputElement>(null)
   const listRef = useRef<HTMLUListElement>(null)
   const schliessTimer = useRef<ReturnType<typeof setTimeout> | null>(null)
@@ -44,6 +46,36 @@ export function GuessInput({ data, state, lang, disabled, onGuess }: Props) {
   }, [data, text, alphabetisch, state])
 
   useEffect(() => setAktiv(0), [text])
+
+  /*
+   * Sobald schon Tipps im Raster stehen, klappt die Liste nach oben auf: Nach
+   * unten wuerde sie genau die Zeilen ueberdecken, mit denen gerade gearbeitet
+   * wird. Sie faellt nur auf "nach unten" zurueck, wenn ueber dem Feld kaum
+   * Platz ist (Feld am oberen Rand), und wird auf den vorhandenen Platz
+   * begrenzt, damit sie nicht aus dem Fenster ragt.
+   */
+  useEffect(() => {
+    const messen = () => {
+      const box = inputRef.current?.getBoundingClientRect()
+      if (!box) return
+      const luft = 12
+      const platzUnten = window.innerHeight - box.bottom - luft
+      const platzOben = box.top - luft
+      const nachOben =
+        state.guesses.length > 0 ? platzOben > 160 : platzUnten < 260 && platzOben > platzUnten
+      setKlappe({
+        nachOben,
+        maxHoehe: Math.max(120, Math.min(288, nachOben ? platzOben : platzUnten)),
+      })
+    }
+    messen()
+    window.addEventListener('resize', messen)
+    window.addEventListener('scroll', messen, true)
+    return () => {
+      window.removeEventListener('resize', messen)
+      window.removeEventListener('scroll', messen, true)
+    }
+  }, [fokus, state.guesses.length])
 
   useEffect(() => {
     if (!meldung) return
@@ -155,7 +187,11 @@ export function GuessInput({ data, state, lang, disabled, onGuess }: Props) {
           // Verhindert, dass das Eingabefeld beim Klick auf einen Vorschlag
           // ueberhaupt den Fokus verliert.
           onMouseDown={(e) => e.preventDefault()}
-          className="absolute z-20 max-h-72 w-full overflow-y-auto border border-linie bg-kabinett shadow-2xl shadow-tinte"
+          style={{ maxHeight: klappe.maxHoehe }}
+          className={
+            'absolute z-20 w-full overflow-y-auto border border-linie bg-kabinett shadow-2xl shadow-tinte ' +
+            (klappe.nachOben ? 'bottom-full mb-1' : 'mt-1')
+          }
         >
           {vorschlaege.map((kreatur, i) => {
             const k = data.kreaturen[kreatur]

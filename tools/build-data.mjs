@@ -114,7 +114,9 @@ for (const datei of fs.readdirSync(quelle).sort()) {
     name,
     biome: [...biome].sort(),
     faction: mt.faction,
-    typ: mt.boss ? 'boss' : mt.zaehmbar ? 'zaehmbar' : 'gegner',
+    // Wer keinen einzigen Angriff mitbringt (Hirsch, Hase), ist passiv:
+    // das Spiel kennt keine Flucht-Flagge, aber Wehrlosigkeit steht in den Daten.
+    typ: mt.boss ? 'boss' : mt.zaehmbar ? 'zaehmbar' : angriffe.length === 0 ? 'passiv' : 'gegner',
     health: char.m_health,
     speed: (j.bewegung ?? {}).runSpeed ?? 0,
     weaknesses: j.schwaechen ?? [],

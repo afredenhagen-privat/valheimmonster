@@ -67,6 +67,7 @@ const STRINGS = {
 
     typBoss: 'Boss',
     typZaehmbar: 'Zähmbar',
+    typPassiv: 'Passiv',
     typGegner: 'Gegner',
   },
   en: {
@@ -131,6 +132,7 @@ const STRINGS = {
 
     typBoss: 'Boss',
     typZaehmbar: 'Tameable',
+    typPassiv: 'Passive',
     typGegner: 'Hostile',
   },
 } as const
@@ -212,6 +214,15 @@ export function angriffName(lang: Lang, key: string): string {
   return ANGRIFFE[key as keyof typeof ANGRIFFE]?.[lang] ?? key
 }
 
-export function typName(lang: Lang, typ: 'boss' | 'zaehmbar' | 'gegner'): string {
-  return t(lang, typ === 'boss' ? 'typBoss' : typ === 'zaehmbar' ? 'typZaehmbar' : 'typGegner')
+export function typName(lang: Lang, typ: 'boss' | 'zaehmbar' | 'passiv' | 'gegner'): string {
+  return t(
+    lang,
+    typ === 'boss'
+      ? 'typBoss'
+      : typ === 'zaehmbar'
+        ? 'typZaehmbar'
+        : typ === 'passiv'
+          ? 'typPassiv'
+          : 'typGegner',
+  )
 }

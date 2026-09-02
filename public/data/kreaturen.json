@@ -441,7 +441,7 @@
     "Meadows"
    ],
    "faction": "ForestMonsters",
-   "typ": "gegner",
+   "typ": "passiv",
    "health": 10,
    "speed": 7,
    "weaknesses": [],
@@ -957,7 +957,7 @@
     "Mistlands"
    ],
    "faction": "AnimalsVeg",
-   "typ": "gegner",
+   "typ": "passiv",
    "health": 10,
    "speed": 7,
    "weaknesses": [],

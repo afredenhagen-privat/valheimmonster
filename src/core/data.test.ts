@@ -33,7 +33,7 @@ describe('kreaturen.json', () => {
       for (const b of k.biome) expect(BIOME.has(b), k.id + ': ' + b).toBe(true)
       for (const a of k.attacks) expect(ANGRIFFE.has(a), k.id + ': ' + a).toBe(true)
       expect(k.faction, k.id).toBeTruthy()
-      expect(['boss', 'zaehmbar', 'gegner']).toContain(k.typ)
+      expect(['boss', 'zaehmbar', 'passiv', 'gegner']).toContain(k.typ)
       expect(k.health, k.id).toBeGreaterThan(0)
       expect(k.speed, k.id).toBeGreaterThanOrEqual(0)
     }
@@ -59,5 +59,10 @@ describe('kreaturen.json', () => {
     const bonemass = daten.kreaturen.find((k) => k.id === 'Bonemass')!
     expect(bonemass.typ).toBe('boss')
     expect(bonemass.health).toBe(5000)
+
+    // Passiv heisst: kein einziger Angriff in den Gamefiles.
+    const hirsch = daten.kreaturen.find((k) => k.id === 'Deer')!
+    expect(hirsch.typ).toBe('passiv')
+    expect(hirsch.attacks).toEqual([])
   })
 })
