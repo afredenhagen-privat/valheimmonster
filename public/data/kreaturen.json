@@ -1,0 +1,1518 @@
+{
+ "meta": {
+  "builtAt": "2026-09-02",
+  "anzahl": 61
+ },
+ "kreaturen": [
+  {
+   "id": "Abomination",
+   "name": {
+    "en": "Abomination",
+    "de": "Monstrosität"
+   },
+   "biome": [
+    "Swamp"
+   ],
+   "faction": "Undead",
+   "typ": "gegner",
+   "health": 800,
+   "speed": 5,
+   "weaknesses": [
+    "fire"
+   ],
+   "attacks": [
+    "flaeche",
+    "nahkampf"
+   ],
+   "drops": [
+    "TrophyAbomination",
+    "Root",
+    "Guck"
+   ]
+  },
+  {
+   "id": "Asksvin",
+   "name": {
+    "en": "Asksvin",
+    "de": "Asksvin"
+   },
+   "biome": [
+    "AshLands"
+   ],
+   "faction": "Demon",
+   "typ": "zaehmbar",
+   "health": 800,
+   "speed": 9,
+   "weaknesses": [],
+   "attacks": [
+    "nahkampf"
+   ],
+   "drops": [
+    "TrophyAsksvin",
+    "AskBladder",
+    "AskHide",
+    "AsksvinMeat"
+   ]
+  },
+  {
+   "id": "Bat",
+   "name": {
+    "en": "Bat",
+    "de": "Fledermaus"
+   },
+   "biome": [
+    "Mountain"
+   ],
+   "faction": "MountainMonsters",
+   "typ": "gegner",
+   "health": 10,
+   "speed": 5,
+   "weaknesses": [
+    "fire",
+    "spirit"
+   ],
+   "attacks": [
+    "nahkampf"
+   ],
+   "drops": [
+    "LeatherScraps"
+   ]
+  },
+  {
+   "id": "Bjorn",
+   "name": {
+    "en": "Bear",
+    "de": "Bär"
+   },
+   "biome": [
+    "BlackForest"
+   ],
+   "faction": "ForestMonsters",
+   "typ": "gegner",
+   "health": 800,
+   "speed": 7,
+   "weaknesses": [
+    "fire"
+   ],
+   "attacks": [
+    "flaeche",
+    "nahkampf"
+   ],
+   "drops": [
+    "BjornPaw",
+    "BjornMeat",
+    "BjornHide",
+    "TrophyBjorn"
+   ]
+  },
+  {
+   "id": "Blob",
+   "name": {
+    "en": "Blob",
+    "de": "Schleimling"
+   },
+   "biome": [
+    "Swamp"
+   ],
+   "faction": "Undead",
+   "typ": "gegner",
+   "health": 50,
+   "speed": 2,
+   "weaknesses": [
+    "blunt",
+    "frost",
+    "lightning"
+   ],
+   "attacks": [
+    "flaeche"
+   ],
+   "drops": [
+    "TrophyBlob",
+    "Ooze"
+   ]
+  },
+  {
+   "id": "BlobElite",
+   "name": {
+    "en": "Oozer",
+    "de": "Schleimmasse"
+   },
+   "biome": [
+    "Swamp"
+   ],
+   "faction": "Undead",
+   "typ": "gegner",
+   "health": 150,
+   "speed": 2,
+   "weaknesses": [
+    "blunt",
+    "frost",
+    "lightning"
+   ],
+   "attacks": [
+    "flaeche"
+   ],
+   "drops": [
+    "Ooze",
+    "IronScrap",
+    "TrophyBlob",
+    "Blob"
+   ]
+  },
+  {
+   "id": "BlobFrost",
+   "name": {
+    "en": "Frost Blob",
+    "de": "Frostklumpen"
+   },
+   "biome": [
+    "Mountain"
+   ],
+   "faction": "MountainMonsters",
+   "typ": "gegner",
+   "health": 50,
+   "speed": 2,
+   "weaknesses": [
+    "blunt",
+    "fire",
+    "lightning"
+   ],
+   "attacks": [
+    "flaeche"
+   ],
+   "drops": [
+    "Crystal"
+   ]
+  },
+  {
+   "id": "BlobLava",
+   "name": {
+    "en": "Lava Blob",
+    "de": "Lavaklumpen"
+   },
+   "biome": [
+    "AshLands"
+   ],
+   "faction": "Demon",
+   "typ": "gegner",
+   "health": 300,
+   "speed": 2,
+   "weaknesses": [
+    "blunt",
+    "frost",
+    "lightning"
+   ],
+   "attacks": [
+    "flaeche"
+   ],
+   "drops": [
+    "ProustitePowder",
+    "SulfurStone"
+   ]
+  },
+  {
+   "id": "BlobTar",
+   "name": {
+    "en": "Growth",
+    "de": "Plagewuchs"
+   },
+   "biome": [
+    "Plains"
+   ],
+   "faction": "Undead",
+   "typ": "gegner",
+   "health": 100,
+   "speed": 3,
+   "weaknesses": [
+    "blunt",
+    "fire"
+   ],
+   "attacks": [
+    "fernkampf"
+   ],
+   "drops": [
+    "TrophyGrowth",
+    "Tar"
+   ]
+  },
+  {
+   "id": "Boar",
+   "name": {
+    "en": "Boar",
+    "de": "Wildschwein"
+   },
+   "biome": [
+    "Meadows"
+   ],
+   "faction": "ForestMonsters",
+   "typ": "zaehmbar",
+   "health": 10,
+   "speed": 8,
+   "weaknesses": [],
+   "attacks": [
+    "nahkampf"
+   ],
+   "drops": [
+    "RawMeat",
+    "LeatherScraps",
+    "TrophyBoar"
+   ]
+  },
+  {
+   "id": "Bonemass",
+   "name": {
+    "en": "Bonemass",
+    "de": "Knochenwanst"
+   },
+   "biome": [
+    "Swamp"
+   ],
+   "faction": "Boss",
+   "typ": "boss",
+   "health": 5000,
+   "speed": 4,
+   "weaknesses": [
+    "blunt",
+    "frost"
+   ],
+   "attacks": [
+    "fernkampf",
+    "nahkampf"
+   ],
+   "drops": [
+    "TrophyBonemass",
+    "Wishbone"
+   ]
+  },
+  {
+   "id": "BonemawSerpent",
+   "name": {
+    "en": "Bonemaw",
+    "de": "Knochenschlund"
+   },
+   "biome": [
+    "AshLands"
+   ],
+   "faction": "Demon",
+   "typ": "gegner",
+   "health": 1100,
+   "speed": 8,
+   "weaknesses": [
+    "frost"
+   ],
+   "attacks": [
+    "fernkampf",
+    "nahkampf"
+   ],
+   "drops": [
+    "TrophyBonemawSerpent",
+    "BoneMawSerpentMeat",
+    "BonemawSerpentTooth"
+   ]
+  },
+  {
+   "id": "Charred_Archer",
+   "name": {
+    "en": "Charred Marksman",
+    "de": "Verkohlter Scharfschütze"
+   },
+   "biome": [
+    "AshLands"
+   ],
+   "faction": "Demon",
+   "typ": "gegner",
+   "health": 200,
+   "speed": 4,
+   "weaknesses": [
+    "spirit"
+   ],
+   "attacks": [
+    "fernkampf",
+    "nahkampf"
+   ],
+   "drops": [
+    "CharredBone",
+    "TrophyCharredArcher"
+   ]
+  },
+  {
+   "id": "Charred_Mage",
+   "name": {
+    "en": "Charred Warlock",
+    "de": "Verkohlter Hexer"
+   },
+   "biome": [
+    "AshLands"
+   ],
+   "faction": "Demon",
+   "typ": "gegner",
+   "health": 600,
+   "speed": 4,
+   "weaknesses": [
+    "spirit"
+   ],
+   "attacks": [
+    "fernkampf",
+    "nahkampf"
+   ],
+   "drops": [
+    "CharredBone",
+    "TrophyCharredMage"
+   ]
+  },
+  {
+   "id": "Charred_Melee",
+   "name": {
+    "en": "Charred Warrior",
+    "de": "Verkohlter Krieger"
+   },
+   "biome": [
+    "AshLands"
+   ],
+   "faction": "Demon",
+   "typ": "gegner",
+   "health": 600,
+   "speed": 4,
+   "weaknesses": [
+    "spirit"
+   ],
+   "attacks": [
+    "nahkampf"
+   ],
+   "drops": [
+    "CharredBone",
+    "TrophyCharredMelee"
+   ]
+  },
+  {
+   "id": "Charred_Twitcher",
+   "name": {
+    "en": "Charred Twitcher",
+    "de": "Verkohlter Zuckender"
+   },
+   "biome": [
+    "AshLands"
+   ],
+   "faction": "Demon",
+   "typ": "gegner",
+   "health": 220,
+   "speed": 6,
+   "weaknesses": [
+    "spirit"
+   ],
+   "attacks": [
+    "fernkampf",
+    "nahkampf"
+   ],
+   "drops": [
+    "CharredBone"
+   ]
+  },
+  {
+   "id": "Deathsquito",
+   "name": {
+    "en": "Deathsquito",
+    "de": "Todeskito"
+   },
+   "biome": [
+    "Plains"
+   ],
+   "faction": "PlainsMonsters",
+   "typ": "gegner",
+   "health": 10,
+   "speed": 5,
+   "weaknesses": [],
+   "attacks": [
+    "nahkampf"
+   ],
+   "drops": [
+    "Needle",
+    "TrophyDeathsquito"
+   ]
+  },
+  {
+   "id": "Deer",
+   "name": {
+    "en": "Deer",
+    "de": "Hirsch"
+   },
+   "biome": [
+    "BlackForest",
+    "Meadows"
+   ],
+   "faction": "ForestMonsters",
+   "typ": "gegner",
+   "health": 10,
+   "speed": 7,
+   "weaknesses": [],
+   "attacks": [],
+   "drops": [
+    "DeerMeat",
+    "DeerHide",
+    "TrophyDeer"
+   ]
+  },
+  {
+   "id": "Dragon",
+   "name": {
+    "en": "Moder",
+    "de": "Moder"
+   },
+   "biome": [
+    "Mountain"
+   ],
+   "faction": "Boss",
+   "typ": "boss",
+   "health": 7500,
+   "speed": 6,
+   "weaknesses": [
+    "fire"
+   ],
+   "attacks": [
+    "fernkampf",
+    "nahkampf"
+   ],
+   "drops": [
+    "TrophyDragonQueen",
+    "DragonTear"
+   ]
+  },
+  {
+   "id": "Draugr",
+   "name": {
+    "en": "Draugr",
+    "de": "Draugr"
+   },
+   "biome": [
+    "Swamp"
+   ],
+   "faction": "Undead",
+   "typ": "gegner",
+   "health": 100,
+   "speed": 5,
+   "weaknesses": [],
+   "attacks": [
+    "fernkampf",
+    "nahkampf"
+   ],
+   "drops": [
+    "Entrails",
+    "TrophyDraugr"
+   ]
+  },
+  {
+   "id": "Draugr_Elite",
+   "name": {
+    "en": "Draugr Elite",
+    "de": "Elite Draugr"
+   },
+   "biome": [
+    "Swamp"
+   ],
+   "faction": "Undead",
+   "typ": "gegner",
+   "health": 200,
+   "speed": 6,
+   "weaknesses": [],
+   "attacks": [
+    "nahkampf"
+   ],
+   "drops": [
+    "Entrails",
+    "TrophyDraugrElite"
+   ]
+  },
+  {
+   "id": "Dverger",
+   "name": {
+    "en": "Dvergr Rogue",
+    "de": "Dvergr-Schurke"
+   },
+   "biome": [
+    "Mistlands"
+   ],
+   "faction": "Dverger",
+   "typ": "gegner",
+   "health": 350,
+   "speed": 7,
+   "weaknesses": [],
+   "attacks": [
+    "fernkampf",
+    "nahkampf"
+   ],
+   "drops": [
+    "Softtissue",
+    "BlackMarble",
+    "Coins",
+    "TrophyDvergr"
+   ]
+  },
+  {
+   "id": "DvergerMage",
+   "name": {
+    "en": "Dvergr Mage",
+    "de": "Dvergr-Magier"
+   },
+   "biome": [
+    "Mistlands"
+   ],
+   "faction": "Dverger",
+   "typ": "gegner",
+   "health": 350,
+   "speed": 4,
+   "weaknesses": [],
+   "attacks": [
+    "fernkampf",
+    "nahkampf"
+   ],
+   "drops": [
+    "Softtissue",
+    "BlackMarble",
+    "Coins",
+    "TrophyDvergr"
+   ]
+  },
+  {
+   "id": "Eikthyr",
+   "name": {
+    "en": "Eikthyr",
+    "de": "Eikthyr"
+   },
+   "biome": [
+    "Meadows"
+   ],
+   "faction": "Boss",
+   "typ": "boss",
+   "health": 500,
+   "speed": 8,
+   "weaknesses": [],
+   "attacks": [
+    "flaeche",
+    "nahkampf"
+   ],
+   "drops": [
+    "TrophyEikthyr",
+    "HardAntler"
+   ]
+  },
+  {
+   "id": "Fader",
+   "name": {
+    "en": "Fader",
+    "de": "Fader"
+   },
+   "biome": [
+    "AshLands"
+   ],
+   "faction": "Boss",
+   "typ": "boss",
+   "health": 25000,
+   "speed": 8,
+   "weaknesses": [],
+   "attacks": [
+    "fernkampf",
+    "flaeche",
+    "nahkampf"
+   ],
+   "drops": [
+    "TrophyFader",
+    "FaderDrop"
+   ]
+  },
+  {
+   "id": "FallenValkyrie",
+   "name": {
+    "en": "Fallen Valkyrie",
+    "de": "Gefallene Walküre"
+   },
+   "biome": [
+    "AshLands"
+   ],
+   "faction": "Demon",
+   "typ": "gegner",
+   "health": 1500,
+   "speed": 20,
+   "weaknesses": [
+    "spirit"
+   ],
+   "attacks": [
+    "fernkampf",
+    "flaeche",
+    "nahkampf"
+   ],
+   "drops": [
+    "CelestialFeather",
+    "TrophyFallenValkyrie"
+   ]
+  },
+  {
+   "id": "Fenring",
+   "name": {
+    "en": "Fenring",
+    "de": "Fenring"
+   },
+   "biome": [
+    "Mountain"
+   ],
+   "faction": "MountainMonsters",
+   "typ": "gegner",
+   "health": 300,
+   "speed": 7,
+   "weaknesses": [
+    "fire"
+   ],
+   "attacks": [
+    "nahkampf"
+   ],
+   "drops": [
+    "WolfFang",
+    "TrophyFenring"
+   ]
+  },
+  {
+   "id": "Fenring_Cultist",
+   "name": {
+    "en": "Cultist",
+    "de": "Kultist"
+   },
+   "biome": [
+    "Mountain"
+   ],
+   "faction": "MountainMonsters",
+   "typ": "gegner",
+   "health": 200,
+   "speed": 5,
+   "weaknesses": [
+    "poison"
+   ],
+   "attacks": [
+    "fernkampf",
+    "nahkampf"
+   ],
+   "drops": [
+    "JuteRed",
+    "TrophyCultist"
+   ]
+  },
+  {
+   "id": "Ghost",
+   "name": {
+    "en": "Ghost",
+    "de": "Geist"
+   },
+   "biome": [
+    "BlackForest"
+   ],
+   "faction": "Undead",
+   "typ": "gegner",
+   "health": 60,
+   "speed": 4,
+   "weaknesses": [
+    "spirit"
+   ],
+   "attacks": [
+    "nahkampf"
+   ],
+   "drops": [
+    "Ectoplasm",
+    "TrophyGhost"
+   ]
+  },
+  {
+   "id": "Gjall",
+   "name": {
+    "en": "Gjall",
+    "de": "Gjall"
+   },
+   "biome": [
+    "Mistlands"
+   ],
+   "faction": "MistlandsMonsters",
+   "typ": "gegner",
+   "health": 1500,
+   "speed": 2,
+   "weaknesses": [],
+   "attacks": [
+    "fernkampf",
+    "flaeche"
+   ],
+   "drops": [
+    "Bilebag",
+    "TrophyGjall"
+   ]
+  },
+  {
+   "id": "Goblin",
+   "name": {
+    "en": "Fuling",
+    "de": "Fuling"
+   },
+   "biome": [
+    "Plains"
+   ],
+   "faction": "PlainsMonsters",
+   "typ": "gegner",
+   "health": 175,
+   "speed": 6,
+   "weaknesses": [],
+   "attacks": [
+    "fernkampf",
+    "nahkampf"
+   ],
+   "drops": [
+    "Coins",
+    "BlackMetalScrap",
+    "TrophyGoblin"
+   ]
+  },
+  {
+   "id": "GoblinBrute",
+   "name": {
+    "en": "Fuling Berserker",
+    "de": "Fuling Berserker"
+   },
+   "biome": [
+    "Plains"
+   ],
+   "faction": "PlainsMonsters",
+   "typ": "gegner",
+   "health": 800,
+   "speed": 5,
+   "weaknesses": [],
+   "attacks": [
+    "nahkampf"
+   ],
+   "drops": [
+    "Coins",
+    "BlackMetalScrap",
+    "GoblinTotem",
+    "TrophyGoblinBrute"
+   ]
+  },
+  {
+   "id": "GoblinKing",
+   "name": {
+    "en": "Yagluth",
+    "de": "Yagluth"
+   },
+   "biome": [
+    "Plains"
+   ],
+   "faction": "Boss",
+   "typ": "boss",
+   "health": 10000,
+   "speed": 4,
+   "weaknesses": [],
+   "attacks": [
+    "fernkampf",
+    "flaeche"
+   ],
+   "drops": [
+    "TrophyGoblinKing",
+    "YagluthDrop"
+   ]
+  },
+  {
+   "id": "GoblinShaman",
+   "name": {
+    "en": "Fuling Shaman",
+    "de": "Fuling Schamane"
+   },
+   "biome": [
+    "Plains"
+   ],
+   "faction": "PlainsMonsters",
+   "typ": "gegner",
+   "health": 100,
+   "speed": 2,
+   "weaknesses": [],
+   "attacks": [
+    "fernkampf",
+    "nahkampf"
+   ],
+   "drops": [
+    "Coins",
+    "BlackMetalScrap",
+    "Pukeberries",
+    "TrophyGoblinShaman"
+   ]
+  },
+  {
+   "id": "Greydwarf",
+   "name": {
+    "en": "Greydwarf",
+    "de": "Grauzwerg"
+   },
+   "biome": [
+    "BlackForest",
+    "Meadows"
+   ],
+   "faction": "ForestMonsters",
+   "typ": "gegner",
+   "health": 40,
+   "speed": 6,
+   "weaknesses": [
+    "fire"
+   ],
+   "attacks": [
+    "fernkampf",
+    "nahkampf"
+   ],
+   "drops": [
+    "GreydwarfEye",
+    "Stone",
+    "Wood",
+    "Resin",
+    "TrophyGreydwarf"
+   ]
+  },
+  {
+   "id": "Greydwarf_Elite",
+   "name": {
+    "en": "Greydwarf Brute",
+    "de": "Grauzwergen Berserker"
+   },
+   "biome": [
+    "BlackForest",
+    "Meadows"
+   ],
+   "faction": "ForestMonsters",
+   "typ": "gegner",
+   "health": 150,
+   "speed": 5,
+   "weaknesses": [
+    "fire"
+   ],
+   "attacks": [
+    "nahkampf"
+   ],
+   "drops": [
+    "GreydwarfEye",
+    "Stone",
+    "Wood",
+    "Dandelion",
+    "AncientSeed",
+    "TrophyGreydwarfBrute"
+   ]
+  },
+  {
+   "id": "Greydwarf_Shaman",
+   "name": {
+    "en": "Greydwarf Shaman",
+    "de": "Grauzwergen Schamane"
+   },
+   "biome": [
+    "BlackForest",
+    "Meadows"
+   ],
+   "faction": "ForestMonsters",
+   "typ": "gegner",
+   "health": 60,
+   "speed": 4,
+   "weaknesses": [
+    "fire"
+   ],
+   "attacks": [
+    "fernkampf",
+    "nahkampf"
+   ],
+   "drops": [
+    "GreydwarfEye",
+    "Wood",
+    "Resin",
+    "TrophyGreydwarfShaman",
+    "Pukeberries"
+   ]
+  },
+  {
+   "id": "Greyling",
+   "name": {
+    "en": "Greyling",
+    "de": "Gräuling"
+   },
+   "biome": [
+    "Meadows"
+   ],
+   "faction": "ForestMonsters",
+   "typ": "gegner",
+   "health": 20,
+   "speed": 4,
+   "weaknesses": [
+    "fire"
+   ],
+   "attacks": [
+    "nahkampf"
+   ],
+   "drops": [
+    "Resin"
+   ]
+  },
+  {
+   "id": "Hare",
+   "name": {
+    "en": "Hare",
+    "de": "Hase"
+   },
+   "biome": [
+    "Mistlands"
+   ],
+   "faction": "AnimalsVeg",
+   "typ": "gegner",
+   "health": 10,
+   "speed": 7,
+   "weaknesses": [],
+   "attacks": [],
+   "drops": [
+    "HareMeat",
+    "ScaleHide",
+    "TrophyHare"
+   ]
+  },
+  {
+   "id": "Hatchling",
+   "name": {
+    "en": "Drake",
+    "de": "Drache"
+   },
+   "biome": [
+    "Mountain"
+   ],
+   "faction": "MountainMonsters",
+   "typ": "gegner",
+   "health": 100,
+   "speed": 3,
+   "weaknesses": [
+    "fire"
+   ],
+   "attacks": [
+    "fernkampf"
+   ],
+   "drops": [
+    "TrophyHatchling",
+    "FreezeGland"
+   ]
+  },
+  {
+   "id": "Leech",
+   "name": {
+    "en": "Leech",
+    "de": "Schlundegel"
+   },
+   "biome": [
+    "Swamp"
+   ],
+   "faction": "Undead",
+   "typ": "gegner",
+   "health": 60,
+   "speed": 2,
+   "weaknesses": [],
+   "attacks": [
+    "nahkampf"
+   ],
+   "drops": [
+    "TrophyLeech",
+    "Bloodbag"
+   ]
+  },
+  {
+   "id": "Lox",
+   "name": {
+    "en": "Lox",
+    "de": "Lox"
+   },
+   "biome": [
+    "Plains"
+   ],
+   "faction": "PlainsMonsters",
+   "typ": "zaehmbar",
+   "health": 1000,
+   "speed": 7,
+   "weaknesses": [
+    "fire"
+   ],
+   "attacks": [
+    "flaeche",
+    "nahkampf"
+   ],
+   "drops": [
+    "LoxMeat",
+    "TrophyLox",
+    "LoxPelt"
+   ]
+  },
+  {
+   "id": "Morgen",
+   "name": {
+    "en": "Morgen",
+    "de": "Morgen"
+   },
+   "biome": [
+    "AshLands"
+   ],
+   "faction": "Demon",
+   "typ": "gegner",
+   "health": 1600,
+   "speed": 8.600000381469727,
+   "weaknesses": [
+    "lightning"
+   ],
+   "attacks": [
+    "flaeche",
+    "nahkampf"
+   ],
+   "drops": [
+    "MorgenSinew",
+    "MorgenHeart",
+    "TrophyMorgen"
+   ]
+  },
+  {
+   "id": "Neck",
+   "name": {
+    "en": "Neck",
+    "de": "Nixe"
+   },
+   "biome": [
+    "Meadows"
+   ],
+   "faction": "ForestMonsters",
+   "typ": "gegner",
+   "health": 5,
+   "speed": 5,
+   "weaknesses": [
+    "fire"
+   ],
+   "attacks": [
+    "nahkampf"
+   ],
+   "drops": [
+    "NeckTail",
+    "TrophyNeck"
+   ]
+  },
+  {
+   "id": "Seeker",
+   "name": {
+    "en": "Seeker",
+    "de": "Sucher"
+   },
+   "biome": [
+    "Mistlands"
+   ],
+   "faction": "MistlandsMonsters",
+   "typ": "gegner",
+   "health": 200,
+   "speed": 6,
+   "weaknesses": [],
+   "attacks": [
+    "nahkampf"
+   ],
+   "drops": [
+    "BugMeat",
+    "Carapace",
+    "TrophySeeker"
+   ]
+  },
+  {
+   "id": "SeekerBrood",
+   "name": {
+    "en": "Seeker Brood",
+    "de": "Sucherbrut"
+   },
+   "biome": [
+    "Mistlands"
+   ],
+   "faction": "MistlandsMonsters",
+   "typ": "gegner",
+   "health": 20,
+   "speed": 3,
+   "weaknesses": [],
+   "attacks": [
+    "nahkampf"
+   ],
+   "drops": [
+    "RoyalJelly"
+   ]
+  },
+  {
+   "id": "SeekerBrute",
+   "name": {
+    "en": "Seeker Soldier",
+    "de": "Suchersoldat"
+   },
+   "biome": [
+    "Mistlands"
+   ],
+   "faction": "MistlandsMonsters",
+   "typ": "gegner",
+   "health": 1500,
+   "speed": 6,
+   "weaknesses": [],
+   "attacks": [
+    "flaeche",
+    "nahkampf"
+   ],
+   "drops": [
+    "BugMeat",
+    "Carapace",
+    "TrophySeekerBrute",
+    "Mandible"
+   ]
+  },
+  {
+   "id": "SeekerQueen",
+   "name": {
+    "en": "The Queen",
+    "de": "Die Königin"
+   },
+   "biome": [
+    "Mistlands"
+   ],
+   "faction": "Boss",
+   "typ": "boss",
+   "health": 12500,
+   "speed": 8,
+   "weaknesses": [],
+   "attacks": [
+    "fernkampf",
+    "flaeche",
+    "nahkampf"
+   ],
+   "drops": [
+    "TrophySeekerQueen",
+    "QueenDrop"
+   ]
+  },
+  {
+   "id": "Serpent",
+   "name": {
+    "en": "Serpent",
+    "de": "Seeschlange"
+   },
+   "biome": [
+    "Ocean"
+   ],
+   "faction": "SeaMonsters",
+   "typ": "gegner",
+   "health": 400,
+   "speed": 4,
+   "weaknesses": [
+    "frost"
+   ],
+   "attacks": [
+    "nahkampf"
+   ],
+   "drops": [
+    "TrophySerpent",
+    "SerpentMeat",
+    "SerpentScale"
+   ]
+  },
+  {
+   "id": "Skeleton",
+   "name": {
+    "en": "Skeleton",
+    "de": "Skelett"
+   },
+   "biome": [
+    "BlackForest",
+    "Swamp"
+   ],
+   "faction": "Undead",
+   "typ": "gegner",
+   "health": 40,
+   "speed": 4,
+   "weaknesses": [
+    "blunt",
+    "fire"
+   ],
+   "attacks": [
+    "fernkampf",
+    "nahkampf"
+   ],
+   "drops": [
+    "TrophySkeleton",
+    "BoneFragments"
+   ]
+  },
+  {
+   "id": "Skeleton_Poison",
+   "name": {
+    "en": "Rancid Remains",
+    "de": "Ranzige Überreste"
+   },
+   "biome": [
+    "Swamp"
+   ],
+   "faction": "Undead",
+   "typ": "gegner",
+   "health": 100,
+   "speed": 4,
+   "weaknesses": [
+    "blunt",
+    "fire"
+   ],
+   "attacks": [
+    "nahkampf"
+   ],
+   "drops": [
+    "TrophySkeletonPoison",
+    "BoneFragments"
+   ]
+  },
+  {
+   "id": "StoneGolem",
+   "name": {
+    "en": "Stone Golem",
+    "de": "Steingolem"
+   },
+   "biome": [
+    "Mountain"
+   ],
+   "faction": "ForestMonsters",
+   "typ": "gegner",
+   "health": 800,
+   "speed": 4,
+   "weaknesses": [
+    "pickaxe"
+   ],
+   "attacks": [
+    "nahkampf"
+   ],
+   "drops": [
+    "TrophySGolem",
+    "Stone",
+    "Crystal"
+   ]
+  },
+  {
+   "id": "Surtling",
+   "name": {
+    "en": "Surtling",
+    "de": "Surtling"
+   },
+   "biome": [
+    "AshLands",
+    "Swamp"
+   ],
+   "faction": "Demon",
+   "typ": "gegner",
+   "health": 20,
+   "speed": 6,
+   "weaknesses": [
+    "frost"
+   ],
+   "attacks": [
+    "fernkampf"
+   ],
+   "drops": [
+    "Coal",
+    "SurtlingCore",
+    "TrophySurtling"
+   ]
+  },
+  {
+   "id": "Tick",
+   "name": {
+    "en": "Tick",
+    "de": "Zecke"
+   },
+   "biome": [
+    "Mistlands"
+   ],
+   "faction": "MistlandsMonsters",
+   "typ": "gegner",
+   "health": 50,
+   "speed": 8,
+   "weaknesses": [
+    "pierce"
+   ],
+   "attacks": [
+    "nahkampf"
+   ],
+   "drops": [
+    "GiantBloodSack",
+    "TrophyTick"
+   ]
+  },
+  {
+   "id": "Troll",
+   "name": {
+    "en": "Troll",
+    "de": "Troll"
+   },
+   "biome": [
+    "BlackForest"
+   ],
+   "faction": "ForestMonsters",
+   "typ": "gegner",
+   "health": 600,
+   "speed": 6,
+   "weaknesses": [
+    "pierce"
+   ],
+   "attacks": [
+    "fernkampf",
+    "nahkampf"
+   ],
+   "drops": [
+    "Coins",
+    "TrophyFrostTroll",
+    "TrollHide"
+   ]
+  },
+  {
+   "id": "Ulv",
+   "name": {
+    "en": "Ulv",
+    "de": "Ulv"
+   },
+   "biome": [
+    "Mountain"
+   ],
+   "faction": "MountainMonsters",
+   "typ": "gegner",
+   "health": 50,
+   "speed": 8,
+   "weaknesses": [
+    "poison"
+   ],
+   "attacks": [
+    "nahkampf"
+   ],
+   "drops": [
+    "WolfFang",
+    "TrophyUlv"
+   ]
+  },
+  {
+   "id": "Unbjorn",
+   "name": {
+    "en": "Vile",
+    "de": "Aasbär"
+   },
+   "biome": [
+    "Plains"
+   ],
+   "faction": "PlainsMonsters",
+   "typ": "gegner",
+   "health": 1200,
+   "speed": 7,
+   "weaknesses": [
+    "fire",
+    "spirit"
+   ],
+   "attacks": [
+    "flaeche",
+    "nahkampf"
+   ],
+   "drops": [
+    "TrophyBjornUndead",
+    "BjornMeat",
+    "RottenMeat",
+    "UndeadBjornRibcage",
+    "BjornHide"
+   ]
+  },
+  {
+   "id": "Volture",
+   "name": {
+    "en": "Volture",
+    "de": "Vulkangeier"
+   },
+   "biome": [
+    "AshLands"
+   ],
+   "faction": "Demon",
+   "typ": "gegner",
+   "health": 200,
+   "speed": 3,
+   "weaknesses": [
+    "frost"
+   ],
+   "attacks": [
+    "nahkampf"
+   ],
+   "drops": [
+    "TrophyVolture",
+    "VoltureMeat",
+    "Feathers",
+    "VoltureEgg"
+   ]
+  },
+  {
+   "id": "Wolf",
+   "name": {
+    "en": "Wolf",
+    "de": "Wolf"
+   },
+   "biome": [
+    "Mountain"
+   ],
+   "faction": "MountainMonsters",
+   "typ": "zaehmbar",
+   "health": 80,
+   "speed": 8,
+   "weaknesses": [],
+   "attacks": [
+    "nahkampf"
+   ],
+   "drops": [
+    "TrophyWolf",
+    "WolfMeat",
+    "WolfPelt",
+    "WolfFang"
+   ]
+  },
+  {
+   "id": "Wraith",
+   "name": {
+    "en": "Wraith",
+    "de": "Zorngeist"
+   },
+   "biome": [
+    "Swamp"
+   ],
+   "faction": "Undead",
+   "typ": "gegner",
+   "health": 100,
+   "speed": 5,
+   "weaknesses": [
+    "fire",
+    "spirit"
+   ],
+   "attacks": [
+    "nahkampf"
+   ],
+   "drops": [
+    "TrophyWraith",
+    "Chain"
+   ]
+  },
+  {
+   "id": "gd_king",
+   "name": {
+    "en": "The Elder",
+    "de": "Der Uralte"
+   },
+   "biome": [
+    "BlackForest"
+   ],
+   "faction": "Boss",
+   "typ": "boss",
+   "health": 2500,
+   "speed": 6,
+   "weaknesses": [
+    "fire"
+   ],
+   "attacks": [
+    "fernkampf",
+    "flaeche"
+   ],
+   "drops": [
+    "TrophyTheElder",
+    "CryptKey"
+   ]
+  }
+ ]
+}
