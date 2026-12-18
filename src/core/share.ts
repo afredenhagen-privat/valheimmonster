@@ -1,4 +1,4 @@
-import { KATEGORIEN, wertungVon, type Wertung } from './compare.ts'
+import type { Wertung } from './compare.ts'
 import type { GameState } from './game.ts'
 import type { Lang } from './types.ts'
 
@@ -15,21 +15,25 @@ const FELD: Record<Wertung, string> = {
 
 export interface ShareOptions {
   lang: Lang
+  /** Name des Spielmodus, wie er hinter dem Titel steht ("Items"). Fehlt er, bleibt nur der Titel. */
+  modus?: string
   /** Nummer des Tagesraetsels. Fehlt sie, wird sie weggelassen. */
   puzzle?: number
   url?: string
 }
 
 export function buildShareText(state: GameState, options: ShareOptions): string {
-  const { puzzle, url } = options
+  const { modus, puzzle, url } = options
 
-  const kopf = puzzle !== undefined ? 'Valheimmonster #' + puzzle : 'Valheimmonster'
+  let kopf = 'Valheimmonster'
+  if (modus) kopf += ' · ' + modus
+  if (puzzle !== undefined) kopf += ' #' + puzzle
   // Ohne Limit steht das Unendlichzeichen im Nenner, "3/Infinity" waere sonst
   // im geteilten Text gestanden.
   const nenner = Number.isFinite(state.maxGuesses) ? String(state.maxGuesses) : '∞'
   const ergebnis = (state.status === 'gewonnen' ? String(state.guesses.length) : 'X') + '/' + nenner
 
-  const zeilen = state.guesses.map((g) => KATEGORIEN.map((k) => FELD[wertungVon(g, k)]).join(''))
+  const zeilen = state.guesses.map((g) => g.felder.map((f) => FELD[f.wertung]).join(''))
   const teile = [kopf + '  ' + ergebnis, ...zeilen]
   if (url) teile.push(url)
   return teile.join('\n')

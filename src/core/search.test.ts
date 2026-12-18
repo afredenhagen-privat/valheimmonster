@@ -38,6 +38,11 @@ describe('buildSearch', () => {
     expect(index.search('greyd', 10)).toEqual([0, 1])
   })
 
+  it('der ganze Name steht vor Wortanfaengen', () => {
+    // "Troll" ist genau ein Name; "Bergtroll" enthaelt ihn nur.
+    expect(index.search('Troll', 10)[0]).toBe(2)
+  })
+
   it('Wortanfaenge stehen vor Treffern in der Mitte', () => {
     expect(index.search('schamane', 10)).toEqual([1])
     // "Troll" faengt mit troll an, "Bergtroll" enthaelt es nur.

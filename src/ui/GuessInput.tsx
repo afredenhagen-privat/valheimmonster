@@ -3,25 +3,27 @@ import { alreadyGuessed, type GameState } from '../core/game.ts'
 import { sortiertNachName } from '../core/search.ts'
 import type { Lang } from '../core/types.ts'
 import type { LoadedData } from '../data/load.ts'
-import { t } from '../i18n/strings.ts'
+import { t, type Key } from '../i18n/strings.ts'
 
 /**
  * Eingabefeld mit Autovervollständigung.
  *
  * Gesucht wird gleichzeitig im deutschen und englischen Namen, der Index ist
- * umlautunempfindlich. Bei leerer Eingabe stehen alle noch offenen Kreaturen
- * in der Liste — bei gut sechzig Namen ist Stöbern ein legitimer Spielzug.
+ * umlautunempfindlich. Bei leerer Eingabe stehen alle noch offenen Eintraege
+ * in der Liste — Stöbern ist ein legitimer Spielzug.
  */
 
 interface Props {
   data: LoadedData
   state: GameState
   lang: Lang
+  /** Platzhalter des Feldes, je Spielmodus anders. */
+  platzhalter: Key
   disabled?: boolean
-  onGuess: (kreatur: number) => void
+  onGuess: (eintrag: number) => void
 }
 
-export function GuessInput({ data, state, lang, disabled, onGuess }: Props) {
+export function GuessInput({ data, state, lang, platzhalter, disabled, onGuess }: Props) {
   const [text, setText] = useState('')
   const [aktiv, setAktiv] = useState(0)
   const [meldung, setMeldung] = useState<string | null>(null)
@@ -32,10 +34,10 @@ export function GuessInput({ data, state, lang, disabled, onGuess }: Props) {
   const listRef = useRef<HTMLUListElement>(null)
   const schliessTimer = useRef<ReturnType<typeof setTimeout> | null>(null)
 
-  const alphabetisch = useMemo(() => sortiertNachName(data.kreaturen, lang), [data, lang])
+  const alphabetisch = useMemo(() => sortiertNachName(data.eintraege, lang), [data, lang])
 
   /*
-   * Bereits geratene Kreaturen stehen nicht mehr in der Liste: anklicken laesst
+   * Bereits geratene Eintraege stehen nicht mehr in der Liste: anklicken laesst
    * sich ohnehin keine von ihnen, und im Raster darunter stehen sie schon.
    */
   const vorschlaege = useMemo(() => {
@@ -117,16 +119,16 @@ export function GuessInput({ data, state, lang, disabled, onGuess }: Props) {
     }, 150)
   }
 
-  function absenden(kreatur: number | undefined): void {
-    if (kreatur === undefined) {
+  function absenden(eintrag: number | undefined): void {
+    if (eintrag === undefined) {
       setMeldung(t(lang, 'nichtGefunden'))
       return
     }
-    if (alreadyGuessed(state, kreatur)) {
+    if (alreadyGuessed(state, eintrag)) {
       setMeldung(t(lang, 'schonGeraten'))
       return
     }
-    onGuess(kreatur)
+    onGuess(eintrag)
     setText('')
     inputRef.current?.focus()
   }
@@ -161,12 +163,12 @@ export function GuessInput({ data, state, lang, disabled, onGuess }: Props) {
           onKeyDown={beiTaste}
           onFocus={oeffnen}
           onBlur={spaeterSchliessen}
-          placeholder={t(lang, 'eingabe')}
+          placeholder={t(lang, platzhalter)}
           autoComplete="off"
           autoCorrect="off"
           autoCapitalize="off"
           spellCheck={false}
-          aria-label={t(lang, 'eingabe')}
+          aria-label={t(lang, platzhalter)}
           className="w-full border border-linie bg-kabinett px-4 py-3 font-tafel text-[15px] text-knochen placeholder-flechte/60 outline-none transition focus:border-nah disabled:opacity-50"
         />
         <button
@@ -193,15 +195,15 @@ export function GuessInput({ data, state, lang, disabled, onGuess }: Props) {
             (klappe.nachOben ? 'bottom-full mb-1' : 'mt-1')
           }
         >
-          {vorschlaege.map((kreatur, i) => {
-            const k = data.kreaturen[kreatur]
+          {vorschlaege.map((eintrag, i) => {
+            const k = data.eintraege[eintrag]
             const zweitname = k.name.de === k.name.en ? '' : k.name[lang === 'de' ? 'en' : 'de']
             return (
-              <li key={kreatur}>
+              <li key={eintrag}>
                 <button
                   type="button"
                   onMouseEnter={() => setAktiv(i)}
-                  onClick={() => absenden(kreatur)}
+                  onClick={() => absenden(eintrag)}
                   className={
                     'flex w-full items-baseline justify-between gap-3 border-l-2 px-4 py-2 text-left transition ' +
                     (i === aktiv ? 'border-l-nah bg-fach' : 'border-l-transparent')

@@ -1,9 +1,9 @@
 {
  "meta": {
-  "builtAt": "2026-09-02",
+  "builtAt": "2026-09-07",
   "anzahl": 61
  },
- "kreaturen": [
+ "eintraege": [
   {
    "id": "Abomination",
    "name": {
@@ -155,8 +155,7 @@
    "drops": [
     "Ooze",
     "IronScrap",
-    "TrophyBlob",
-    "Blob"
+    "TrophyBlob"
    ]
   },
   {
@@ -1514,5 +1513,519 @@
     "CryptKey"
    ]
   }
- ]
+ ],
+ "namen": {
+  "TrophyAbomination": {
+   "en": "Abomination Trophy",
+   "de": "Monstrosität-Trophäe"
+  },
+  "Root": {
+   "en": "Root",
+   "de": "Wurzel"
+  },
+  "Guck": {
+   "en": "Guck",
+   "de": "Glibber"
+  },
+  "TrophyAsksvin": {
+   "en": "Asksvin Trophy",
+   "de": "Asksvin-Trophäe"
+  },
+  "AskBladder": {
+   "en": "Asksvin Bladder",
+   "de": "Asksvin-Blase"
+  },
+  "AskHide": {
+   "en": "Asksvin Hide",
+   "de": "Asksvin-Haut"
+  },
+  "AsksvinMeat": {
+   "en": "Asksvin Tail",
+   "de": "Asksvin-Schweif"
+  },
+  "LeatherScraps": {
+   "en": "Leather Scraps",
+   "de": "Lederreste"
+  },
+  "BjornPaw": {
+   "en": "Bear Paw",
+   "de": "Bärentatze"
+  },
+  "BjornMeat": {
+   "en": "Bear Meat",
+   "de": "Bärenfleisch"
+  },
+  "BjornHide": {
+   "en": "Bear Hide",
+   "de": "Bärenfell"
+  },
+  "TrophyBjorn": {
+   "en": "Bear Trophy",
+   "de": "Bären-Trophäe"
+  },
+  "TrophyBlob": {
+   "en": "Blob Trophy",
+   "de": "Schleimling-Trophäe"
+  },
+  "Ooze": {
+   "en": "Ooze",
+   "de": "Schlamm"
+  },
+  "IronScrap": {
+   "en": "Scrap Iron",
+   "de": "Eisenschrott"
+  },
+  "Crystal": {
+   "en": "Crystal",
+   "de": "Kristall"
+  },
+  "ProustitePowder": {
+   "en": "Proustite Powder",
+   "de": "Proustitpulver"
+  },
+  "SulfurStone": {
+   "en": "Sulfur",
+   "de": "Schwefel"
+  },
+  "TrophyGrowth": {
+   "en": "Growth Trophy",
+   "de": "Plagewuchs-Trophäe"
+  },
+  "Tar": {
+   "en": "Tar",
+   "de": "Teer"
+  },
+  "RawMeat": {
+   "en": "Boar Meat",
+   "de": "Wildschweinfleisch"
+  },
+  "TrophyBoar": {
+   "en": "Boar Trophy",
+   "de": "Wildschwein-Trophäe"
+  },
+  "TrophyBonemass": {
+   "en": "Bonemass Trophy",
+   "de": "Knochenwanst-Trophäe"
+  },
+  "Wishbone": {
+   "en": "Wishbone",
+   "de": "Wünschelrute"
+  },
+  "TrophyBonemawSerpent": {
+   "en": "Bonemaw Trophy",
+   "de": "Knochenschlund-Trophäe"
+  },
+  "BoneMawSerpentMeat": {
+   "en": "Bonemaw Meat",
+   "de": "Knochenschlund-Fleisch"
+  },
+  "BonemawSerpentTooth": {
+   "en": "Bonemaw Tooth",
+   "de": "Knochenschlund-Zähne"
+  },
+  "CharredBone": {
+   "en": "Charred Bone",
+   "de": "Verkohlter Knochen"
+  },
+  "TrophyCharredArcher": {
+   "en": "Marksman Trophy",
+   "de": "Scharfschützen-Trophäe"
+  },
+  "TrophyCharredMage": {
+   "en": "Warlock Trophy",
+   "de": "Hexer-Trophäe"
+  },
+  "TrophyCharredMelee": {
+   "en": "Warrior Trophy",
+   "de": "Krieger-Trophäe"
+  },
+  "Needle": {
+   "en": "Needle",
+   "de": "Nadel"
+  },
+  "TrophyDeathsquito": {
+   "en": "Deathsquito Trophy",
+   "de": "Todeskito-Trophäe"
+  },
+  "DeerMeat": {
+   "en": "Deer Meat",
+   "de": "Hirschfleisch"
+  },
+  "DeerHide": {
+   "en": "Deer Hide",
+   "de": "Hirschfell"
+  },
+  "TrophyDeer": {
+   "en": "Deer Trophy",
+   "de": "Hirsch-Trophäe"
+  },
+  "TrophyDragonQueen": {
+   "en": "Moder Trophy",
+   "de": "Moder-Trophäe"
+  },
+  "DragonTear": {
+   "en": "Dragon Tear",
+   "de": "Drachenträne"
+  },
+  "Entrails": {
+   "en": "Entrails",
+   "de": "Innereien"
+  },
+  "TrophyDraugr": {
+   "en": "Draugr Trophy",
+   "de": "Draugr-Trophäe"
+  },
+  "TrophyDraugrElite": {
+   "en": "Draugr Elite Trophy",
+   "de": "Elite Draugr-Trophäe"
+  },
+  "Softtissue": {
+   "en": "Soft Tissue",
+   "de": "Weichgewebe"
+  },
+  "BlackMarble": {
+   "en": "Black Marble",
+   "de": "Schwarzer Marmor"
+  },
+  "Coins": {
+   "en": "Coins",
+   "de": "Münzen"
+  },
+  "TrophyDvergr": {
+   "en": "Dvergr Trophy",
+   "de": "Dvergr-Trophäe"
+  },
+  "TrophyEikthyr": {
+   "en": "Eikthyr Trophy",
+   "de": "Eikthyr-Trophäe"
+  },
+  "HardAntler": {
+   "en": "Hard Antler",
+   "de": "Hartes Geweih"
+  },
+  "TrophyFader": {
+   "en": "Fader Trophy",
+   "de": "Fader-Trophäe"
+  },
+  "FaderDrop": {
+   "en": "Fader Relic",
+   "de": "Fader-Relikt"
+  },
+  "CelestialFeather": {
+   "en": "Celestial Feather",
+   "de": "Himmelsfeder"
+  },
+  "TrophyFallenValkyrie": {
+   "en": "Fallen Valkyrie Trophy",
+   "de": "Gefallene-Walküre-Trophäe"
+  },
+  "WolfFang": {
+   "en": "Wolf Fang",
+   "de": "Wolfszahn"
+  },
+  "TrophyFenring": {
+   "en": "Fenring Trophy",
+   "de": "Fenring-Trophäe"
+  },
+  "JuteRed": {
+   "en": "Red Jute",
+   "de": "Rote Jute"
+  },
+  "TrophyCultist": {
+   "en": "Cultist Trophy",
+   "de": "Kultisten-Trophäe"
+  },
+  "Ectoplasm": {
+   "en": "Ectoplasm",
+   "de": "Ektoplasma"
+  },
+  "TrophyGhost": {
+   "en": "Ghost Trophy",
+   "de": "Geister-Trophäe"
+  },
+  "Bilebag": {
+   "en": "Bilebag",
+   "de": "Gallenbeutel"
+  },
+  "TrophyGjall": {
+   "en": "Gjall Trophy",
+   "de": "Gjall-Trophäe"
+  },
+  "BlackMetalScrap": {
+   "en": "Black Metal Scrap",
+   "de": "Schwarzmetall-Schrott"
+  },
+  "TrophyGoblin": {
+   "en": "Fuling Trophy",
+   "de": "Fuling-Trophäe"
+  },
+  "GoblinTotem": {
+   "en": "Fuling Totem",
+   "de": "Fuling-Totem"
+  },
+  "TrophyGoblinBrute": {
+   "en": "Fuling Berserker Trophy",
+   "de": "Fuling Berserker-Trophäe"
+  },
+  "TrophyGoblinKing": {
+   "en": "Yagluth Trophy",
+   "de": "Yagluth-Trophäe"
+  },
+  "YagluthDrop": {
+   "en": "Torn Spirit",
+   "de": "Zwiespältiger Geist"
+  },
+  "Pukeberries": {
+   "en": "Bukeperries",
+   "de": "Brechbeeren"
+  },
+  "TrophyGoblinShaman": {
+   "en": "Fuling Shaman Trophy",
+   "de": "Fuling Schamanen-Trophäe"
+  },
+  "GreydwarfEye": {
+   "en": "Greydwarf Eye",
+   "de": "Grauzwergen-Auge"
+  },
+  "Stone": {
+   "en": "Stone",
+   "de": "Stein"
+  },
+  "Wood": {
+   "en": "Wood",
+   "de": "Holz"
+  },
+  "Resin": {
+   "en": "Resin",
+   "de": "Harz"
+  },
+  "TrophyGreydwarf": {
+   "en": "Greydwarf Trophy",
+   "de": "Grauzwergen-Trophäe"
+  },
+  "Dandelion": {
+   "en": "Dandelion",
+   "de": "Löwenzahn"
+  },
+  "AncientSeed": {
+   "en": "Ancient Seed",
+   "de": "Uralter Samen"
+  },
+  "TrophyGreydwarfBrute": {
+   "en": "Greydwarf Brute Trophy",
+   "de": "Grauzwergen Berserker-Trophäe"
+  },
+  "TrophyGreydwarfShaman": {
+   "en": "Greydwarf Shaman Trophy",
+   "de": "Grauzwergen Schamanen-Trophäe"
+  },
+  "HareMeat": {
+   "en": "Hare Meat",
+   "de": "Hasenfleisch"
+  },
+  "ScaleHide": {
+   "en": "Scale Hide",
+   "de": "Schuppenhaut"
+  },
+  "TrophyHare": {
+   "en": "Hare Trophy",
+   "de": "Hasen-Trophäe"
+  },
+  "TrophyHatchling": {
+   "en": "Drake Trophy",
+   "de": "Drachen-Trophäe"
+  },
+  "FreezeGland": {
+   "en": "Freeze Gland",
+   "de": "Gefrorene Drüse"
+  },
+  "TrophyLeech": {
+   "en": "Leech Trophy",
+   "de": "Schlundegel-Trophäe"
+  },
+  "Bloodbag": {
+   "en": "Bloodbag",
+   "de": "Blutsack"
+  },
+  "LoxMeat": {
+   "en": "Lox Meat",
+   "de": "Lox-Fleisch"
+  },
+  "TrophyLox": {
+   "en": "Lox Trophy",
+   "de": "Lox-Trophäe"
+  },
+  "LoxPelt": {
+   "en": "Lox Pelt",
+   "de": "Lox-Pelz"
+  },
+  "MorgenSinew": {
+   "en": "Morgen Sinew",
+   "de": "Morgensehne"
+  },
+  "MorgenHeart": {
+   "en": "Morgen Heart",
+   "de": "Morgenherz"
+  },
+  "TrophyMorgen": {
+   "en": "Morgen Trophy",
+   "de": "Morgen-Trophäe"
+  },
+  "NeckTail": {
+   "en": "Neck Tail",
+   "de": "Nixenschwanz"
+  },
+  "TrophyNeck": {
+   "en": "Neck Trophy",
+   "de": "Nixen-Trophäe"
+  },
+  "BugMeat": {
+   "en": "Seeker Meat",
+   "de": "Sucherfleisch"
+  },
+  "Carapace": {
+   "en": "Carapace",
+   "de": "Chitinpanzer"
+  },
+  "TrophySeeker": {
+   "en": "Seeker Trophy",
+   "de": "Sucher-Trophäe"
+  },
+  "RoyalJelly": {
+   "en": "Royal Jelly",
+   "de": "Königliches Gelee"
+  },
+  "TrophySeekerBrute": {
+   "en": "Seeker Soldier Trophy",
+   "de": "Suchersoldaten-Trophäe"
+  },
+  "Mandible": {
+   "en": "Mandible",
+   "de": "Unterkiefer"
+  },
+  "TrophySeekerQueen": {
+   "en": "The Queen Trophy",
+   "de": "Königin-Trophäe"
+  },
+  "QueenDrop": {
+   "en": "Majestic Carapace",
+   "de": "Majestätischer Panzer"
+  },
+  "TrophySerpent": {
+   "en": "Serpent Trophy",
+   "de": "Seeschlangen-Trophäe"
+  },
+  "SerpentMeat": {
+   "en": "Serpent Meat",
+   "de": "Schlangenfleisch"
+  },
+  "SerpentScale": {
+   "en": "Serpent Scale",
+   "de": "Schlangenschuppe"
+  },
+  "TrophySkeleton": {
+   "en": "Skeleton Trophy",
+   "de": "Skelett-Trophäe"
+  },
+  "BoneFragments": {
+   "en": "Bone Fragments",
+   "de": "Knochenfragmente"
+  },
+  "TrophySkeletonPoison": {
+   "en": "Rancid Remains Trophy",
+   "de": "Ranzige Überreste-Trophäe"
+  },
+  "TrophySGolem": {
+   "en": "Stone Golem Trophy",
+   "de": "Steingolem-Trophäe"
+  },
+  "Coal": {
+   "en": "Coal",
+   "de": "Kohle"
+  },
+  "SurtlingCore": {
+   "en": "Surtling Core",
+   "de": "Surtling-Kern"
+  },
+  "TrophySurtling": {
+   "en": "Surtling Trophy",
+   "de": "Surtling-Trophäe"
+  },
+  "GiantBloodSack": {
+   "en": "Blood Clot",
+   "de": "Blutklumpen"
+  },
+  "TrophyTick": {
+   "en": "Tick Trophy",
+   "de": "Zecken-Trophäe"
+  },
+  "TrophyFrostTroll": {
+   "en": "Troll Trophy",
+   "de": "Troll-Trophäe"
+  },
+  "TrollHide": {
+   "en": "Troll Hide",
+   "de": "Trollleder"
+  },
+  "TrophyUlv": {
+   "en": "Ulv Trophy",
+   "de": "Ulv-Trophäe"
+  },
+  "TrophyBjornUndead": {
+   "en": "Vile Trophy",
+   "de": "Aasbären-Trophäe"
+  },
+  "RottenMeat": {
+   "en": "Rotten Meat",
+   "de": "Verdorbenes Fleisch"
+  },
+  "UndeadBjornRibcage": {
+   "en": "Vile Ribcage",
+   "de": "Aasbären-Brustkorb"
+  },
+  "TrophyVolture": {
+   "en": "Volture Trophy",
+   "de": "Vulkangeier-Trophäe"
+  },
+  "VoltureMeat": {
+   "en": "Volture Meat",
+   "de": "Vulkangeier-Fleisch"
+  },
+  "Feathers": {
+   "en": "Feathers",
+   "de": "Federn"
+  },
+  "VoltureEgg": {
+   "en": "Volture Egg",
+   "de": "Vulkangeier-Ei"
+  },
+  "TrophyWolf": {
+   "en": "Wolf Trophy",
+   "de": "Wolfs-Trophäe"
+  },
+  "WolfMeat": {
+   "en": "Wolf Meat",
+   "de": "Wolfsfleisch"
+  },
+  "WolfPelt": {
+   "en": "Wolf Pelt",
+   "de": "Wolfspelz"
+  },
+  "TrophyWraith": {
+   "en": "Wraith Trophy",
+   "de": "Zorngeist-Trophäe"
+  },
+  "Chain": {
+   "en": "Chain",
+   "de": "Kette"
+  },
+  "TrophyTheElder": {
+   "en": "The Elder Trophy",
+   "de": "Der Uralte-Trophäe"
+  },
+  "CryptKey": {
+   "en": "Swamp Key",
+   "de": "Sumpfiger Schlüssel"
+  }
+ }
 }

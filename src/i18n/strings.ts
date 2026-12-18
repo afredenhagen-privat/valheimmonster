@@ -1,4 +1,4 @@
-import type { Lang } from '../core/types.ts'
+import type { DomaenenId, Lang } from '../core/types.ts'
 
 /**
  * Oberflaechentexte. Klein genug, dass sich eine Bibliothek nicht lohnt.
@@ -7,23 +7,31 @@ import type { Lang } from '../core/types.ts'
 const STRINGS = {
   de: {
     titel: 'Valheimmonster',
-    untertitel: 'Errate die Kreatur an ihren Eigenschaften',
+    untertitelKreaturen: 'Errate die Kreatur an ihren Eigenschaften',
+    untertitelItems: 'Errate den Gegenstand an Herkunft, Rezept und Werten',
+    untertitelBauteile: 'Errate das Bauteil an Material, Station und Zweck',
+
+    domaeneKreaturen: 'Kreaturen',
+    domaeneItems: 'Items',
+    domaeneBauteile: 'Bauteile',
 
     modusTag: 'Tagesrätsel',
     modusEndlos: 'Endlos',
-    modusTagBeschreibung: 'Jeden Tag eine Kreatur, für alle dieselbe.',
+    modusTagBeschreibung: 'Jeden Tag ein Rätsel je Modus, für alle dasselbe.',
     modusEndlosBeschreibung: 'So viele Runden, wie du magst.',
 
     versucheFeld: 'Versuche',
     ohneLimit: '∞',
     versucheHinweis: 'Eine andere Zahl startet eine neue Runde. ∞ heißt ohne Limit.',
 
-    eingabe: 'Kreatur eingeben ...',
+    eingabeKreaturen: 'Kreatur eingeben ...',
+    eingabeItems: 'Gegenstand eingeben ...',
+    eingabeBauteile: 'Bauteil eingeben ...',
     raten: 'Raten',
     versuche: 'Versuch {n} von {max}',
     versucheOffen: 'Versuch {n}',
-    schonGeraten: 'Die hattest du schon.',
-    nichtGefunden: 'Keine Kreatur mit diesem Namen im Spiel.',
+    schonGeraten: 'Das hattest du schon.',
+    nichtGefunden: 'Nichts mit diesem Namen im Spiel.',
 
     legende: 'Grün getroffen · gelb teilweise oder nah dran · Pfeil zeigt zur Lösung',
 
@@ -35,7 +43,6 @@ const STRINGS = {
     neueRunde: 'Neue Runde',
     teilen: 'Ergebnis teilen',
     kopiert: 'In die Zwischenablage kopiert.',
-    drops: 'Lässt fallen',
     schonGespielt: 'Dieses Tagesrätsel hast du schon gespielt.',
 
     statistik: 'Bilanz',
@@ -55,6 +62,7 @@ const STRINGS = {
     ladefehler: 'Die Spieldaten wollten nicht laden.',
     erneutVersuchen: 'Erneut versuchen',
 
+    // Kreaturen
     katBiom: 'Biom',
     katFraktion: 'Fraktion',
     katTyp: 'Typ',
@@ -62,33 +70,61 @@ const STRINGS = {
     katTempo: 'Tempo',
     katSchwaeche: 'Schwäche',
     katAngriff: 'Angriff',
+    drops: 'Lässt fallen',
+
+    // Items
+    katHerkunft: 'Herkunft',
+    katStation: 'Station',
+    katZutaten: 'Zutaten',
+    katWeiter: 'Zutat für',
+    katGewicht: 'Gewicht',
+    katStapel: 'Stapel',
+    katTeleport: 'Portal',
+    rezept: 'Rezept',
+    verwendetIn: 'Wird gebraucht für',
+    dropsVon: 'Fällt von',
+    undWeitere: 'und {n} weitere',
+
+    // Bauteile
+    katKategorie: 'Kategorie',
+    katMaterial: 'Material',
+    katBauart: 'Bauart',
+    katHaltbarkeit: 'Haltbarkeit',
+    katKomfort: 'Komfort',
+    katFunktion: 'Funktion',
 
     keine: 'keine',
-
-    typBoss: 'Boss',
-    typZaehmbar: 'Zähmbar',
-    typPassiv: 'Passiv',
-    typGegner: 'Gegner',
+    ja: 'ja',
+    nein: 'nein',
+    hand: 'von Hand',
   },
   en: {
     titel: 'Valheimmonster',
-    untertitel: 'Guess the creature by its properties',
+    untertitelKreaturen: 'Guess the creature by its properties',
+    untertitelItems: 'Guess the item by origin, recipe and stats',
+    untertitelBauteile: 'Guess the build piece by material, station and purpose',
+
+    domaeneKreaturen: 'Creatures',
+    domaeneItems: 'Items',
+    domaeneBauteile: 'Build pieces',
 
     modusTag: 'Daily',
     modusEndlos: 'Endless',
-    modusTagBeschreibung: 'One creature a day, the same for everyone.',
+    modusTagBeschreibung: 'One puzzle per mode a day, the same for everyone.',
     modusEndlosBeschreibung: 'As many rounds as you like.',
 
     versucheFeld: 'Guesses',
     ohneLimit: '∞',
     versucheHinweis: 'Changing the number starts a new round. ∞ means no limit.',
 
-    eingabe: 'Enter a creature ...',
+    eingabeKreaturen: 'Enter a creature ...',
+    eingabeItems: 'Enter an item ...',
+    eingabeBauteile: 'Enter a build piece ...',
     raten: 'Guess',
     versuche: 'Guess {n} of {max}',
     versucheOffen: 'Guess {n}',
     schonGeraten: 'Already guessed.',
-    nichtGefunden: 'No creature with that name in the game.',
+    nichtGefunden: 'Nothing with that name in the game.',
 
     legende: 'Green exact · yellow partial or close · arrow points to the answer',
 
@@ -100,7 +136,6 @@ const STRINGS = {
     neueRunde: 'New round',
     teilen: 'Share result',
     kopiert: 'Copied to clipboard.',
-    drops: 'Drops',
     schonGespielt: 'You already played today’s puzzle.',
 
     statistik: 'Record',
@@ -127,17 +162,35 @@ const STRINGS = {
     katTempo: 'Speed',
     katSchwaeche: 'Weakness',
     katAngriff: 'Attack',
+    drops: 'Drops',
+
+    katHerkunft: 'Origin',
+    katStation: 'Station',
+    katZutaten: 'Ingredients',
+    katWeiter: 'Ingredient',
+    katGewicht: 'Weight',
+    katStapel: 'Stack',
+    katTeleport: 'Portal',
+    rezept: 'Recipe',
+    verwendetIn: 'Needed for',
+    dropsVon: 'Dropped by',
+    undWeitere: 'and {n} more',
+
+    katKategorie: 'Category',
+    katMaterial: 'Materials',
+    katBauart: 'Build type',
+    katHaltbarkeit: 'Durability',
+    katKomfort: 'Comfort',
+    katFunktion: 'Function',
 
     keine: 'none',
-
-    typBoss: 'Boss',
-    typZaehmbar: 'Tameable',
-    typPassiv: 'Passive',
-    typGegner: 'Hostile',
+    ja: 'yes',
+    nein: 'no',
+    hand: 'by hand',
   },
 } as const
 
-type Key = keyof (typeof STRINGS)['de']
+export type Key = keyof (typeof STRINGS)['de']
 
 export function t(lang: Lang, key: Key, params?: Record<string, string | number>): string {
   let s: string = STRINGS[lang][key] ?? STRINGS.de[key]
@@ -147,6 +200,16 @@ export function t(lang: Lang, key: Key, params?: Record<string, string | number>
     }
   }
   return s
+}
+
+/** Anzeigename eines Spielmodus. */
+export function domaenenName(lang: Lang, id: DomaenenId): string {
+  return t(lang, id === 'kreaturen' ? 'domaeneKreaturen' : id === 'items' ? 'domaeneItems' : 'domaeneBauteile')
+}
+
+/** Nachschlagen in einer festen Tabelle, mit dem Schluessel selbst als Rueckfall. */
+function benenne(tabelle: Record<string, { de: string; en: string }>, lang: Lang, key: string): string {
+  return tabelle[key]?.[lang] ?? key
 }
 
 /** Heightmap.Biome-Schluessel in Anzeigenamen. */
@@ -160,11 +223,8 @@ const BIOME = {
   AshLands: { de: 'Aschlande', en: 'Ashlands' },
   DeepNorth: { de: 'Tiefer Norden', en: 'Deep North' },
   Ocean: { de: 'Ozean', en: 'Ocean' },
-} as const
-
-export function biomName(lang: Lang, key: string): string {
-  return BIOME[key as keyof typeof BIOME]?.[lang] ?? key
 }
+export const biomName = (lang: Lang, key: string) => benenne(BIOME, lang, key)
 
 /** Character.Faction-Schluessel in Anzeigenamen. */
 const FAKTIONEN = {
@@ -179,11 +239,8 @@ const FAKTIONEN = {
   Boss: { de: 'Boss', en: 'Boss' },
   MistlandsMonsters: { de: 'Nebelwesen', en: 'Mistlands monsters' },
   Dverger: { de: 'Dvergr', en: 'Dvergr' },
-} as const
-
-export function faktionName(lang: Lang, key: string): string {
-  return FAKTIONEN[key as keyof typeof FAKTIONEN]?.[lang] ?? key
 }
+export const faktionName = (lang: Lang, key: string) => benenne(FAKTIONEN, lang, key)
 
 /** Schadensarten, gegen die eine Kreatur schwach sein kann. */
 const SCHADEN = {
@@ -197,32 +254,94 @@ const SCHADEN = {
   lightning: { de: 'Blitz', en: 'Lightning' },
   poison: { de: 'Gift', en: 'Poison' },
   spirit: { de: 'Geist', en: 'Spirit' },
-} as const
-
-export function schadenName(lang: Lang, key: string): string {
-  return SCHADEN[key as keyof typeof SCHADEN]?.[lang] ?? key
 }
+export const schadenName = (lang: Lang, key: string) => benenne(SCHADEN, lang, key)
 
 /** Angriffsgruppen aus dem Datenbestand. */
 const ANGRIFFE = {
   nahkampf: { de: 'Nahkampf', en: 'Melee' },
   fernkampf: { de: 'Fernkampf', en: 'Ranged' },
   flaeche: { de: 'Fläche', en: 'Area' },
-} as const
-
-export function angriffName(lang: Lang, key: string): string {
-  return ANGRIFFE[key as keyof typeof ANGRIFFE]?.[lang] ?? key
 }
+export const angriffName = (lang: Lang, key: string) => benenne(ANGRIFFE, lang, key)
 
-export function typName(lang: Lang, typ: 'boss' | 'zaehmbar' | 'passiv' | 'gegner'): string {
-  return t(
-    lang,
-    typ === 'boss'
-      ? 'typBoss'
-      : typ === 'zaehmbar'
-        ? 'typZaehmbar'
-        : typ === 'passiv'
-          ? 'typPassiv'
-          : 'typGegner',
-  )
+const KREATUR_TYPEN = {
+  boss: { de: 'Boss', en: 'Boss' },
+  zaehmbar: { de: 'Zähmbar', en: 'Tameable' },
+  passiv: { de: 'Passiv', en: 'Passive' },
+  gegner: { de: 'Gegner', en: 'Hostile' },
 }
+export const typName = (lang: Lang, key: string) => benenne(KREATUR_TYPEN, lang, key)
+
+/** Spieltypen der Items, aus ItemDrop.ItemType zusammengefasst. */
+const ITEM_TYPEN = {
+  material: { de: 'Material', en: 'Material' },
+  verbrauch: { de: 'Verbrauchsgut', en: 'Consumable' },
+  einhand: { de: 'Einhandwaffe', en: 'One-handed' },
+  zweihand: { de: 'Zweihandwaffe', en: 'Two-handed' },
+  bogen: { de: 'Bogen/Armbrust', en: 'Bow/Crossbow' },
+  schild: { de: 'Schild', en: 'Shield' },
+  helm: { de: 'Helm', en: 'Helmet' },
+  brust: { de: 'Brustpanzer', en: 'Chest' },
+  beine: { de: 'Beinschutz', en: 'Legs' },
+  umhang: { de: 'Umhang', en: 'Cape' },
+  munition: { de: 'Munition', en: 'Ammo' },
+  fackel: { de: 'Fackel', en: 'Torch' },
+  werkzeug: { de: 'Werkzeug', en: 'Tool' },
+  nutz: { de: 'Nutzgegenstand', en: 'Utility' },
+  schmuck: { de: 'Schmuck', en: 'Trinket' },
+  sonstiges: { de: 'Sonstiges', en: 'Misc' },
+}
+export const itemTypName = (lang: Lang, key: string) => benenne(ITEM_TYPEN, lang, key)
+
+const HERKUNFT = {
+  gecraftet: { de: 'Gecraftet', en: 'Crafted' },
+  gefunden: { de: 'Gefunden', en: 'Found' },
+  gekauft: { de: 'Gekauft', en: 'Bought' },
+}
+export const herkunftName = (lang: Lang, key: string) => benenne(HERKUNFT, lang, key)
+
+/** Kategorien der Bauteile: die des Hammers plus Hacke und Kultivator. */
+const BAUTEIL_KATEGORIEN = {
+  bau: { de: 'Bauen', en: 'Building' },
+  steinbau: { de: 'Steinbau', en: 'Stonework' },
+  moebel: { de: 'Möbel', en: 'Furniture' },
+  handwerk: { de: 'Handwerk', en: 'Crafting' },
+  sonstiges: { de: 'Sonstiges', en: 'Misc' },
+  gelaende: { de: 'Gelände', en: 'Terrain' },
+  anbau: { de: 'Anbau', en: 'Farming' },
+}
+export const bauteilKategorieName = (lang: Lang, key: string) => benenne(BAUTEIL_KATEGORIEN, lang, key)
+
+/** WearNTear.MaterialType. */
+const BAUARTEN = {
+  holz: { de: 'Holz', en: 'Wood' },
+  stein: { de: 'Stein', en: 'Stone' },
+  eisen: { de: 'Eisen', en: 'Iron' },
+  hartholz: { de: 'Hartholz', en: 'Hardwood' },
+  marmor: { de: 'Marmor', en: 'Marble' },
+  aschstein: { de: 'Aschstein', en: 'Ashstone' },
+  uralt: { de: 'Uralt', en: 'Ancient' },
+}
+export const bauartName = (lang: Lang, key: string) => benenne(BAUARTEN, lang, key)
+
+/** Aus den Komponenten abgeleitete Funktionen eines Bauteils. */
+const FUNKTIONEN = {
+  feuer: { de: 'Feuer', en: 'Fire' },
+  lager: { de: 'Lager', en: 'Storage' },
+  bett: { de: 'Bett', en: 'Bed' },
+  tuer: { de: 'Tür', en: 'Door' },
+  station: { de: 'Station', en: 'Station' },
+  erweiterung: { de: 'Erweiterung', en: 'Extension' },
+  pflanze: { de: 'Pflanze', en: 'Plant' },
+  sitz: { de: 'Sitz', en: 'Seat' },
+  verarbeitung: { de: 'Verarbeitung', en: 'Processing' },
+  portal: { de: 'Portal', en: 'Portal' },
+  schild: { de: 'Schild', en: 'Sign' },
+  karte: { de: 'Karte', en: 'Map' },
+  fahrzeug: { de: 'Fahrzeug', en: 'Vehicle' },
+  verteidigung: { de: 'Verteidigung', en: 'Defense' },
+  gelaende: { de: 'Gelände', en: 'Terrain' },
+  ablage: { de: 'Ablage', en: 'Display' },
+}
+export const funktionName = (lang: Lang, key: string) => benenne(FUNKTIONEN, lang, key)

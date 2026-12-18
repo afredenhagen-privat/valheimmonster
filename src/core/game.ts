@@ -1,5 +1,6 @@
 import { vergleiche, type Vergleich } from './compare.ts'
-import type { GameData } from './types.ts'
+import type { Domaene } from './domain.ts'
+import type { Benannt, DomaenenId, GameData } from './types.ts'
 
 /**
  * Rundenzustand. Bewusst als reine Daten plus Funktionen, damit der Kern ohne
@@ -11,25 +12,32 @@ export const GUESS_OPTIONS = [6, 10, Infinity] as const
 export const MAX_GUESSES = Infinity
 
 export interface GameState {
-  /** Index der gesuchten Kreatur. */
+  /** Modus, zu dem die Runde gehoert — die Indizes gelten nur in seinem Datenbestand. */
+  domaene: DomaenenId
+  /** Index des gesuchten Eintrags. */
   target: number
   guesses: Vergleich[]
   maxGuesses: number
   status: 'laeuft' | 'gewonnen' | 'verloren'
 }
 
-export function createGame(target: number, maxGuesses: number = MAX_GUESSES): GameState {
-  return { target, guesses: [], maxGuesses, status: 'laeuft' }
+export function createGame(domaene: DomaenenId, target: number, maxGuesses: number = MAX_GUESSES): GameState {
+  return { domaene, target, guesses: [], maxGuesses, status: 'laeuft' }
 }
 
-export function alreadyGuessed(state: GameState, kreatur: number): boolean {
-  return state.guesses.some((g) => g.kreatur === kreatur)
+export function alreadyGuessed(state: GameState, eintrag: number): boolean {
+  return state.guesses.some((g) => g.eintrag === eintrag)
 }
 
-export function applyGuess(state: GameState, data: GameData, kreatur: number): GameState {
-  if (state.status !== 'laeuft' || alreadyGuessed(state, kreatur)) return state
+export function applyGuess<T extends Benannt>(
+  state: GameState,
+  dom: Domaene<T>,
+  data: GameData<T>,
+  eintrag: number,
+): GameState {
+  if (state.status !== 'laeuft' || alreadyGuessed(state, eintrag)) return state
 
-  const v = vergleiche(kreatur, data.kreaturen[kreatur], data.kreaturen[state.target])
+  const v = vergleiche(dom, eintrag, data.eintraege[eintrag], data.eintraege[state.target])
   const guesses = [...state.guesses, v]
   const status = v.correct
     ? 'gewonnen'

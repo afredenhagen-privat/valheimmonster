@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Valheimmonster - Kreaturen-Ratespiel mit Kategorien-Vergleich (React + Vite + PWA)",
+  "description": "Valheimmonster - Valheim-Ratespiel (Kreaturen, Items, Bauteile) mit Kategorien-Vergleich (React + Vite + PWA)",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",

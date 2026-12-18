@@ -1,0 +1,9101 @@
+{
+ "meta": {
+  "builtAt": "2026-09-07",
+  "anzahl": 322
+ },
+ "eintraege": [
+  {
+   "id": "cultivate_v2",
+   "name": {
+    "en": "Cultivate",
+    "de": "Kultivieren"
+   },
+   "kategorie": "gelaende",
+   "station": "keine",
+   "materialien": [],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [
+    "gelaende"
+   ],
+   "rezept": []
+  },
+  {
+   "id": "replant_v2",
+   "name": {
+    "en": "Grass",
+    "de": "Gras"
+   },
+   "kategorie": "gelaende",
+   "station": "keine",
+   "materialien": [],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [
+    "gelaende"
+   ],
+   "rezept": []
+  },
+  {
+   "id": "sapling_turnip",
+   "name": {
+    "en": "Turnip",
+    "de": "Rübe"
+   },
+   "kategorie": "anbau",
+   "station": "keine",
+   "materialien": [
+    "TurnipSeeds"
+   ],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [
+    "pflanze"
+   ],
+   "rezept": [
+    {
+     "item": "TurnipSeeds",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "sapling_seedturnip",
+   "name": {
+    "en": "Seed-turnip",
+    "de": "Rübensaat"
+   },
+   "kategorie": "anbau",
+   "station": "keine",
+   "materialien": [
+    "Turnip"
+   ],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [
+    "pflanze"
+   ],
+   "rezept": [
+    {
+     "item": "Turnip",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "sapling_onion",
+   "name": {
+    "en": "Onion",
+    "de": "Zwiebel"
+   },
+   "kategorie": "anbau",
+   "station": "keine",
+   "materialien": [
+    "OnionSeeds"
+   ],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [
+    "pflanze"
+   ],
+   "rezept": [
+    {
+     "item": "OnionSeeds",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "sapling_seedonion",
+   "name": {
+    "en": "Seed-onion",
+    "de": "Zwiebelschössling"
+   },
+   "kategorie": "anbau",
+   "station": "keine",
+   "materialien": [
+    "Onion"
+   ],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [
+    "pflanze"
+   ],
+   "rezept": [
+    {
+     "item": "Onion",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "sapling_carrot",
+   "name": {
+    "en": "Carrot",
+    "de": "Karotte"
+   },
+   "kategorie": "anbau",
+   "station": "keine",
+   "materialien": [
+    "CarrotSeeds"
+   ],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [
+    "pflanze"
+   ],
+   "rezept": [
+    {
+     "item": "CarrotSeeds",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "sapling_seedcarrot",
+   "name": {
+    "en": "Seed-carrot",
+    "de": "Karottensaat"
+   },
+   "kategorie": "anbau",
+   "station": "keine",
+   "materialien": [
+    "Carrot"
+   ],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [
+    "pflanze"
+   ],
+   "rezept": [
+    {
+     "item": "Carrot",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "sapling_barley",
+   "name": {
+    "en": "Barley",
+    "de": "Gerste"
+   },
+   "kategorie": "anbau",
+   "station": "keine",
+   "materialien": [
+    "Barley"
+   ],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [
+    "pflanze"
+   ],
+   "rezept": [
+    {
+     "item": "Barley",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "sapling_flax",
+   "name": {
+    "en": "Flax",
+    "de": "Flachs"
+   },
+   "kategorie": "anbau",
+   "station": "keine",
+   "materialien": [
+    "Flax"
+   ],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [
+    "pflanze"
+   ],
+   "rezept": [
+    {
+     "item": "Flax",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "sapling_jotunpuffs",
+   "name": {
+    "en": "Jotun Puffs",
+    "de": "Jotun-Bläschen"
+   },
+   "kategorie": "anbau",
+   "station": "keine",
+   "materialien": [
+    "MushroomJotunPuffs"
+   ],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [
+    "pflanze"
+   ],
+   "rezept": [
+    {
+     "item": "MushroomJotunPuffs",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "sapling_magecap",
+   "name": {
+    "en": "Magecap",
+    "de": "Magierhut"
+   },
+   "kategorie": "anbau",
+   "station": "keine",
+   "materialien": [
+    "MushroomMagecap"
+   ],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [
+    "pflanze"
+   ],
+   "rezept": [
+    {
+     "item": "MushroomMagecap",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "FirTree_Sapling",
+   "name": {
+    "en": "Fir Sapling",
+    "de": "Tannenschößling"
+   },
+   "kategorie": "anbau",
+   "station": "keine",
+   "materialien": [
+    "FirCone"
+   ],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [
+    "pflanze"
+   ],
+   "rezept": [
+    {
+     "item": "FirCone",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "PineTree_Sapling",
+   "name": {
+    "en": "Pine Sapling",
+    "de": "Kiefernschößling"
+   },
+   "kategorie": "anbau",
+   "station": "keine",
+   "materialien": [
+    "PineCone"
+   ],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [
+    "pflanze"
+   ],
+   "rezept": [
+    {
+     "item": "PineCone",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "Beech_Sapling",
+   "name": {
+    "en": "Beech sapling",
+    "de": "Buchenschößling"
+   },
+   "kategorie": "anbau",
+   "station": "keine",
+   "materialien": [
+    "BeechSeeds"
+   ],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [
+    "pflanze"
+   ],
+   "rezept": [
+    {
+     "item": "BeechSeeds",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "Birch_Sapling",
+   "name": {
+    "en": "Birch Sapling",
+    "de": "Birkenschössling"
+   },
+   "kategorie": "anbau",
+   "station": "keine",
+   "materialien": [
+    "BirchSeeds"
+   ],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [
+    "pflanze"
+   ],
+   "rezept": [
+    {
+     "item": "BirchSeeds",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "Oak_Sapling",
+   "name": {
+    "en": "Oak Sapling",
+    "de": "Eichenschössling"
+   },
+   "kategorie": "anbau",
+   "station": "keine",
+   "materialien": [
+    "Acorn"
+   ],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [
+    "pflanze"
+   ],
+   "rezept": [
+    {
+     "item": "Acorn",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "VineAsh_sapling",
+   "name": {
+    "en": "Ashvine",
+    "de": "Aschrebe"
+   },
+   "kategorie": "anbau",
+   "station": "keine",
+   "materialien": [
+    "VineberrySeeds"
+   ],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [
+    "pflanze"
+   ],
+   "rezept": [
+    {
+     "item": "VineberrySeeds",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "VineGreen_sapling",
+   "name": {
+    "en": "Ivy",
+    "de": "Efeu"
+   },
+   "kategorie": "anbau",
+   "station": "keine",
+   "materialien": [
+    "VineGreenSeeds"
+   ],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [
+    "pflanze"
+   ],
+   "rezept": [
+    {
+     "item": "VineGreenSeeds",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "fire_pit",
+   "name": {
+    "en": "Campfire",
+    "de": "Lagerfeuer"
+   },
+   "kategorie": "sonstiges",
+   "station": "keine",
+   "materialien": [
+    "Stone",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 1,
+   "funktionen": [
+    "feuer"
+   ],
+   "rezept": [
+    {
+     "item": "Stone",
+     "menge": 5
+    },
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "fire_pit_iron",
+   "name": {
+    "en": "Iron Fire Pit",
+    "de": "Feuerschalen-Eisen"
+   },
+   "kategorie": "sonstiges",
+   "station": "keine",
+   "materialien": [
+    "Ironpit",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 200,
+   "komfort": 1,
+   "funktionen": [
+    "feuer"
+   ],
+   "rezept": [
+    {
+     "item": "Ironpit",
+     "menge": 1
+    },
+    {
+     "item": "Wood",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "bonfire",
+   "name": {
+    "en": "Bonfire",
+    "de": "Signalfeuer"
+   },
+   "kategorie": "sonstiges",
+   "station": "keine",
+   "materialien": [
+    "ElderBark",
+    "FineWood",
+    "RoundLog",
+    "SurtlingCore"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 300,
+   "komfort": 1,
+   "funktionen": [
+    "feuer"
+   ],
+   "rezept": [
+    {
+     "item": "SurtlingCore",
+     "menge": 1
+    },
+    {
+     "item": "ElderBark",
+     "menge": 5
+    },
+    {
+     "item": "FineWood",
+     "menge": 5
+    },
+    {
+     "item": "RoundLog",
+     "menge": 5
+    }
+   ]
+  },
+  {
+   "id": "hearth",
+   "name": {
+    "en": "Hearth",
+    "de": "Feuerstelle"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Stone"
+   ],
+   "bauart": "stein",
+   "haltbarkeit": 1500,
+   "komfort": 2,
+   "funktionen": [
+    "feuer"
+   ],
+   "rezept": [
+    {
+     "item": "Stone",
+     "menge": 15
+    }
+   ]
+  },
+  {
+   "id": "wood_stack",
+   "name": {
+    "en": "Wood Stack",
+    "de": "Holzstoß"
+   },
+   "kategorie": "sonstiges",
+   "station": "keine",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 50
+    }
+   ]
+  },
+  {
+   "id": "wood_fine_stack",
+   "name": {
+    "en": "Finewood Stack",
+    "de": "Edelholzstoß"
+   },
+   "kategorie": "sonstiges",
+   "station": "keine",
+   "materialien": [
+    "FineWood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 10,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 50
+    }
+   ]
+  },
+  {
+   "id": "wood_core_stack",
+   "name": {
+    "en": "Corewood Stack",
+    "de": "Kernholzstoß"
+   },
+   "kategorie": "sonstiges",
+   "station": "keine",
+   "materialien": [
+    "RoundLog"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 10,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "RoundLog",
+     "menge": 50
+    }
+   ]
+  },
+  {
+   "id": "wood_yggdrasil_stack",
+   "name": {
+    "en": "Yggdrasil Wood Stack",
+    "de": "Yggdrasil-Holzstapel"
+   },
+   "kategorie": "sonstiges",
+   "station": "keine",
+   "materialien": [
+    "YggdrasilWood"
+   ],
+   "bauart": "hartholz",
+   "haltbarkeit": 50,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "YggdrasilWood",
+     "menge": 50
+    }
+   ]
+  },
+  {
+   "id": "blackwood_stack",
+   "name": {
+    "en": "Ashwood Stack",
+    "de": "Aschenholzstapel"
+   },
+   "kategorie": "sonstiges",
+   "station": "keine",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 10,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 50
+    }
+   ]
+  },
+  {
+   "id": "stone_pile",
+   "name": {
+    "en": "Stone Pile",
+    "de": "Steinhaufen"
+   },
+   "kategorie": "sonstiges",
+   "station": "keine",
+   "materialien": [
+    "Stone"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Stone",
+     "menge": 50
+    }
+   ]
+  },
+  {
+   "id": "coal_pile",
+   "name": {
+    "en": "Coal Pile",
+    "de": "Kohlehaufen"
+   },
+   "kategorie": "sonstiges",
+   "station": "keine",
+   "materialien": [
+    "Coal"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Coal",
+     "menge": 50
+    }
+   ]
+  },
+  {
+   "id": "blackmarble_pile",
+   "name": {
+    "en": "Black Marble Pile",
+    "de": "Schwarzer Marmorhaufen"
+   },
+   "kategorie": "sonstiges",
+   "station": "keine",
+   "materialien": [
+    "BlackMarble"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 50
+    }
+   ]
+  },
+  {
+   "id": "grausten_pile",
+   "name": {
+    "en": "Grausten Pile",
+    "de": "Grausten-Haufen"
+   },
+   "kategorie": "sonstiges",
+   "station": "keine",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 50
+    }
+   ]
+  },
+  {
+   "id": "skull_pile",
+   "name": {
+    "en": "Pile of Skulls",
+    "de": "Schädelhaufen"
+   },
+   "kategorie": "sonstiges",
+   "station": "keine",
+   "materialien": [
+    "Charredskull"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 25,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Charredskull",
+     "menge": 50
+    }
+   ]
+  },
+  {
+   "id": "bone_stack",
+   "name": {
+    "en": "Bone Stack",
+    "de": "Knochenstapel"
+   },
+   "kategorie": "sonstiges",
+   "station": "keine",
+   "materialien": [
+    "BoneFragments"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 10,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "BoneFragments",
+     "menge": 50
+    }
+   ]
+  },
+  {
+   "id": "piece_cookingstation",
+   "name": {
+    "en": "Cooking Station",
+    "de": "Kochstelle"
+   },
+   "kategorie": "handwerk",
+   "station": "keine",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 20,
+   "komfort": 0,
+   "funktionen": [
+    "verarbeitung"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "piece_cookingstation_iron",
+   "name": {
+    "en": "Iron Cooking Station",
+    "de": "Eiserne Kochstation"
+   },
+   "kategorie": "handwerk",
+   "station": "forge",
+   "materialien": [
+    "Chain",
+    "Iron"
+   ],
+   "bauart": "eisen",
+   "haltbarkeit": 500,
+   "komfort": 0,
+   "funktionen": [
+    "verarbeitung"
+   ],
+   "rezept": [
+    {
+     "item": "Iron",
+     "menge": 3
+    },
+    {
+     "item": "Chain",
+     "menge": 3
+    }
+   ]
+  },
+  {
+   "id": "piece_cauldron",
+   "name": {
+    "en": "Cauldron",
+    "de": "Kessel"
+   },
+   "kategorie": "handwerk",
+   "station": "forge",
+   "materialien": [
+    "Tin"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "station"
+   ],
+   "rezept": [
+    {
+     "item": "Tin",
+     "menge": 10
+    }
+   ]
+  },
+  {
+   "id": "cauldron_ext1_spice",
+   "name": {
+    "en": "Spice Rack",
+    "de": "Gewürzaufhänger"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_workbench",
+   "materialien": [
+    "Carrot",
+    "Dandelion",
+    "Mushroom",
+    "Thistle",
+    "Turnip"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 0,
+   "funktionen": [
+    "erweiterung"
+   ],
+   "rezept": [
+    {
+     "item": "Dandelion",
+     "menge": 3
+    },
+    {
+     "item": "Carrot",
+     "menge": 2
+    },
+    {
+     "item": "Mushroom",
+     "menge": 5
+    },
+    {
+     "item": "Thistle",
+     "menge": 3
+    },
+    {
+     "item": "Turnip",
+     "menge": 3
+    }
+   ]
+  },
+  {
+   "id": "cauldron_ext3_butchertable",
+   "name": {
+    "en": "Butcher's Table",
+    "de": "Metzgertisch"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_workbench",
+   "materialien": [
+    "ElderBark",
+    "FineWood",
+    "RoundLog",
+    "Silver"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "erweiterung"
+   ],
+   "rezept": [
+    {
+     "item": "ElderBark",
+     "menge": 2
+    },
+    {
+     "item": "RoundLog",
+     "menge": 4
+    },
+    {
+     "item": "FineWood",
+     "menge": 4
+    },
+    {
+     "item": "Silver",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "cauldron_ext4_pots",
+   "name": {
+    "en": "Pots and Pans",
+    "de": "Töpfe und Pfannen"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_workbench",
+   "materialien": [
+    "BlackMetal",
+    "Copper",
+    "FineWood",
+    "Iron"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "erweiterung"
+   ],
+   "rezept": [
+    {
+     "item": "Iron",
+     "menge": 5
+    },
+    {
+     "item": "Copper",
+     "menge": 5
+    },
+    {
+     "item": "BlackMetal",
+     "menge": 5
+    },
+    {
+     "item": "FineWood",
+     "menge": 10
+    }
+   ]
+  },
+  {
+   "id": "cauldron_ext5_mortarandpestle",
+   "name": {
+    "en": "Mortar and Pestle",
+    "de": "Mörser und Stößel"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_workbench",
+   "materialien": [
+    "BlackMarble",
+    "FineWood",
+    "RoundLog"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "erweiterung"
+   ],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 8
+    },
+    {
+     "item": "FineWood",
+     "menge": 6
+    },
+    {
+     "item": "RoundLog",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "cauldron_ext6_rollingpins",
+   "name": {
+    "en": "Rolling Pins and Cutting Boards",
+    "de": "Teigrollen und Schneidbretter"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood",
+    "FineWood",
+    "FlametalNew"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "erweiterung"
+   ],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 8
+    },
+    {
+     "item": "FineWood",
+     "menge": 6
+    },
+    {
+     "item": "FlametalNew",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "piece_preptable",
+   "name": {
+    "en": "Food Preparation Table",
+    "de": "Essenszubereitungs-Tisch"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_workbench",
+   "materialien": [
+    "FineWood",
+    "Iron",
+    "LeatherScraps"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 200,
+   "komfort": 0,
+   "funktionen": [
+    "station"
+   ],
+   "rezept": [
+    {
+     "item": "Iron",
+     "menge": 5
+    },
+    {
+     "item": "FineWood",
+     "menge": 20
+    },
+    {
+     "item": "LeatherScraps",
+     "menge": 15
+    }
+   ]
+  },
+  {
+   "id": "piece_oven",
+   "name": {
+    "en": "Stone Oven",
+    "de": "Steinofen"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_artisanstation",
+   "materialien": [
+    "Iron",
+    "Stone",
+    "SurtlingCore"
+   ],
+   "bauart": "stein",
+   "haltbarkeit": 500,
+   "komfort": 0,
+   "funktionen": [
+    "verarbeitung"
+   ],
+   "rezept": [
+    {
+     "item": "Iron",
+     "menge": 15
+    },
+    {
+     "item": "Stone",
+     "menge": 20
+    },
+    {
+     "item": "SurtlingCore",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "piece_workbench",
+   "name": {
+    "en": "Workbench",
+    "de": "Werkbank"
+   },
+   "kategorie": "handwerk",
+   "station": "keine",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 200,
+   "komfort": 0,
+   "funktionen": [
+    "station"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 10
+    }
+   ]
+  },
+  {
+   "id": "piece_workbench_ext1",
+   "name": {
+    "en": "Chopping Block",
+    "de": "Hackklotz"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_workbench",
+   "materialien": [
+    "Flint",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "erweiterung"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 10
+    },
+    {
+     "item": "Flint",
+     "menge": 10
+    }
+   ]
+  },
+  {
+   "id": "piece_workbench_ext2",
+   "name": {
+    "en": "Tanning Rack",
+    "de": "Gerbgestell"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_workbench",
+   "materialien": [
+    "DeerHide",
+    "Flint",
+    "LeatherScraps",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "erweiterung"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 10
+    },
+    {
+     "item": "Flint",
+     "menge": 15
+    },
+    {
+     "item": "LeatherScraps",
+     "menge": 20
+    },
+    {
+     "item": "DeerHide",
+     "menge": 5
+    }
+   ]
+  },
+  {
+   "id": "piece_workbench_ext3",
+   "name": {
+    "en": "Adze",
+    "de": "Dechsel"
+   },
+   "kategorie": "handwerk",
+   "station": "forge",
+   "materialien": [
+    "Bronze",
+    "FineWood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "erweiterung"
+   ],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 10
+    },
+    {
+     "item": "Bronze",
+     "menge": 3
+    }
+   ]
+  },
+  {
+   "id": "piece_workbench_ext4",
+   "name": {
+    "en": "Tool Shelf",
+    "de": "Werkzeugregal"
+   },
+   "kategorie": "handwerk",
+   "station": "forge",
+   "materialien": [
+    "FineWood",
+    "Iron",
+    "Obsidian"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "erweiterung"
+   ],
+   "rezept": [
+    {
+     "item": "Iron",
+     "menge": 4
+    },
+    {
+     "item": "FineWood",
+     "menge": 10
+    },
+    {
+     "item": "Obsidian",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "piece_stonecutter",
+   "name": {
+    "en": "Stonecutter",
+    "de": "Steinmetz"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_workbench",
+   "materialien": [
+    "Iron",
+    "Stone",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 200,
+   "komfort": 0,
+   "funktionen": [
+    "station"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 10
+    },
+    {
+     "item": "Iron",
+     "menge": 2
+    },
+    {
+     "item": "Stone",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "piece_artisanstation",
+   "name": {
+    "en": "Artisan Table",
+    "de": "Handwerkstisch"
+   },
+   "kategorie": "handwerk",
+   "station": "keine",
+   "materialien": [
+    "DragonTear",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 200,
+   "komfort": 0,
+   "funktionen": [
+    "station"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 10
+    },
+    {
+     "item": "DragonTear",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "artisan_ext1",
+   "name": {
+    "en": "Artisan Press",
+    "de": "Handwerkspresse"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_artisanstation",
+   "materialien": [
+    "BlackMarble",
+    "Bronze",
+    "QueenDrop"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "erweiterung"
+   ],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 5
+    },
+    {
+     "item": "Bronze",
+     "menge": 5
+    },
+    {
+     "item": "QueenDrop",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "forge",
+   "name": {
+    "en": "Forge",
+    "de": "Schmiede"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_workbench",
+   "materialien": [
+    "Coal",
+    "Copper",
+    "Stone",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 200,
+   "komfort": 0,
+   "funktionen": [
+    "station"
+   ],
+   "rezept": [
+    {
+     "item": "Stone",
+     "menge": 4
+    },
+    {
+     "item": "Coal",
+     "menge": 4
+    },
+    {
+     "item": "Wood",
+     "menge": 10
+    },
+    {
+     "item": "Copper",
+     "menge": 6
+    }
+   ]
+  },
+  {
+   "id": "forge_ext1",
+   "name": {
+    "en": "Forge Bellows",
+    "de": "Schmiede-Blasebalg"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_workbench",
+   "materialien": [
+    "Chain",
+    "DeerHide",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "erweiterung"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 5
+    },
+    {
+     "item": "DeerHide",
+     "menge": 5
+    },
+    {
+     "item": "Chain",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "forge_ext2",
+   "name": {
+    "en": "Anvils",
+    "de": "Ambosse"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_workbench",
+   "materialien": [
+    "Bronze",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "erweiterung"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 5
+    },
+    {
+     "item": "Bronze",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "forge_ext3",
+   "name": {
+    "en": "Grinding Wheel",
+    "de": "Schleifscheibe"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_workbench",
+   "materialien": [
+    "SharpeningStone",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "erweiterung"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 25
+    },
+    {
+     "item": "SharpeningStone",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "forge_ext4",
+   "name": {
+    "en": "Smith's Anvil",
+    "de": "Schmiedeamboss"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_workbench",
+   "materialien": [
+    "Iron",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 1000,
+   "komfort": 0,
+   "funktionen": [
+    "erweiterung"
+   ],
+   "rezept": [
+    {
+     "item": "Iron",
+     "menge": 20
+    },
+    {
+     "item": "Wood",
+     "menge": 5
+    }
+   ]
+  },
+  {
+   "id": "forge_ext5",
+   "name": {
+    "en": "Forge Cooler",
+    "de": "Schmiede-Kühlvorrichtung"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_workbench",
+   "materialien": [
+    "Copper",
+    "FineWood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "erweiterung"
+   ],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 25
+    },
+    {
+     "item": "Copper",
+     "menge": 10
+    }
+   ]
+  },
+  {
+   "id": "forge_ext6",
+   "name": {
+    "en": "Forge Tool Rack",
+    "de": "Schmiede-Werkzeuggestell"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_workbench",
+   "materialien": [
+    "Iron",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "erweiterung"
+   ],
+   "rezept": [
+    {
+     "item": "Iron",
+     "menge": 15
+    },
+    {
+     "item": "Wood",
+     "menge": 10
+    }
+   ]
+  },
+  {
+   "id": "smelter",
+   "name": {
+    "en": "Smelter",
+    "de": "Schmelzofen"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_workbench",
+   "materialien": [
+    "Stone",
+    "SurtlingCore"
+   ],
+   "bauart": "stein",
+   "haltbarkeit": 2000,
+   "komfort": 0,
+   "funktionen": [
+    "verarbeitung"
+   ],
+   "rezept": [
+    {
+     "item": "Stone",
+     "menge": 20
+    },
+    {
+     "item": "SurtlingCore",
+     "menge": 5
+    }
+   ]
+  },
+  {
+   "id": "blastfurnace",
+   "name": {
+    "en": "Blast Furnace",
+    "de": "Hochofen"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_artisanstation",
+   "materialien": [
+    "FineWood",
+    "Iron",
+    "Stone",
+    "SurtlingCore"
+   ],
+   "bauart": "stein",
+   "haltbarkeit": 2000,
+   "komfort": 0,
+   "funktionen": [
+    "verarbeitung"
+   ],
+   "rezept": [
+    {
+     "item": "Stone",
+     "menge": 20
+    },
+    {
+     "item": "SurtlingCore",
+     "menge": 5
+    },
+    {
+     "item": "Iron",
+     "menge": 10
+    },
+    {
+     "item": "FineWood",
+     "menge": 20
+    }
+   ]
+  },
+  {
+   "id": "eitrrefinery",
+   "name": {
+    "en": "Eitr Refinery",
+    "de": "Eitr-Raffinerie"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_workbench",
+   "materialien": [
+    "BlackCore",
+    "BlackMarble",
+    "BlackMetal",
+    "Sap",
+    "YggdrasilWood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 1000,
+   "komfort": 0,
+   "funktionen": [
+    "verarbeitung"
+   ],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 20
+    },
+    {
+     "item": "BlackMetal",
+     "menge": 5
+    },
+    {
+     "item": "YggdrasilWood",
+     "menge": 10
+    },
+    {
+     "item": "BlackCore",
+     "menge": 5
+    },
+    {
+     "item": "Sap",
+     "menge": 3
+    }
+   ]
+  },
+  {
+   "id": "blackforge",
+   "name": {
+    "en": "Black Forge",
+    "de": "Schwarzschmiede"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_workbench",
+   "materialien": [
+    "BlackCore",
+    "BlackMarble",
+    "YggdrasilWood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 200,
+   "komfort": 0,
+   "funktionen": [
+    "station"
+   ],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 10
+    },
+    {
+     "item": "YggdrasilWood",
+     "menge": 10
+    },
+    {
+     "item": "BlackCore",
+     "menge": 5
+    }
+   ]
+  },
+  {
+   "id": "blackforge_ext1",
+   "name": {
+    "en": "Black Forge Cooler",
+    "de": "Schwarzschmiede-Kühler"
+   },
+   "kategorie": "handwerk",
+   "station": "blackforge",
+   "materialien": [
+    "BlackMarble",
+    "Copper",
+    "Iron"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "erweiterung"
+   ],
+   "rezept": [
+    {
+     "item": "Iron",
+     "menge": 5
+    },
+    {
+     "item": "Copper",
+     "menge": 5
+    },
+    {
+     "item": "BlackMarble",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "blackforge_ext2_vise",
+   "name": {
+    "en": "Vice",
+    "de": "Schraubstock"
+   },
+   "kategorie": "handwerk",
+   "station": "blackforge",
+   "materialien": [
+    "Copper",
+    "Iron",
+    "MechanicalSpring"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "erweiterung"
+   ],
+   "rezept": [
+    {
+     "item": "Iron",
+     "menge": 5
+    },
+    {
+     "item": "Copper",
+     "menge": 8
+    },
+    {
+     "item": "MechanicalSpring",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "blackforge_ext3_metalcutter",
+   "name": {
+    "en": "Metal Cutter",
+    "de": "Metallschneider"
+   },
+   "kategorie": "handwerk",
+   "station": "blackforge",
+   "materialien": [
+    "BlackMarble",
+    "Blackwood",
+    "CharredBone",
+    "FlametalNew"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "erweiterung"
+   ],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 5
+    },
+    {
+     "item": "FlametalNew",
+     "menge": 5
+    },
+    {
+     "item": "Blackwood",
+     "menge": 5
+    },
+    {
+     "item": "CharredBone",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "blackforge_ext4_gemcutter",
+   "name": {
+    "en": "Gem Cutter",
+    "de": "Juwelenschneider"
+   },
+   "kategorie": "handwerk",
+   "station": "blackforge",
+   "materialien": [
+    "Blackwood",
+    "FlametalNew",
+    "GemstoneRed",
+    "MorgenSinew"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "erweiterung"
+   ],
+   "rezept": [
+    {
+     "item": "FlametalNew",
+     "menge": 5
+    },
+    {
+     "item": "Blackwood",
+     "menge": 8
+    },
+    {
+     "item": "MorgenSinew",
+     "menge": 2
+    },
+    {
+     "item": "GemstoneRed",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "charcoal_kiln",
+   "name": {
+    "en": "Charcoal Kiln",
+    "de": "Kohlenmeiler"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_workbench",
+   "materialien": [
+    "Stone",
+    "SurtlingCore"
+   ],
+   "bauart": "stein",
+   "haltbarkeit": 1500,
+   "komfort": 0,
+   "funktionen": [
+    "verarbeitung"
+   ],
+   "rezept": [
+    {
+     "item": "Stone",
+     "menge": 20
+    },
+    {
+     "item": "SurtlingCore",
+     "menge": 5
+    }
+   ]
+  },
+  {
+   "id": "windmill",
+   "name": {
+    "en": "Windmill",
+    "de": "Windmühle"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_artisanstation",
+   "materialien": [
+    "IronNails",
+    "Stone",
+    "Wood"
+   ],
+   "bauart": "stein",
+   "haltbarkeit": 1000,
+   "komfort": 0,
+   "funktionen": [
+    "verarbeitung"
+   ],
+   "rezept": [
+    {
+     "item": "Stone",
+     "menge": 20
+    },
+    {
+     "item": "Wood",
+     "menge": 30
+    },
+    {
+     "item": "IronNails",
+     "menge": 30
+    }
+   ]
+  },
+  {
+   "id": "piece_spinningwheel",
+   "name": {
+    "en": "Spinning Wheel",
+    "de": "Spinnrad"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_artisanstation",
+   "materialien": [
+    "FineWood",
+    "IronNails",
+    "LeatherScraps"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 200,
+   "komfort": 0,
+   "funktionen": [
+    "verarbeitung"
+   ],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 20
+    },
+    {
+     "item": "IronNails",
+     "menge": 10
+    },
+    {
+     "item": "LeatherScraps",
+     "menge": 5
+    }
+   ]
+  },
+  {
+   "id": "wood_floor_1x1",
+   "name": {
+    "en": "Wood Floor 1x1",
+    "de": "Holzboden 1x1"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "wood_floor",
+   "name": {
+    "en": "Wood Floor 2x2",
+    "de": "Holzboden 2x2"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_stair",
+   "name": {
+    "en": "Wood Stairs",
+    "de": "Holzstufen"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_stepladder",
+   "name": {
+    "en": "Wood Ladder",
+    "de": "Holzleiter"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_wall_quarter",
+   "name": {
+    "en": "Wood Wall 1x1",
+    "de": "Holzwand 1x1"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "wood_wall_half",
+   "name": {
+    "en": "Wood Wall Half",
+    "de": "Holzwand (halb)"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "woodwall",
+   "name": {
+    "en": "Wood Wall",
+    "de": "Holzwand"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_wall_roof",
+   "name": {
+    "en": "Wood Wall 26°",
+    "de": "Holzwand 26°"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_wall_roof_upsidedown",
+   "name": {
+    "en": "Wood Wall 26° (Inverted)",
+    "de": "Holzwand 26° (invertiert)"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_wall_roof_top",
+   "name": {
+    "en": "Wood Roof Cross 26°",
+    "de": "Holzdach 26°-Kreuz"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_wall_roof_45",
+   "name": {
+    "en": "Wood Wall 45°",
+    "de": "Holzwand 45°"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_wall_roof_45_upsidedown",
+   "name": {
+    "en": "Wood Wall 45° (Inverted)",
+    "de": "Holzwand 45° (invertiert)"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_wall_roof_top_45",
+   "name": {
+    "en": "Wood Roof Cross 45°",
+    "de": "Holzdach 45°-Kreuz"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_roof",
+   "name": {
+    "en": "Thatch Roof 26°",
+    "de": "Strohdach 26°"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_roof_top",
+   "name": {
+    "en": "Thatch Roof Ridge 26°",
+    "de": "Strohdachfirst 26°"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_roof_ocorner",
+   "name": {
+    "en": "Thatch Roof Outer Corner 26°",
+    "de": "Strohdach 26°-Außenecke"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_roof_icorner",
+   "name": {
+    "en": "Thatch Roof Inner Corner 26°",
+    "de": "Strohdach 26°-Innenecke"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_roof_45",
+   "name": {
+    "en": "Thatch Roof 45°",
+    "de": "Strohdach 45°"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_roof_top_45",
+   "name": {
+    "en": "Thatch Roof Ridge 45°",
+    "de": "Strohdachfirst 45°"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_roof_ocorner_45",
+   "name": {
+    "en": "Thatch Roof Outer Corner 45°",
+    "de": "Strohdach 45°-Außenecke"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_roof_icorner_45",
+   "name": {
+    "en": "Thatch Roof Inner Corner 45°",
+    "de": "Strohdach 45°-Innenecke"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_pole",
+   "name": {
+    "en": "Wood Pole 1 m",
+    "de": "Holzpfosten 1 m"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "wood_pole2",
+   "name": {
+    "en": "Wood Pole 2 m",
+    "de": "Holzpfosten 2 m"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_beam_1",
+   "name": {
+    "en": "Wood Beam 1 m",
+    "de": "Holzbalken 1 m"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "wood_beam",
+   "name": {
+    "en": "Wood Beam 2 m",
+    "de": "Holzbalken 2 m"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_beam_26",
+   "name": {
+    "en": "Wood Beam 26°",
+    "de": "Holzbalken 26°"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_beam_45",
+   "name": {
+    "en": "Wood Beam 45°",
+    "de": "Holzbalken 45°"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_dragon1",
+   "name": {
+    "en": "Wood Dragon Adornment",
+    "de": "Hölzerne Drachenverzierung"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_workbench",
+   "materialien": [
+    "FineWood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 10
+    }
+   ]
+  },
+  {
+   "id": "wood_door",
+   "name": {
+    "en": "Wood Door",
+    "de": "Holztür"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [
+    "tuer"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "wood_gate",
+   "name": {
+    "en": "Wood Gate",
+    "de": "Holztor"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [
+    "tuer"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 12
+    }
+   ]
+  },
+  {
+   "id": "darkwood_gate",
+   "name": {
+    "en": "Darkwood Gate",
+    "de": "Dunkelholztor"
+   },
+   "kategorie": "bau",
+   "station": "forge",
+   "materialien": [
+    "Iron",
+    "Tar",
+    "Wood"
+   ],
+   "bauart": "hartholz",
+   "haltbarkeit": 1000,
+   "komfort": 0,
+   "funktionen": [
+    "tuer"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 16
+    },
+    {
+     "item": "Iron",
+     "menge": 4
+    },
+    {
+     "item": "Tar",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "piece_hexagonal_door",
+   "name": {
+    "en": "Hexagonal Gate",
+    "de": "Hexagonales Tor"
+   },
+   "kategorie": "bau",
+   "station": "blackforge",
+   "materialien": [
+    "Copper",
+    "YggdrasilWood"
+   ],
+   "bauart": "hartholz",
+   "haltbarkeit": 1500,
+   "komfort": 0,
+   "funktionen": [
+    "tuer"
+   ],
+   "rezept": [
+    {
+     "item": "YggdrasilWood",
+     "menge": 8
+    },
+    {
+     "item": "Copper",
+     "menge": 8
+    }
+   ]
+  },
+  {
+   "id": "wood_window",
+   "name": {
+    "en": "Wood Shutter",
+    "de": "Holzklappe"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "BronzeNails",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [
+    "tuer"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 4
+    },
+    {
+     "item": "BronzeNails",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_pole_log",
+   "name": {
+    "en": "Log Pole 2 m",
+    "de": "Holzpfahl 2 m"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "RoundLog"
+   ],
+   "bauart": "hartholz",
+   "haltbarkeit": 500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "RoundLog",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "wood_pole_log_4",
+   "name": {
+    "en": "Log Pole 4 m",
+    "de": "Holzpfahl 4 m"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "RoundLog"
+   ],
+   "bauart": "hartholz",
+   "haltbarkeit": 500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "RoundLog",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_wall_log",
+   "name": {
+    "en": "Log Beam 2 m",
+    "de": "Rundholzbalken 2 m"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "RoundLog"
+   ],
+   "bauart": "hartholz",
+   "haltbarkeit": 500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "RoundLog",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "wood_wall_log_4x0.5",
+   "name": {
+    "en": "Log Beam 4 m",
+    "de": "Rundholzbalken 4 m"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "RoundLog"
+   ],
+   "bauart": "hartholz",
+   "haltbarkeit": 500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "RoundLog",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_log_26",
+   "name": {
+    "en": "Log Beam 26°",
+    "de": "Rundholzbalken 26 °"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "RoundLog"
+   ],
+   "bauart": "hartholz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "RoundLog",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "wood_log_45",
+   "name": {
+    "en": "Log Beam 45°",
+    "de": "Rundholzbalken 45 °"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "RoundLog"
+   ],
+   "bauart": "hartholz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "RoundLog",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "darkwood_roof",
+   "name": {
+    "en": "Shingle Roof 26°",
+    "de": "Schindeldach 26°"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Tar",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    },
+    {
+     "item": "Tar",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "darkwood_roof_top",
+   "name": {
+    "en": "Shingle Roof Ridge 26°",
+    "de": "Schindeldachfirst 26°"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Tar",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    },
+    {
+     "item": "Tar",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "darkwood_roof_ocorner",
+   "name": {
+    "en": "Shingle Roof Outer Corner 26°",
+    "de": "Schindeldach 26°-Außenecke"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Tar",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    },
+    {
+     "item": "Tar",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "darkwood_roof_icorner",
+   "name": {
+    "en": "Shingle Roof Inner Corner 26°",
+    "de": "Schindeldach 26°-Innenecke"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Tar",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    },
+    {
+     "item": "Tar",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "darkwood_roof_45",
+   "name": {
+    "en": "Shingle Roof 45°",
+    "de": "Schindeldach 45°"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Tar",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    },
+    {
+     "item": "Tar",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "darkwood_roof_top_45",
+   "name": {
+    "en": "Shingle Roof Ridge 45°",
+    "de": "Schindeldachfirst 45°"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Tar",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    },
+    {
+     "item": "Tar",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "darkwood_roof_ocorner_45",
+   "name": {
+    "en": "Shingle Roof Outer Corner 45°",
+    "de": "Schindeldach 45°-Außenecke"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Tar",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    },
+    {
+     "item": "Tar",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "darkwood_roof_icorner_45",
+   "name": {
+    "en": "Shingle Roof Inner Corner 45°",
+    "de": "Schindeldach 45°-Innenecke"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Tar",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    },
+    {
+     "item": "Tar",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "darkwood_pole",
+   "name": {
+    "en": "Darkwood Pole 2m",
+    "de": "Dunkelholzpfosten 2 m"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Tar",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    },
+    {
+     "item": "Tar",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "darkwood_pole4",
+   "name": {
+    "en": "Darkwood Pole 4m",
+    "de": "Dunkelholzpfosten 4 m"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Tar",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 800,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 4
+    },
+    {
+     "item": "Tar",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "darkwood_beam",
+   "name": {
+    "en": "Darkwood Beam 2 m",
+    "de": "Dunkelholzbalken 2 m"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Tar",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    },
+    {
+     "item": "Tar",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "darkwood_beam_26",
+   "name": {
+    "en": "Darkwood Beam 26°",
+    "de": "Dunkelholzbalken, 26°"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Tar",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    },
+    {
+     "item": "Tar",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "darkwood_beam_45",
+   "name": {
+    "en": "Darkwood Beam 45°",
+    "de": "Dunkelholzbalken, 45°"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Tar",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    },
+    {
+     "item": "Tar",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "darkwood_beam4x4",
+   "name": {
+    "en": "Darkwood Beam 4 m",
+    "de": "Dunkelholzbalken 4 m"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Tar",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 4
+    },
+    {
+     "item": "Tar",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "darkwood_decowall",
+   "name": {
+    "en": "Carved Darkwood Divider",
+    "de": "Geschnitzter Dunkelholztrenner"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "FineWood",
+    "Tar"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 2
+    },
+    {
+     "item": "Tar",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "darkwood_arch",
+   "name": {
+    "en": "Darkwood Arch",
+    "de": "Dunkelholzbogen"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Tar",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    },
+    {
+     "item": "Tar",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "darkwood_raven",
+   "name": {
+    "en": "Raven Adornment",
+    "de": "Rabenverzierung"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_workbench",
+   "materialien": [
+    "FineWood",
+    "Tar"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 10
+    },
+    {
+     "item": "Tar",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "darkwood_wolf",
+   "name": {
+    "en": "Wolf Adornment",
+    "de": "Wolfsverzierung"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_workbench",
+   "materialien": [
+    "FineWood",
+    "Tar"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 10
+    },
+    {
+     "item": "Tar",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "wood_fence",
+   "name": {
+    "en": "Roundpole Fence",
+    "de": "Skigard"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 200,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "stake_wall",
+   "name": {
+    "en": "Stakewall",
+    "de": "Palisadenwall"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 1000,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "piece_dvergr_stake_wall",
+   "name": {
+    "en": "Dvergr Stakewall",
+    "de": "Dvergr-Palisadenwand"
+   },
+   "kategorie": "sonstiges",
+   "station": "blackforge",
+   "materialien": [
+    "Iron",
+    "YggdrasilWood"
+   ],
+   "bauart": "hartholz",
+   "haltbarkeit": 2000,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "YggdrasilWood",
+     "menge": 8
+    },
+    {
+     "item": "Iron",
+     "menge": 8
+    }
+   ]
+  },
+  {
+   "id": "piece_sharpstakes",
+   "name": {
+    "en": "Sharp Stakes",
+    "de": "Scharfe Pfähle"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_workbench",
+   "materialien": [
+    "RoundLog",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 200,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 6
+    },
+    {
+     "item": "RoundLog",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "piece_stakewall_blackwood",
+   "name": {
+    "en": "Ashwood Stakewall",
+    "de": "Aschenholz-Palisadenwall"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 450,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 6
+    }
+   ]
+  },
+  {
+   "id": "piece_dvergr_sharpstakes",
+   "name": {
+    "en": "Dvergr Sharp Stakes",
+    "de": "Dvergr-Spitzpfahl"
+   },
+   "kategorie": "sonstiges",
+   "station": "blackforge",
+   "materialien": [
+    "Iron",
+    "YggdrasilWood"
+   ],
+   "bauart": "hartholz",
+   "haltbarkeit": 500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "YggdrasilWood",
+     "menge": 5
+    },
+    {
+     "item": "Iron",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "stone_wall_1x1",
+   "name": {
+    "en": "Stone Wall 1x1",
+    "de": "Steinwand 1x1"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Stone"
+   ],
+   "bauart": "stein",
+   "haltbarkeit": 1500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Stone",
+     "menge": 3
+    }
+   ]
+  },
+  {
+   "id": "stone_wall_2x1",
+   "name": {
+    "en": "Stone Wall 2x1",
+    "de": "Steinwand 2x1"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Stone"
+   ],
+   "bauart": "stein",
+   "haltbarkeit": 1500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Stone",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "stone_wall_4x2",
+   "name": {
+    "en": "Stone Wall 4x2",
+    "de": "Steinwand 4x2"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Stone"
+   ],
+   "bauart": "stein",
+   "haltbarkeit": 1500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Stone",
+     "menge": 6
+    }
+   ]
+  },
+  {
+   "id": "stone_pillar",
+   "name": {
+    "en": "Stone Pillar",
+    "de": "Steinsäule"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Stone"
+   ],
+   "bauart": "stein",
+   "haltbarkeit": 1500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Stone",
+     "menge": 5
+    }
+   ]
+  },
+  {
+   "id": "stone_arch",
+   "name": {
+    "en": "Stone Arch",
+    "de": "Steinbogen"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Stone"
+   ],
+   "bauart": "stein",
+   "haltbarkeit": 1500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Stone",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "stone_floor_2x2",
+   "name": {
+    "en": "Stone Floor 2x2",
+    "de": "Steinboden 2x2"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Stone"
+   ],
+   "bauart": "stein",
+   "haltbarkeit": 1500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Stone",
+     "menge": 6
+    }
+   ]
+  },
+  {
+   "id": "stone_stair",
+   "name": {
+    "en": "Stone Stair",
+    "de": "Steinstufen"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Stone"
+   ],
+   "bauart": "stein",
+   "haltbarkeit": 1500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Stone",
+     "menge": 8
+    }
+   ]
+  },
+  {
+   "id": "blackmarble_1x1",
+   "name": {
+    "en": "Black Marble 1x1x1",
+    "de": "Schwarze Marmor 1x1x1"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "BlackMarble"
+   ],
+   "bauart": "marmor",
+   "haltbarkeit": 1500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "blackmarble_2x1x1",
+   "name": {
+    "en": "Black Marble 2x1x1",
+    "de": "Schwarzer Marmor 2x1x1"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "BlackMarble"
+   ],
+   "bauart": "marmor",
+   "haltbarkeit": 1500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "blackmarble_2x2x2",
+   "name": {
+    "en": "Black Marble 2x2x2",
+    "de": "Schwarzer Marmor 2x2x2"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "BlackMarble"
+   ],
+   "bauart": "marmor",
+   "haltbarkeit": 1500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 8
+    }
+   ]
+  },
+  {
+   "id": "blackmarble_floor",
+   "name": {
+    "en": "Black Marble Floor",
+    "de": "Schwarzer Marmorboden"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "BlackMarble"
+   ],
+   "bauart": "marmor",
+   "haltbarkeit": 1500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "blackmarble_floor_triangle",
+   "name": {
+    "en": "Black Marble Floor Triangle",
+    "de": "Schwarzer Marmorboden, Dreieck"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "BlackMarble"
+   ],
+   "bauart": "marmor",
+   "haltbarkeit": 1500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 3
+    }
+   ]
+  },
+  {
+   "id": "blackmarble_stair",
+   "name": {
+    "en": "Black Marble Stair",
+    "de": "Schwarze Marmortreppe"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "BlackMarble"
+   ],
+   "bauart": "marmor",
+   "haltbarkeit": 1500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 8
+    }
+   ]
+  },
+  {
+   "id": "blackmarble_tip",
+   "name": {
+    "en": "Black Marble Quarter Spire",
+    "de": "Schwarze Marmorspitze (Viertel)"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "BlackMarble"
+   ],
+   "bauart": "marmor",
+   "haltbarkeit": 500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "blackmarble_base_1",
+   "name": {
+    "en": "Black Marble Plinth",
+    "de": "Schwarzer Marmorsockel"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "BlackMarble"
+   ],
+   "bauart": "marmor",
+   "haltbarkeit": 1500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 5
+    }
+   ]
+  },
+  {
+   "id": "blackmarble_basecorner",
+   "name": {
+    "en": "Black Marble Plinth Corner",
+    "de": "Schwarzer Marmorsockel, Ecke"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "BlackMarble"
+   ],
+   "bauart": "marmor",
+   "haltbarkeit": 1500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 6
+    }
+   ]
+  },
+  {
+   "id": "blackmarble_out_1",
+   "name": {
+    "en": "Black Marble Cornice",
+    "de": "Schwarzes Marmorgesims"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "BlackMarble"
+   ],
+   "bauart": "marmor",
+   "haltbarkeit": 1500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 5
+    }
+   ]
+  },
+  {
+   "id": "blackmarble_outcorner",
+   "name": {
+    "en": "Black Marble Cornice Corner",
+    "de": "Schwarzes Marmorgesims, Ecke"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "BlackMarble"
+   ],
+   "bauart": "marmor",
+   "haltbarkeit": 1500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 6
+    }
+   ]
+  },
+  {
+   "id": "blackmarble_arch",
+   "name": {
+    "en": "Black Marble Arch",
+    "de": "Schwarzes Marmorgewölbe"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "BlackMarble"
+   ],
+   "bauart": "marmor",
+   "haltbarkeit": 1500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 5
+    }
+   ]
+  },
+  {
+   "id": "blackmarble_column_1",
+   "name": {
+    "en": "Black Marble Column Small",
+    "de": "Schwarze Marmorsäule, klein"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "BlackMarble"
+   ],
+   "bauart": "marmor",
+   "haltbarkeit": 1500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "blackmarble_column_2",
+   "name": {
+    "en": "Black Marble Column Wide",
+    "de": "Schwarze Marmorsäule, breit"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "BlackMarble"
+   ],
+   "bauart": "marmor",
+   "haltbarkeit": 1500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "iron_floor_1x1_v2",
+   "name": {
+    "en": "Cage Floor 1x1",
+    "de": "Käfigboden 1x1"
+   },
+   "kategorie": "steinbau",
+   "station": "forge",
+   "materialien": [
+    "Iron"
+   ],
+   "bauart": "eisen",
+   "haltbarkeit": 500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Iron",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "iron_floor_2x2",
+   "name": {
+    "en": "Cage Floor 2x2",
+    "de": "Käfigboden 2x2"
+   },
+   "kategorie": "steinbau",
+   "station": "forge",
+   "materialien": [
+    "Iron"
+   ],
+   "bauart": "eisen",
+   "haltbarkeit": 1000,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Iron",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "iron_wall_1x1",
+   "name": {
+    "en": "Cage Wall 1x1",
+    "de": "Käfigwand 1x1"
+   },
+   "kategorie": "steinbau",
+   "station": "forge",
+   "materialien": [
+    "Iron"
+   ],
+   "bauart": "eisen",
+   "haltbarkeit": 500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Iron",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "iron_wall_2x2",
+   "name": {
+    "en": "Cage Wall 2x2",
+    "de": "Käfigwand 2x2"
+   },
+   "kategorie": "steinbau",
+   "station": "forge",
+   "materialien": [
+    "Iron"
+   ],
+   "bauart": "eisen",
+   "haltbarkeit": 1000,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Iron",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "piece_dvergr_metal_wall_2x2",
+   "name": {
+    "en": "Dvergr Metal Wall",
+    "de": "Dvergr-Metallwall"
+   },
+   "kategorie": "steinbau",
+   "station": "blackforge",
+   "materialien": [
+    "Copper"
+   ],
+   "bauart": "eisen",
+   "haltbarkeit": 1000,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Copper",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "woodiron_pole",
+   "name": {
+    "en": "Wood Iron Pole",
+    "de": "Holzeisenpfosten"
+   },
+   "kategorie": "bau",
+   "station": "forge",
+   "materialien": [
+    "Iron",
+    "Wood"
+   ],
+   "bauart": "eisen",
+   "haltbarkeit": 2000,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    },
+    {
+     "item": "Iron",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "woodiron_beam",
+   "name": {
+    "en": "Wood Iron Beam",
+    "de": "Holzeisenbalken"
+   },
+   "kategorie": "bau",
+   "station": "forge",
+   "materialien": [
+    "Iron",
+    "Wood"
+   ],
+   "bauart": "eisen",
+   "haltbarkeit": 2000,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    },
+    {
+     "item": "Iron",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "woodiron_beam_26",
+   "name": {
+    "en": "Wood Iron Beam 26°",
+    "de": "Holzeisenbalken, 26°"
+   },
+   "kategorie": "bau",
+   "station": "forge",
+   "materialien": [
+    "Iron",
+    "Wood"
+   ],
+   "bauart": "eisen",
+   "haltbarkeit": 2000,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    },
+    {
+     "item": "Iron",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "woodiron_beam_45",
+   "name": {
+    "en": "Wood Iron Beam 45°",
+    "de": "Holzeisenbalken, 45°"
+   },
+   "kategorie": "bau",
+   "station": "forge",
+   "materialien": [
+    "Iron",
+    "Wood"
+   ],
+   "bauart": "eisen",
+   "haltbarkeit": 2000,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    },
+    {
+     "item": "Iron",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "iron_grate",
+   "name": {
+    "en": "Iron Gate",
+    "de": "Eisentor"
+   },
+   "kategorie": "steinbau",
+   "station": "forge",
+   "materialien": [
+    "Iron"
+   ],
+   "bauart": "eisen",
+   "haltbarkeit": 2000,
+   "komfort": 0,
+   "funktionen": [
+    "tuer"
+   ],
+   "rezept": [
+    {
+     "item": "Iron",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "piece_trap_troll",
+   "name": {
+    "en": "Trap",
+    "de": "Falle"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_workbench",
+   "materialien": [
+    "BlackMetal",
+    "BronzeNails",
+    "MechanicalSpring"
+   ],
+   "bauart": "eisen",
+   "haltbarkeit": 300,
+   "komfort": 0,
+   "funktionen": [
+    "verteidigung"
+   ],
+   "rezept": [
+    {
+     "item": "BlackMetal",
+     "menge": 5
+    },
+    {
+     "item": "BronzeNails",
+     "menge": 10
+    },
+    {
+     "item": "MechanicalSpring",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_turret",
+   "name": {
+    "en": "Ballista",
+    "de": "Balliste"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_workbench",
+   "materialien": [
+    "BlackMetal",
+    "MechanicalSpring",
+    "YggdrasilWood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [
+    "verteidigung"
+   ],
+   "rezept": [
+    {
+     "item": "BlackMetal",
+     "menge": 10
+    },
+    {
+     "item": "YggdrasilWood",
+     "menge": 10
+    },
+    {
+     "item": "MechanicalSpring",
+     "menge": 3
+    }
+   ]
+  },
+  {
+   "id": "bed",
+   "name": {
+    "en": "Bed",
+    "de": "Bett"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 1,
+   "funktionen": [
+    "bett"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 8
+    }
+   ]
+  },
+  {
+   "id": "piece_bed02",
+   "name": {
+    "en": "Dragon Bed",
+    "de": "Drachenbett"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "DeerHide",
+    "Feathers",
+    "FineWood",
+    "IronNails",
+    "WolfPelt"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 300,
+   "komfort": 2,
+   "funktionen": [
+    "bett"
+   ],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 40
+    },
+    {
+     "item": "DeerHide",
+     "menge": 7
+    },
+    {
+     "item": "WolfPelt",
+     "menge": 4
+    },
+    {
+     "item": "Feathers",
+     "menge": 10
+    },
+    {
+     "item": "IronNails",
+     "menge": 15
+    }
+   ]
+  },
+  {
+   "id": "ashwood_bed",
+   "name": {
+    "en": "Ashwood Bed",
+    "de": "Aschenholzbett"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "AskHide",
+    "Blackwood",
+    "LoxPelt"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 1,
+   "funktionen": [
+    "bett"
+   ],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 8
+    },
+    {
+     "item": "LoxPelt",
+     "menge": 2
+    },
+    {
+     "item": "AskHide",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "piece_chest_wood",
+   "name": {
+    "en": "Chest",
+    "de": "Truhe"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "lager"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 10
+    }
+   ]
+  },
+  {
+   "id": "piece_chest",
+   "name": {
+    "en": "Reinforced Chest",
+    "de": "Verstärkte Truhe"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "FineWood",
+    "Iron"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 1000,
+   "komfort": 0,
+   "funktionen": [
+    "lager"
+   ],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 10
+    },
+    {
+     "item": "Iron",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "piece_chest_private",
+   "name": {
+    "en": "Personal Chest",
+    "de": "Persönliche Truhe"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "FineWood",
+    "Iron"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 10000,
+   "komfort": 0,
+   "funktionen": [
+    "lager"
+   ],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 10
+    },
+    {
+     "item": "Iron",
+     "menge": 8
+    }
+   ]
+  },
+  {
+   "id": "piece_chest_blackmetal",
+   "name": {
+    "en": "Black Metal Chest",
+    "de": "Schwarzmetall-Truhe"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "BlackMetal",
+    "Tar",
+    "Wood"
+   ],
+   "bauart": "eisen",
+   "haltbarkeit": 1000,
+   "komfort": 0,
+   "funktionen": [
+    "lager"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 10
+    },
+    {
+     "item": "Tar",
+     "menge": 2
+    },
+    {
+     "item": "BlackMetal",
+     "menge": 6
+    }
+   ]
+  },
+  {
+   "id": "piece_chest_barrel",
+   "name": {
+    "en": "Barrel",
+    "de": "Fass"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "BarrelRings",
+    "Wood"
+   ],
+   "bauart": "eisen",
+   "haltbarkeit": 200,
+   "komfort": 0,
+   "funktionen": [
+    "lager"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 10
+    },
+    {
+     "item": "BarrelRings",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_chair",
+   "name": {
+    "en": "Stool",
+    "de": "Hocker"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "FineWood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 1,
+   "funktionen": [
+    "sitz"
+   ],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "piece_chair02",
+   "name": {
+    "en": "Wood Chair",
+    "de": "Stuhl"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "FineWood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 2,
+   "funktionen": [
+    "sitz"
+   ],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "piece_chair03",
+   "name": {
+    "en": "Darkwood Chair",
+    "de": "Dunkelholzstuhl"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "DeerHide",
+    "FineWood",
+    "IronNails",
+    "Tar"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 200,
+   "komfort": 2,
+   "funktionen": [
+    "sitz"
+   ],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 4
+    },
+    {
+     "item": "Tar",
+     "menge": 1
+    },
+    {
+     "item": "IronNails",
+     "menge": 5
+    },
+    {
+     "item": "DeerHide",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_bench01",
+   "name": {
+    "en": "Wood Bench",
+    "de": "Bank"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "FineWood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 6
+    }
+   ]
+  },
+  {
+   "id": "piece_logbench01",
+   "name": {
+    "en": "Sitting Log",
+    "de": "Holzbank"
+   },
+   "kategorie": "moebel",
+   "station": "keine",
+   "materialien": [
+    "RoundLog"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "RoundLog",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "piece_blackmarble_bench",
+   "name": {
+    "en": "Black Marble Bench",
+    "de": "Schwarze Marmorbank"
+   },
+   "kategorie": "moebel",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "BlackMarble",
+    "Copper"
+   ],
+   "bauart": "marmor",
+   "haltbarkeit": 200,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 6
+    },
+    {
+     "item": "Copper",
+     "menge": 3
+    }
+   ]
+  },
+  {
+   "id": "piece_throne01",
+   "name": {
+    "en": "Raven Throne",
+    "de": "Rabenthron"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "FineWood",
+    "IronNails"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 250,
+   "komfort": 3,
+   "funktionen": [
+    "sitz"
+   ],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 20
+    },
+    {
+     "item": "IronNails",
+     "menge": 10
+    }
+   ]
+  },
+  {
+   "id": "piece_throne02",
+   "name": {
+    "en": "Stone Throne",
+    "de": "Steinthron"
+   },
+   "kategorie": "moebel",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "DeerHide",
+    "Stone",
+    "WolfPelt"
+   ],
+   "bauart": "stein",
+   "haltbarkeit": 500,
+   "komfort": 3,
+   "funktionen": [
+    "sitz"
+   ],
+   "rezept": [
+    {
+     "item": "Stone",
+     "menge": 20
+    },
+    {
+     "item": "DeerHide",
+     "menge": 2
+    },
+    {
+     "item": "WolfPelt",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "piece_blackmarble_throne",
+   "name": {
+    "en": "Black Marble Throne",
+    "de": "Schwarzer Marmorthron"
+   },
+   "kategorie": "moebel",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "BlackMarble",
+    "Copper",
+    "DeerHide",
+    "ScaleHide"
+   ],
+   "bauart": "marmor",
+   "haltbarkeit": 500,
+   "komfort": 3,
+   "funktionen": [
+    "sitz"
+   ],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 20
+    },
+    {
+     "item": "ScaleHide",
+     "menge": 4
+    },
+    {
+     "item": "DeerHide",
+     "menge": 2
+    },
+    {
+     "item": "Copper",
+     "menge": 5
+    }
+   ]
+  },
+  {
+   "id": "piece_bone_throne",
+   "name": {
+    "en": "Bone Throne",
+    "de": "Knochenthron"
+   },
+   "kategorie": "moebel",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "CharredBone",
+    "Charredskull",
+    "FlametalNew",
+    "Grausten"
+   ],
+   "bauart": "marmor",
+   "haltbarkeit": 500,
+   "komfort": 3,
+   "funktionen": [
+    "sitz"
+   ],
+   "rezept": [
+    {
+     "item": "CharredBone",
+     "menge": 15
+    },
+    {
+     "item": "FlametalNew",
+     "menge": 4
+    },
+    {
+     "item": "Grausten",
+     "menge": 20
+    },
+    {
+     "item": "Charredskull",
+     "menge": 3
+    }
+   ]
+  },
+  {
+   "id": "piece_table",
+   "name": {
+    "en": "Table",
+    "de": "Tisch"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "FineWood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 6
+    }
+   ]
+  },
+  {
+   "id": "piece_table_round",
+   "name": {
+    "en": "Round Table",
+    "de": "Rundtisch"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "FineWood",
+    "IronNails",
+    "Tar"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 150,
+   "komfort": 2,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 10
+    },
+    {
+     "item": "Tar",
+     "menge": 2
+    },
+    {
+     "item": "IronNails",
+     "menge": 20
+    }
+   ]
+  },
+  {
+   "id": "piece_table_oak",
+   "name": {
+    "en": "Long Heavy Table",
+    "de": "Langer schwerer Tisch"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "FineWood",
+    "IronNails",
+    "Tar"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 200,
+   "komfort": 2,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 20
+    },
+    {
+     "item": "Tar",
+     "menge": 2
+    },
+    {
+     "item": "IronNails",
+     "menge": 20
+    }
+   ]
+  },
+  {
+   "id": "piece_blackmarble_table",
+   "name": {
+    "en": "Black Marble Table",
+    "de": "Schwarzer Marmortisch"
+   },
+   "kategorie": "moebel",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "BlackMarble",
+    "Copper"
+   ],
+   "bauart": "marmor",
+   "haltbarkeit": 100,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 6
+    },
+    {
+     "item": "Copper",
+     "menge": 3
+    }
+   ]
+  },
+  {
+   "id": "piece_walltorch",
+   "name": {
+    "en": "Sconce",
+    "de": "Wandleuchter"
+   },
+   "kategorie": "moebel",
+   "station": "forge",
+   "materialien": [
+    "Copper",
+    "Resin",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "feuer"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    },
+    {
+     "item": "Copper",
+     "menge": 2
+    },
+    {
+     "item": "Resin",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "piece_groundtorch",
+   "name": {
+    "en": "Standing Iron Torch",
+    "de": "Stand-Eisenfackel"
+   },
+   "kategorie": "moebel",
+   "station": "forge",
+   "materialien": [
+    "Iron",
+    "Resin"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 200,
+   "komfort": 0,
+   "funktionen": [
+    "feuer"
+   ],
+   "rezept": [
+    {
+     "item": "Iron",
+     "menge": 2
+    },
+    {
+     "item": "Resin",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "piece_groundtorch_wood",
+   "name": {
+    "en": "Standing Wood Torch",
+    "de": "Stand-Holzfackel"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "Resin",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "feuer"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    },
+    {
+     "item": "Resin",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "piece_groundtorch_green",
+   "name": {
+    "en": "Standing Green-burning Iron Torch",
+    "de": "Stand-Eisenfackel (grün)"
+   },
+   "kategorie": "moebel",
+   "station": "forge",
+   "materialien": [
+    "Guck",
+    "Iron"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 200,
+   "komfort": 0,
+   "funktionen": [
+    "feuer"
+   ],
+   "rezept": [
+    {
+     "item": "Iron",
+     "menge": 2
+    },
+    {
+     "item": "Guck",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "piece_groundtorch_blue",
+   "name": {
+    "en": "Standing Blue-burning Iron Torch",
+    "de": "Stand-Eisenfackel (blau)"
+   },
+   "kategorie": "moebel",
+   "station": "forge",
+   "materialien": [
+    "GreydwarfEye",
+    "Iron"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 200,
+   "komfort": 0,
+   "funktionen": [
+    "feuer"
+   ],
+   "rezept": [
+    {
+     "item": "Iron",
+     "menge": 2
+    },
+    {
+     "item": "GreydwarfEye",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "piece_groundtorch_mist",
+   "name": {
+    "en": "Wisp Torch",
+    "de": "Irrlichtfackel"
+   },
+   "kategorie": "moebel",
+   "station": "keine",
+   "materialien": [
+    "Wisp",
+    "YggdrasilWood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 200,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "YggdrasilWood",
+     "menge": 1
+    },
+    {
+     "item": "Wisp",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_brazierfloor01",
+   "name": {
+    "en": "Standing Brazier",
+    "de": "Stehendes Feuerschale"
+   },
+   "kategorie": "moebel",
+   "station": "forge",
+   "materialien": [
+    "Bronze",
+    "Coal",
+    "WolfClaw"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 1,
+   "funktionen": [
+    "feuer"
+   ],
+   "rezept": [
+    {
+     "item": "Bronze",
+     "menge": 5
+    },
+    {
+     "item": "Coal",
+     "menge": 2
+    },
+    {
+     "item": "WolfClaw",
+     "menge": 3
+    }
+   ]
+  },
+  {
+   "id": "piece_brazierfloor02",
+   "name": {
+    "en": "Blue Standing Brazier",
+    "de": "Blaue stehende Feuerschale"
+   },
+   "kategorie": "moebel",
+   "station": "forge",
+   "materialien": [
+    "Bronze",
+    "GreydwarfEye",
+    "WolfClaw"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 1,
+   "funktionen": [
+    "feuer"
+   ],
+   "rezept": [
+    {
+     "item": "Bronze",
+     "menge": 5
+    },
+    {
+     "item": "GreydwarfEye",
+     "menge": 5
+    },
+    {
+     "item": "WolfClaw",
+     "menge": 3
+    }
+   ]
+  },
+  {
+   "id": "piece_brazierceiling01",
+   "name": {
+    "en": "Hanging Brazier",
+    "de": "Hängende Kohlenpfanne"
+   },
+   "kategorie": "moebel",
+   "station": "forge",
+   "materialien": [
+    "Bronze",
+    "Chain",
+    "Coal"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 1,
+   "funktionen": [
+    "feuer"
+   ],
+   "rezept": [
+    {
+     "item": "Bronze",
+     "menge": 5
+    },
+    {
+     "item": "Coal",
+     "menge": 2
+    },
+    {
+     "item": "Chain",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "Candle_resin",
+   "name": {
+    "en": "Resin Candle",
+    "de": "Harzkerze"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "CandleWick",
+    "Resin"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 5,
+   "komfort": 0,
+   "funktionen": [
+    "feuer"
+   ],
+   "rezept": [
+    {
+     "item": "Resin",
+     "menge": 1
+    },
+    {
+     "item": "CandleWick",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_Lavalantern",
+   "name": {
+    "en": "Lava Lantern",
+    "de": "Lavalaterne"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "FlametalNew",
+    "ProustitePowder",
+    "SulfurStone"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "FlametalNew",
+     "menge": 1
+    },
+    {
+     "item": "ProustitePowder",
+     "menge": 1
+    },
+    {
+     "item": "SulfurStone",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "portal_wood",
+   "name": {
+    "en": "Portal",
+    "de": "Portal"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_workbench",
+   "materialien": [
+    "FineWood",
+    "GreydwarfEye",
+    "SurtlingCore"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [
+    "portal"
+   ],
+   "rezept": [
+    {
+     "item": "GreydwarfEye",
+     "menge": 10
+    },
+    {
+     "item": "FineWood",
+     "menge": 20
+    },
+    {
+     "item": "SurtlingCore",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "portal_stone",
+   "name": {
+    "en": "Portal – Stone",
+    "de": "Portalstein"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten",
+    "GreydwarfEye",
+    "MoltenCore"
+   ],
+   "bauart": "stein",
+   "haltbarkeit": 1000,
+   "komfort": 0,
+   "funktionen": [
+    "portal"
+   ],
+   "rezept": [
+    {
+     "item": "GreydwarfEye",
+     "menge": 10
+    },
+    {
+     "item": "Grausten",
+     "menge": 30
+    },
+    {
+     "item": "MoltenCore",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "guard_stone",
+   "name": {
+    "en": "Ward",
+    "de": "Wächterstein"
+   },
+   "kategorie": "sonstiges",
+   "station": "keine",
+   "materialien": [
+    "FineWood",
+    "GreydwarfEye",
+    "SurtlingCore"
+   ],
+   "bauart": "stein",
+   "haltbarkeit": 1000,
+   "komfort": 0,
+   "funktionen": [
+    "verteidigung"
+   ],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 5
+    },
+    {
+     "item": "GreydwarfEye",
+     "menge": 5
+    },
+    {
+     "item": "SurtlingCore",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "Cart",
+   "name": {
+    "en": "Cart",
+    "de": "Karren"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_workbench",
+   "materialien": [
+    "BronzeNails",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 500,
+   "komfort": 0,
+   "funktionen": [
+    "fahrzeug"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 20
+    },
+    {
+     "item": "BronzeNails",
+     "menge": 10
+    }
+   ]
+  },
+  {
+   "id": "VikingShip_Ashlands",
+   "name": {
+    "en": "Drakkar",
+    "de": "Drakkar"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_workbench",
+   "materialien": [
+    "CeramicPlate",
+    "FineWood",
+    "IronNails",
+    "YggdrasilWood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 3000,
+   "komfort": 0,
+   "funktionen": [
+    "fahrzeug"
+   ],
+   "rezept": [
+    {
+     "item": "IronNails",
+     "menge": 100
+    },
+    {
+     "item": "CeramicPlate",
+     "menge": 30
+    },
+    {
+     "item": "FineWood",
+     "menge": 50
+    },
+    {
+     "item": "YggdrasilWood",
+     "menge": 25
+    }
+   ]
+  },
+  {
+   "id": "VikingShip",
+   "name": {
+    "en": "Longship",
+    "de": "Langschiff"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_workbench",
+   "materialien": [
+    "DeerHide",
+    "ElderBark",
+    "FineWood",
+    "IronNails"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 1000,
+   "komfort": 0,
+   "funktionen": [
+    "fahrzeug"
+   ],
+   "rezept": [
+    {
+     "item": "IronNails",
+     "menge": 100
+    },
+    {
+     "item": "DeerHide",
+     "menge": 10
+    },
+    {
+     "item": "FineWood",
+     "menge": 40
+    },
+    {
+     "item": "ElderBark",
+     "menge": 40
+    }
+   ]
+  },
+  {
+   "id": "Raft",
+   "name": {
+    "en": "Raft",
+    "de": "Floß"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_workbench",
+   "materialien": [
+    "LeatherScraps",
+    "Resin",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 300,
+   "komfort": 0,
+   "funktionen": [
+    "fahrzeug"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 20
+    },
+    {
+     "item": "LeatherScraps",
+     "menge": 6
+    },
+    {
+     "item": "Resin",
+     "menge": 6
+    }
+   ]
+  },
+  {
+   "id": "Karve",
+   "name": {
+    "en": "Karve",
+    "de": "Karve"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_workbench",
+   "materialien": [
+    "BronzeNails",
+    "DeerHide",
+    "FineWood",
+    "Resin"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 500,
+   "komfort": 0,
+   "funktionen": [
+    "fahrzeug"
+   ],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 30
+    },
+    {
+     "item": "DeerHide",
+     "menge": 10
+    },
+    {
+     "item": "Resin",
+     "menge": 20
+    },
+    {
+     "item": "BronzeNails",
+     "menge": 80
+    }
+   ]
+  },
+  {
+   "id": "itemstand",
+   "name": {
+    "en": "Item Stand",
+    "de": "Objektständer"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "BronzeNails",
+    "FineWood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 0,
+   "funktionen": [
+    "ablage"
+   ],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 4
+    },
+    {
+     "item": "BronzeNails",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "sign",
+   "name": {
+    "en": "Sign",
+    "de": "Schild"
+   },
+   "kategorie": "moebel",
+   "station": "keine",
+   "materialien": [
+    "Coal",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "schild"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 2
+    },
+    {
+     "item": "Coal",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "rug_Bjorn",
+   "name": {
+    "en": "Bearskin Rug",
+    "de": "Bärenfellteppich"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "BjornHide",
+    "BjornPaw",
+    "TrophyBjorn"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "BjornHide",
+     "menge": 1
+    },
+    {
+     "item": "BjornPaw",
+     "menge": 2
+    },
+    {
+     "item": "TrophyBjorn",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "rug_wolf",
+   "name": {
+    "en": "Wolf Rug",
+    "de": "Läufer (Wolf)"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "WolfPelt"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "WolfPelt",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "rug_deer",
+   "name": {
+    "en": "Deer Rug",
+    "de": "Läufer (Hirsch)"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "DeerHide"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "DeerHide",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "rug_fur",
+   "name": {
+    "en": "Lox Rug",
+    "de": "Läufer (Lox)"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "LoxPelt"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "LoxPelt",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "jute_carpet",
+   "name": {
+    "en": "Red Jute Carpet",
+    "de": "Roter Juteteppich"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "JuteRed"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "JuteRed",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "jute_carpet_blue",
+   "name": {
+    "en": "Blue Jute Carpet",
+    "de": "Blauer Juteteppich"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "JuteBlue"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "JuteBlue",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "rug_hare",
+   "name": {
+    "en": "Hare Rug",
+    "de": "Hasenteppich"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "ScaleHide"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "ScaleHide",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "rug_asksvin",
+   "name": {
+    "en": "Asksvin Rug",
+    "de": "Asksvin-Teppich"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "AskHide"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "AskHide",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "rug_straw",
+   "name": {
+    "en": "Straw",
+    "de": "Stroh"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "Barley",
+    "Flax"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Barley",
+     "menge": 1
+    },
+    {
+     "item": "Flax",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_banner01",
+   "name": {
+    "en": "Black Banner",
+    "de": "Schwarzes Banner"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "Coal",
+    "FineWood",
+    "LeatherScraps"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "LeatherScraps",
+     "menge": 6
+    },
+    {
+     "item": "FineWood",
+     "menge": 2
+    },
+    {
+     "item": "Coal",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "piece_banner02",
+   "name": {
+    "en": "Blue Banner",
+    "de": "Blaues Banner"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blueberries",
+    "FineWood",
+    "LeatherScraps"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "LeatherScraps",
+     "menge": 6
+    },
+    {
+     "item": "FineWood",
+     "menge": 2
+    },
+    {
+     "item": "Blueberries",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "piece_banner03",
+   "name": {
+    "en": "White and Red Striped Banner",
+    "de": "Weiß-rot gestreiftes Banner"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "FineWood",
+    "LeatherScraps",
+    "Raspberry"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "LeatherScraps",
+     "menge": 6
+    },
+    {
+     "item": "FineWood",
+     "menge": 2
+    },
+    {
+     "item": "Raspberry",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "piece_banner04",
+   "name": {
+    "en": "Red Banner",
+    "de": "Rotes Banner"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "Bloodbag",
+    "FineWood",
+    "LeatherScraps"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "LeatherScraps",
+     "menge": 6
+    },
+    {
+     "item": "FineWood",
+     "menge": 2
+    },
+    {
+     "item": "Bloodbag",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_banner05",
+   "name": {
+    "en": "Green Banner",
+    "de": "Grünes Banner"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "FineWood",
+    "Guck",
+    "LeatherScraps"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "LeatherScraps",
+     "menge": 6
+    },
+    {
+     "item": "FineWood",
+     "menge": 2
+    },
+    {
+     "item": "Guck",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_banner06",
+   "name": {
+    "en": "Blue, Red and White Banner",
+    "de": "Blau"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blueberries",
+    "Cloudberry",
+    "FineWood",
+    "LeatherScraps",
+    "Raspberry"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "LeatherScraps",
+     "menge": 6
+    },
+    {
+     "item": "FineWood",
+     "menge": 2
+    },
+    {
+     "item": "Blueberries",
+     "menge": 2
+    },
+    {
+     "item": "Raspberry",
+     "menge": 2
+    },
+    {
+     "item": "Cloudberry",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_banner07",
+   "name": {
+    "en": "White and Blue Striped Banner",
+    "de": "Weiß-blau gestreiftes Banner"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blueberries",
+    "Cloudberry",
+    "FineWood",
+    "LeatherScraps"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "LeatherScraps",
+     "menge": 6
+    },
+    {
+     "item": "FineWood",
+     "menge": 2
+    },
+    {
+     "item": "Blueberries",
+     "menge": 2
+    },
+    {
+     "item": "Cloudberry",
+     "menge": 3
+    }
+   ]
+  },
+  {
+   "id": "piece_banner08",
+   "name": {
+    "en": "Yellow Banner",
+    "de": "Gelbes Banner"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "Coal",
+    "Dandelion",
+    "FineWood",
+    "LeatherScraps"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "LeatherScraps",
+     "menge": 6
+    },
+    {
+     "item": "FineWood",
+     "menge": 2
+    },
+    {
+     "item": "Dandelion",
+     "menge": 4
+    },
+    {
+     "item": "Coal",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "piece_banner09",
+   "name": {
+    "en": "Purple Banner",
+    "de": "Lilafarbenes Banner"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blueberries",
+    "FineWood",
+    "LeatherScraps",
+    "Raspberry"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "LeatherScraps",
+     "menge": 6
+    },
+    {
+     "item": "FineWood",
+     "menge": 2
+    },
+    {
+     "item": "Blueberries",
+     "menge": 2
+    },
+    {
+     "item": "Raspberry",
+     "menge": 3
+    }
+   ]
+  },
+  {
+   "id": "piece_banner10",
+   "name": {
+    "en": "Orange Banner",
+    "de": "Orangefarbenes Banner"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "Carrot",
+    "Cloudberry",
+    "FineWood",
+    "LeatherScraps"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "LeatherScraps",
+     "menge": 6
+    },
+    {
+     "item": "FineWood",
+     "menge": 2
+    },
+    {
+     "item": "Carrot",
+     "menge": 2
+    },
+    {
+     "item": "Cloudberry",
+     "menge": 3
+    }
+   ]
+  },
+  {
+   "id": "piece_banner11",
+   "name": {
+    "en": "White Banner",
+    "de": "Weißes Banner"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "Cloudberry",
+    "Coal",
+    "FineWood",
+    "LeatherScraps"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "LeatherScraps",
+     "menge": 6
+    },
+    {
+     "item": "FineWood",
+     "menge": 2
+    },
+    {
+     "item": "Coal",
+     "menge": 2
+    },
+    {
+     "item": "Cloudberry",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "piece_cloth_hanging_door",
+   "name": {
+    "en": "Red Jute Curtain",
+    "de": "Roter Jutevorhang"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "FineWood",
+    "JuteRed"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "JuteRed",
+     "menge": 4
+    },
+    {
+     "item": "FineWood",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_cloth_hanging_door_blue",
+   "name": {
+    "en": "Blue Jute Drapes",
+    "de": "Blaue Jutegardinen"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "FineWood",
+    "JuteBlue"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "JuteBlue",
+     "menge": 4
+    },
+    {
+     "item": "FineWood",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_cloth_hanging_door_blue2",
+   "name": {
+    "en": "Blue Jute Curtain",
+    "de": "Blaue Jutevorhang"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "FineWood",
+    "JuteBlue"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "JuteBlue",
+     "menge": 4
+    },
+    {
+     "item": "FineWood",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_beehive",
+   "name": {
+    "en": "Beehive",
+    "de": "Bienenstock"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_workbench",
+   "materialien": [
+    "QueenBee",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "verarbeitung"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 10
+    },
+    {
+     "item": "QueenBee",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_sapcollector",
+   "name": {
+    "en": "Sap Extractor",
+    "de": "Harzextraktor"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_workbench",
+   "materialien": [
+    "BlackMetal",
+    "DvergrNeedle",
+    "YggdrasilWood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "verarbeitung"
+   ],
+   "rezept": [
+    {
+     "item": "YggdrasilWood",
+     "menge": 10
+    },
+    {
+     "item": "BlackMetal",
+     "menge": 5
+    },
+    {
+     "item": "DvergrNeedle",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_MeadCauldron",
+   "name": {
+    "en": "Mead Ketill",
+    "de": "Metkocher"
+   },
+   "kategorie": "handwerk",
+   "station": "forge",
+   "materialien": [
+    "Copper",
+    "LeatherScraps",
+    "Tin"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 200,
+   "komfort": 0,
+   "funktionen": [
+    "station"
+   ],
+   "rezept": [
+    {
+     "item": "Tin",
+     "menge": 4
+    },
+    {
+     "item": "Copper",
+     "menge": 6
+    },
+    {
+     "item": "LeatherScraps",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "fermenter",
+   "name": {
+    "en": "Fermenter",
+    "de": "Fermentierer"
+   },
+   "kategorie": "handwerk",
+   "station": "forge",
+   "materialien": [
+    "Bronze",
+    "FineWood",
+    "Resin"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 1000,
+   "komfort": 0,
+   "funktionen": [
+    "verarbeitung"
+   ],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 30
+    },
+    {
+     "item": "Bronze",
+     "menge": 5
+    },
+    {
+     "item": "Resin",
+     "menge": 10
+    }
+   ]
+  },
+  {
+   "id": "piece_CelebrationGarland",
+   "name": {
+    "en": "Flower Garland",
+    "de": "Blumengirlande"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "Dandelion",
+    "FineWood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 2
+    },
+    {
+     "item": "Dandelion",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_FairylightGarland",
+   "name": {
+    "en": "Fey Lights",
+    "de": "Feenlichter"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "FineWood",
+    "Thistle"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 2
+    },
+    {
+     "item": "Thistle",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_chest_treasure",
+   "name": {
+    "en": "Treasure Chest",
+    "de": "Schatzkiste"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_workbench",
+   "materialien": [
+    "Coins",
+    "FineWood",
+    "Ruby",
+    "Silver",
+    "SilverNecklace"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 200,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Coins",
+     "menge": 99
+    },
+    {
+     "item": "Ruby",
+     "menge": 5
+    },
+    {
+     "item": "SilverNecklace",
+     "menge": 2
+    },
+    {
+     "item": "FineWood",
+     "menge": 8
+    },
+    {
+     "item": "Silver",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "treasure_pile",
+   "name": {
+    "en": "Coin Pile",
+    "de": "Münzhaufen"
+   },
+   "kategorie": "sonstiges",
+   "station": "keine",
+   "materialien": [
+    "Coins"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Coins",
+     "menge": 999
+    }
+   ]
+  },
+  {
+   "id": "treasure_stack",
+   "name": {
+    "en": "Coin Stack",
+    "de": "Münzstapel"
+   },
+   "kategorie": "sonstiges",
+   "station": "keine",
+   "materialien": [
+    "Coins"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 5,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Coins",
+     "menge": 99
+    }
+   ]
+  },
+  {
+   "id": "piece_bathtub",
+   "name": {
+    "en": "Hot Tub",
+    "de": "Badezuber"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "Iron",
+    "Stone",
+    "Tar",
+    "Wood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 2,
+   "funktionen": [
+    "verarbeitung"
+   ],
+   "rezept": [
+    {
+     "item": "Wood",
+     "menge": 20
+    },
+    {
+     "item": "Tar",
+     "menge": 6
+    },
+    {
+     "item": "Iron",
+     "menge": 10
+    },
+    {
+     "item": "Stone",
+     "menge": 8
+    }
+   ]
+  },
+  {
+   "id": "crystal_wall_1x1",
+   "name": {
+    "en": "Crystal Wall 1x1",
+    "de": "Kristallwand 1x1"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Crystal"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 10,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Crystal",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "piece_cartographytable",
+   "name": {
+    "en": "Cartography Table",
+    "de": "Kartografietisch"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_workbench",
+   "materialien": [
+    "BoneFragments",
+    "Bronze",
+    "FineWood",
+    "LeatherScraps",
+    "Raspberry"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "karte"
+   ],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 10
+    },
+    {
+     "item": "BoneFragments",
+     "menge": 10
+    },
+    {
+     "item": "Bronze",
+     "menge": 2
+    },
+    {
+     "item": "LeatherScraps",
+     "menge": 5
+    },
+    {
+     "item": "Raspberry",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "incinerator",
+   "name": {
+    "en": "Obliterator",
+    "de": "Vernichter"
+   },
+   "kategorie": "handwerk",
+   "station": "forge",
+   "materialien": [
+    "Copper",
+    "Iron",
+    "Thunderstone"
+   ],
+   "bauart": "eisen",
+   "haltbarkeit": 1000,
+   "komfort": 0,
+   "funktionen": [
+    "verarbeitung"
+   ],
+   "rezept": [
+    {
+     "item": "Iron",
+     "menge": 8
+    },
+    {
+     "item": "Copper",
+     "menge": 4
+    },
+    {
+     "item": "Thunderstone",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "ArmorStand",
+   "name": {
+    "en": "Armour Stand",
+    "de": "Rüstungsständer"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "FineWood",
+    "IronNails",
+    "LeatherScraps"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 600,
+   "komfort": 1,
+   "funktionen": [
+    "ablage"
+   ],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 8
+    },
+    {
+     "item": "IronNails",
+     "menge": 4
+    },
+    {
+     "item": "LeatherScraps",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "piece_magetable",
+   "name": {
+    "en": "Galdr Table",
+    "de": "Galdr-Tisch"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_workbench",
+   "materialien": [
+    "BlackCore",
+    "BlackMetal",
+    "Eitr",
+    "YggdrasilWood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 200,
+   "komfort": 0,
+   "funktionen": [
+    "station"
+   ],
+   "rezept": [
+    {
+     "item": "YggdrasilWood",
+     "menge": 20
+    },
+    {
+     "item": "BlackMetal",
+     "menge": 10
+    },
+    {
+     "item": "BlackCore",
+     "menge": 5
+    },
+    {
+     "item": "Eitr",
+     "menge": 5
+    }
+   ]
+  },
+  {
+   "id": "piece_magetable_ext",
+   "name": {
+    "en": "Rune Table",
+    "de": "Runentisch"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_magetable",
+   "materialien": [
+    "BlackMarble",
+    "Eitr",
+    "YggdrasilWood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "erweiterung"
+   ],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 10
+    },
+    {
+     "item": "YggdrasilWood",
+     "menge": 5
+    },
+    {
+     "item": "Eitr",
+     "menge": 10
+    }
+   ]
+  },
+  {
+   "id": "piece_magetable_ext2",
+   "name": {
+    "en": "Unfading Candles",
+    "de": "Unvergängliche Kerzen"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_magetable",
+   "materialien": [
+    "BlackMarble",
+    "Eitr",
+    "Resin",
+    "TrophySkeleton"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "erweiterung"
+   ],
+   "rezept": [
+    {
+     "item": "BlackMarble",
+     "menge": 10
+    },
+    {
+     "item": "TrophySkeleton",
+     "menge": 3
+    },
+    {
+     "item": "Eitr",
+     "menge": 10
+    },
+    {
+     "item": "Resin",
+     "menge": 15
+    }
+   ]
+  },
+  {
+   "id": "piece_magetable_ext3",
+   "name": {
+    "en": "Feathery Wreath",
+    "de": "Federkranz"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_magetable",
+   "materialien": [
+    "Blackwood",
+    "CelestialFeather",
+    "Eitr",
+    "TrophyAsksvin"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [
+    "erweiterung"
+   ],
+   "rezept": [
+    {
+     "item": "CelestialFeather",
+     "menge": 8
+    },
+    {
+     "item": "TrophyAsksvin",
+     "menge": 1
+    },
+    {
+     "item": "Eitr",
+     "menge": 10
+    },
+    {
+     "item": "Blackwood",
+     "menge": 3
+    }
+   ]
+  },
+  {
+   "id": "piece_wisplure",
+   "name": {
+    "en": "Wisp Fountain",
+    "de": "Irrlichter-Brunnen"
+   },
+   "kategorie": "handwerk",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Stone",
+    "YagluthDrop"
+   ],
+   "bauart": "stein",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Stone",
+     "menge": 10
+    },
+    {
+     "item": "YagluthDrop",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_dvergr_spiralstair",
+   "name": {
+    "en": "Dvergr Spiral Staircase Left",
+    "de": "Dvergr-Wendeltreppe, linksdrehend"
+   },
+   "kategorie": "bau",
+   "station": "blackforge",
+   "materialien": [
+    "Copper",
+    "YggdrasilWood"
+   ],
+   "bauart": "hartholz",
+   "haltbarkeit": 800,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "YggdrasilWood",
+     "menge": 5
+    },
+    {
+     "item": "Copper",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "piece_dvergr_spiralstair_right",
+   "name": {
+    "en": "Dvergr Spiral Staircase Right",
+    "de": "Dvergr-Wendeltreppe, rechtsdrehend"
+   },
+   "kategorie": "bau",
+   "station": "blackforge",
+   "materialien": [
+    "Copper",
+    "YggdrasilWood"
+   ],
+   "bauart": "hartholz",
+   "haltbarkeit": 800,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "YggdrasilWood",
+     "menge": 5
+    },
+    {
+     "item": "Copper",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "piece_dvergr_lantern",
+   "name": {
+    "en": "Dvergr Wall Lantern",
+    "de": "Dvergr-Wall-Laterne"
+   },
+   "kategorie": "moebel",
+   "station": "blackforge",
+   "materialien": [
+    "Chain",
+    "Copper",
+    "Lantern"
+   ],
+   "bauart": "eisen",
+   "haltbarkeit": 200,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Copper",
+     "menge": 2
+    },
+    {
+     "item": "Lantern",
+     "menge": 1
+    },
+    {
+     "item": "Chain",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_dvergr_lantern_pole",
+   "name": {
+    "en": "Dvergr Pole Lantern",
+    "de": "Dvergr-Laternenpfosten"
+   },
+   "kategorie": "moebel",
+   "station": "blackforge",
+   "materialien": [
+    "Chain",
+    "Copper",
+    "Lantern"
+   ],
+   "bauart": "eisen",
+   "haltbarkeit": 300,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Copper",
+     "menge": 3
+    },
+    {
+     "item": "Lantern",
+     "menge": 1
+    },
+    {
+     "item": "Chain",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_barber",
+   "name": {
+    "en": "Barber Station",
+    "de": "Barbierstelle"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "BarberKit",
+    "BronzeNails",
+    "FineWood",
+    "TrollHide"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 200,
+   "komfort": 2,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 10
+    },
+    {
+     "item": "BarberKit",
+     "menge": 1
+    },
+    {
+     "item": "BronzeNails",
+     "menge": 5
+    },
+    {
+     "item": "TrollHide",
+     "menge": 5
+    }
+   ]
+  },
+  {
+   "id": "BatteringRam",
+   "name": {
+    "en": "Battering Ram",
+    "de": "Rammbock"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood",
+    "FlametalNew",
+    "SurtlingCore"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 3000,
+   "komfort": 0,
+   "funktionen": [
+    "fahrzeug"
+   ],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 20
+    },
+    {
+     "item": "FlametalNew",
+     "menge": 10
+    },
+    {
+     "item": "SurtlingCore",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "Catapult",
+   "name": {
+    "en": "Catapult",
+    "de": "Katapult"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood",
+    "CharredCogwheel",
+    "FlametalNew"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 3000,
+   "komfort": 0,
+   "funktionen": [
+    "fahrzeug",
+    "verteidigung"
+   ],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 20
+    },
+    {
+     "item": "FlametalNew",
+     "menge": 10
+    },
+    {
+     "item": "CharredCogwheel",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_shieldgenerator",
+   "name": {
+    "en": "Shield Generator",
+    "de": "Schildgenerator"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_workbench",
+   "materialien": [
+    "Copper",
+    "Iron",
+    "ShieldCore"
+   ],
+   "bauart": "stein",
+   "haltbarkeit": 1500,
+   "komfort": 0,
+   "funktionen": [
+    "verteidigung"
+   ],
+   "rezept": [
+    {
+     "item": "Iron",
+     "menge": 5
+    },
+    {
+     "item": "Copper",
+     "menge": 5
+    },
+    {
+     "item": "ShieldCore",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_pot3",
+   "name": {
+    "en": "Small Green Pot",
+    "de": "Kleiner grüner Topf"
+   },
+   "kategorie": "moebel",
+   "station": "keine",
+   "materialien": [
+    "CharcoalResin",
+    "Pot_Shard_Green"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 30,
+   "komfort": 0,
+   "funktionen": [
+    "lager"
+   ],
+   "rezept": [
+    {
+     "item": "Pot_Shard_Green",
+     "menge": 3
+    },
+    {
+     "item": "CharcoalResin",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_pot1",
+   "name": {
+    "en": "Medium Green Pot",
+    "de": "Mittlerer grüner Topf"
+   },
+   "kategorie": "moebel",
+   "station": "keine",
+   "materialien": [
+    "CharcoalResin",
+    "Pot_Shard_Green"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 40,
+   "komfort": 0,
+   "funktionen": [
+    "lager"
+   ],
+   "rezept": [
+    {
+     "item": "Pot_Shard_Green",
+     "menge": 4
+    },
+    {
+     "item": "CharcoalResin",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_pot2",
+   "name": {
+    "en": "Large Green Pot",
+    "de": "Großer grüner Topf"
+   },
+   "kategorie": "moebel",
+   "station": "keine",
+   "materialien": [
+    "CharcoalResin",
+    "Pot_Shard_Green"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 50,
+   "komfort": 0,
+   "funktionen": [
+    "lager"
+   ],
+   "rezept": [
+    {
+     "item": "Pot_Shard_Green",
+     "menge": 5
+    },
+    {
+     "item": "CharcoalResin",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "piece_ArcheryTarget",
+   "name": {
+    "en": "Archery Target",
+    "de": "Zielscheibe"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_workbench",
+   "materialien": [
+    "FineWood",
+    "LeatherScraps"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 4
+    },
+    {
+     "item": "LeatherScraps",
+     "menge": 10
+    }
+   ]
+  },
+  {
+   "id": "piece_TrainingDummy",
+   "name": {
+    "en": "T.W.I.G.",
+    "de": "Schlachtenbruder"
+   },
+   "kategorie": "sonstiges",
+   "station": "piece_workbench",
+   "materialien": [
+    "BronzeNails",
+    "Ectoplasm",
+    "FineWood"
+   ],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "FineWood",
+     "menge": 5
+    },
+    {
+     "item": "BronzeNails",
+     "menge": 10
+    },
+    {
+     "item": "Ectoplasm",
+     "menge": 5
+    }
+   ]
+  },
+  {
+   "id": "Piece_grausten_stone_ladder",
+   "name": {
+    "en": "Grausten Steep Stairs",
+    "de": "Steile Grausten-Treppe"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 800,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 5
+    }
+   ]
+  },
+  {
+   "id": "piece_grausten_stonestair",
+   "name": {
+    "en": "Grausten Stairs",
+    "de": "Grausten-Treppe"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 2000,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 8
+    }
+   ]
+  },
+  {
+   "id": "Piece_grausten_floor_1x1",
+   "name": {
+    "en": "Grausten Floor 1x1",
+    "de": "Grausten-Boden 1x1"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 1000,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "Piece_grausten_floor_2x2",
+   "name": {
+    "en": "Grausten Floor 2x2",
+    "de": "Grausten-Boden 2x2"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 2000,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "Piece_grausten_floor_4x4",
+   "name": {
+    "en": "Grausten Floor 4x4",
+    "de": "Grausten-Boden 4x4"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 4000,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 8
+    }
+   ]
+  },
+  {
+   "id": "Piece_grausten_pillarbase_small",
+   "name": {
+    "en": "Grausten Small Pillar",
+    "de": "Kleine Grausten-Säule"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "Piece_grausten_pillarbase_medium",
+   "name": {
+    "en": "Grausten Medium Pillar",
+    "de": "Mittlere Grausten-Säule"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 800,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 3
+    }
+   ]
+  },
+  {
+   "id": "Piece_grausten_pillarbase_tapered",
+   "name": {
+    "en": "Grausten Tapered Pillar",
+    "de": "Konische Grausten-Säule"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 800,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 5
+    }
+   ]
+  },
+  {
+   "id": "Piece_grausten_pillarbase_tapered_inverted",
+   "name": {
+    "en": "Grausten Tapered Pillar (Inverted)",
+    "de": "Konische Grausten-Säule, invertiert"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 800,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 5
+    }
+   ]
+  },
+  {
+   "id": "Piece_grausten_pillarbeam_small",
+   "name": {
+    "en": "Grausten Small Beam",
+    "de": "Kleiner Grausten-Balken"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "Piece_grausten_pillarbeam_medium",
+   "name": {
+    "en": "Grausten Medium Beam",
+    "de": "Mittlerer Grausten-Balken"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 800,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 3
+    }
+   ]
+  },
+  {
+   "id": "Piece_grausten_pillar_arch_small",
+   "name": {
+    "en": "Grausten Small Arch",
+    "de": "Kleiner Grausten-Bogen"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "Piece_grausten_pillar_arch",
+   "name": {
+    "en": "Grausten Medium Arch",
+    "de": "Mittlerer Grausten-Bogen"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 800,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "Piece_grausten_wall_arch",
+   "name": {
+    "en": "Grausten Wall Arch",
+    "de": "Grausten-Wandbogen"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 800,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "Piece_grausten_wall_arch_inverted",
+   "name": {
+    "en": "Grausten Wall Arch (Inverted)",
+    "de": "Grausten-Wandbogen (invertiert)"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 800,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "Piece_grausten_wall_1x2",
+   "name": {
+    "en": "Grausten Wall 1x2",
+    "de": "Grausten-Wand 1x2"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 1000,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "Piece_grausten_wall_2x2",
+   "name": {
+    "en": "Grausten Wall 2x2",
+    "de": "Grausten-Wand 2x2"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 2000,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 6
+    }
+   ]
+  },
+  {
+   "id": "Piece_grausten_wall_4x2",
+   "name": {
+    "en": "Grausten Wall 4x2",
+    "de": "Grausten-Wand 4x2"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 3000,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 12
+    }
+   ]
+  },
+  {
+   "id": "Piece_grausten_window_2x2",
+   "name": {
+    "en": "Grausten Window 2x2",
+    "de": "Grausten-Fenster 2x2"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 1250,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "Piece_grausten_window_4x2",
+   "name": {
+    "en": "Grausten Window 4x2",
+    "de": "Grausten-Fenster 4x2"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 2500,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 10
+    }
+   ]
+  },
+  {
+   "id": "piece_grausten_roof_45",
+   "name": {
+    "en": "Grausten Roof",
+    "de": "Grausten-Dach"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 800,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 5
+    }
+   ]
+  },
+  {
+   "id": "piece_grausten_roof_45_corner",
+   "name": {
+    "en": "Grausten Roof Corner",
+    "de": "Grausten-Dachecke"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 800,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 5
+    }
+   ]
+  },
+  {
+   "id": "piece_grausten_roof_45_arch",
+   "name": {
+    "en": "Grausten Arched Roof",
+    "de": "Gewölbtes Grausten-Dach"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 800,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 5
+    }
+   ]
+  },
+  {
+   "id": "piece_grausten_roof_45_arch_corner",
+   "name": {
+    "en": "Grausten Arched Roof Corner",
+    "de": "Gewölbte Grausten-Dachecke"
+   },
+   "kategorie": "steinbau",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Grausten"
+   ],
+   "bauart": "aschstein",
+   "haltbarkeit": 800,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Grausten",
+     "menge": 5
+    }
+   ]
+  },
+  {
+   "id": "flametal_gate",
+   "name": {
+    "en": "Flametal Gate",
+    "de": "Flammenkern-Tor"
+   },
+   "kategorie": "steinbau",
+   "station": "blackforge",
+   "materialien": [
+    "FlametalNew"
+   ],
+   "bauart": "eisen",
+   "haltbarkeit": 3000,
+   "komfort": 0,
+   "funktionen": [
+    "tuer"
+   ],
+   "rezept": [
+    {
+     "item": "FlametalNew",
+     "menge": 16
+    }
+   ]
+  },
+  {
+   "id": "piece_blackwood_bench01",
+   "name": {
+    "en": "Ashwood Bench",
+    "de": "Aschenholzbank"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 200,
+   "komfort": 1,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 6
+    }
+   ]
+  },
+  {
+   "id": "ashwood_wall_2x2",
+   "name": {
+    "en": "Ashwood Wall",
+    "de": "Aschenholzwand"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "ashwood_halfwall_1x2",
+   "name": {
+    "en": "Ashwood Half Wall",
+    "de": "Aschenholzwand (halb)"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "ashwood_quarterwall_1x1",
+   "name": {
+    "en": "Ashwood Quarter Wall",
+    "de": "Aschenholzwand (viertel)"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "ashwood_wall_arch",
+   "name": {
+    "en": "Ashwood Arched Wall",
+    "de": "Aschenholz-Wandbogen"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "ashwood_decowall_2x2",
+   "name": {
+    "en": "Ashwood Decorative Wall",
+    "de": "Dekorative Aschenholzwand"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "ashwood_decowall_tree",
+   "name": {
+    "en": "Ashwood Decorative Window",
+    "de": "Dekoratives Aschenholzfenster"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "ashwood_decowall_divider",
+   "name": {
+    "en": "Ashwood Divider",
+    "de": "Aschenholztrenner"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "ashwood_floor_2x2",
+   "name": {
+    "en": "Ashwood Floor 2x2",
+    "de": "Aschenholzboden 2x2"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 200,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "ashwood_floor_1x1",
+   "name": {
+    "en": "Ashwood Floor 1x1",
+    "de": "Aschenholzboden 1x1"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 100,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "ashwood_deco_floor",
+   "name": {
+    "en": "Ashwood Decorative Floor",
+    "de": "Dekorativer Aschenholzboden"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 200,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "ashwood_arch_big",
+   "name": {
+    "en": "Ashwood Arch",
+    "de": "Aschenholzbogen"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "ashwood_beam_1m",
+   "name": {
+    "en": "Ashwood Beam 1 m",
+    "de": "Aschenholzbalken, 1 m"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "ashwood_beam_2m",
+   "name": {
+    "en": "Ashwood Beam 2 m",
+    "de": "Aschenholzbalken, 2 m"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "ashwood_pole_1m",
+   "name": {
+    "en": "Ashwood Pole 1 m",
+    "de": "Aschenholzpfosten, 1 m"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "ashwood_pole_2m",
+   "name": {
+    "en": "Ashwood Pole 2 m",
+    "de": "Aschenholzpfosten, 2 m"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 4
+    }
+   ]
+  },
+  {
+   "id": "ashwood_wall_beam_26",
+   "name": {
+    "en": "Ashwood Beam 26°",
+    "de": "Aschenholzbalken, 26 °"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "ashwood_wall_cross_26",
+   "name": {
+    "en": "Ashwood Roof Cross 26°",
+    "de": "Aschenholzdach-26°-Kreuz"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "ashwood_wall_beam_45",
+   "name": {
+    "en": "Ashwood Beam 45°",
+    "de": "Aschenholzbalken, 45 °"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "ashwood_wall_cross_45",
+   "name": {
+    "en": "Ashwood Roof Cross 45°",
+    "de": "Aschenholzdach-45°-Kreuz"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "ashwood_wall_roof_26",
+   "name": {
+    "en": "Ashwood Wall 26°",
+    "de": "Aschenholzwand-26°-Dach"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "ashwood_wall_roof_26_upsidedown",
+   "name": {
+    "en": "Ashwood Wall 26° (Inverted)",
+    "de": "Aschenholzwand-26°-Dach (invertiert)"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "ashwood_wall_roof_45",
+   "name": {
+    "en": "Ashwood Wall 45°",
+    "de": "Aschenholzwand-45°-Dach"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "ashwood_wall_roof_45_upsidedown",
+   "name": {
+    "en": "Ashwood Wall 45° (Inverted)",
+    "de": "Aschenholzwand-45°-Dach (invertiert)"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "ashwood_stair",
+   "name": {
+    "en": "Ashwood Stair",
+    "de": "Aschenholztreppe"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 400,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "Blackwood",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "ashwood_door",
+   "name": {
+    "en": "Ashwood Door",
+    "de": "Aschenholztür"
+   },
+   "kategorie": "bau",
+   "station": "piece_workbench",
+   "materialien": [
+    "Blackwood",
+    "FlametalNew"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 1000,
+   "komfort": 0,
+   "funktionen": [
+    "tuer"
+   ],
+   "rezept": [
+    {
+     "item": "FlametalNew",
+     "menge": 1
+    },
+    {
+     "item": "Blackwood",
+     "menge": 5
+    }
+   ]
+  },
+  {
+   "id": "piece_asksvinskeleton",
+   "name": {
+    "en": "Asksvin Skeleton",
+    "de": "Asksvin-Skelett"
+   },
+   "kategorie": "moebel",
+   "station": "piece_workbench",
+   "materialien": [
+    "AsksvinCarrionNeck",
+    "AsksvinCarrionPelvic",
+    "AsksvinCarrionRibcage",
+    "AsksvinCarrionSkull",
+    "BoneFragments"
+   ],
+   "bauart": "holz",
+   "haltbarkeit": 150,
+   "komfort": 0,
+   "funktionen": [
+    "sitz"
+   ],
+   "rezept": [
+    {
+     "item": "BoneFragments",
+     "menge": 50
+    },
+    {
+     "item": "AsksvinCarrionNeck",
+     "menge": 1
+    },
+    {
+     "item": "AsksvinCarrionPelvic",
+     "menge": 1
+    },
+    {
+     "item": "AsksvinCarrionRibcage",
+     "menge": 1
+    },
+    {
+     "item": "AsksvinCarrionSkull",
+     "menge": 1
+    }
+   ]
+  },
+  {
+   "id": "Piece_flametal_pillar",
+   "name": {
+    "en": "Flametal Pillar",
+    "de": "Flammenkern-Säule"
+   },
+   "kategorie": "steinbau",
+   "station": "blackforge",
+   "materialien": [
+    "FlametalNew"
+   ],
+   "bauart": "eisen",
+   "haltbarkeit": 1000,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "FlametalNew",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "Piece_flametal_beam",
+   "name": {
+    "en": "Flametal Beam",
+    "de": "Flammenkern-Balken"
+   },
+   "kategorie": "steinbau",
+   "station": "blackforge",
+   "materialien": [
+    "FlametalNew"
+   ],
+   "bauart": "eisen",
+   "haltbarkeit": 1000,
+   "komfort": 0,
+   "funktionen": [],
+   "rezept": [
+    {
+     "item": "FlametalNew",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "mud_road_v2",
+   "name": {
+    "en": "Level Ground",
+    "de": "Boden einebnen"
+   },
+   "kategorie": "gelaende",
+   "station": "keine",
+   "materialien": [],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [
+    "gelaende"
+   ],
+   "rezept": []
+  },
+  {
+   "id": "raise_v2",
+   "name": {
+    "en": "Raise Ground",
+    "de": "Boden erhöhen"
+   },
+   "kategorie": "gelaende",
+   "station": "piece_workbench",
+   "materialien": [
+    "Stone"
+   ],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [
+    "gelaende"
+   ],
+   "rezept": [
+    {
+     "item": "Stone",
+     "menge": 2
+    }
+   ]
+  },
+  {
+   "id": "path_v2",
+   "name": {
+    "en": "Pathen",
+    "de": "Befestigen"
+   },
+   "kategorie": "gelaende",
+   "station": "keine",
+   "materialien": [],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [
+    "gelaende"
+   ],
+   "rezept": []
+  },
+  {
+   "id": "paved_road_v2",
+   "name": {
+    "en": "Paved Road",
+    "de": "Pflasterstraße"
+   },
+   "kategorie": "gelaende",
+   "station": "piece_stonecutter",
+   "materialien": [
+    "Stone"
+   ],
+   "bauart": "keine",
+   "haltbarkeit": 0,
+   "komfort": 0,
+   "funktionen": [
+    "gelaende"
+   ],
+   "rezept": [
+    {
+     "item": "Stone",
+     "menge": 1
+    }
+   ]
+  }
+ ],
+ "namen": {
+  "TurnipSeeds": {
+   "en": "Turnip Seeds",
+   "de": "Rübensamen"
+  },
+  "Turnip": {
+   "en": "Turnip",
+   "de": "Rübe"
+  },
+  "OnionSeeds": {
+   "en": "Onion Seeds",
+   "de": "Zwiebelsamen"
+  },
+  "Onion": {
+   "en": "Onion",
+   "de": "Zwiebel"
+  },
+  "CarrotSeeds": {
+   "en": "Carrot Seeds",
+   "de": "Karottensamen"
+  },
+  "Carrot": {
+   "en": "Carrot",
+   "de": "Karotte"
+  },
+  "Barley": {
+   "en": "Barley",
+   "de": "Gerste"
+  },
+  "Flax": {
+   "en": "Flax",
+   "de": "Flachs"
+  },
+  "MushroomJotunPuffs": {
+   "en": "Jotun Puffs",
+   "de": "Jotun-Bläschen"
+  },
+  "MushroomMagecap": {
+   "en": "Magecap",
+   "de": "Magierhut"
+  },
+  "FirCone": {
+   "en": "Fir Cone",
+   "de": "Tannenzapfen"
+  },
+  "PineCone": {
+   "en": "Pine Cone",
+   "de": "Kieferzapfen"
+  },
+  "BeechSeeds": {
+   "en": "Beech Seeds",
+   "de": "Buchensamen"
+  },
+  "BirchSeeds": {
+   "en": "Birch Seeds",
+   "de": "Birkensamen"
+  },
+  "Acorn": {
+   "en": "Acorns",
+   "de": "Eicheln"
+  },
+  "VineberrySeeds": {
+   "en": "Vineberry Seeds",
+   "de": "Aschreben-Samen"
+  },
+  "VineGreenSeeds": {
+   "en": "Ivy Seeds",
+   "de": "Efeusamen"
+  },
+  "Stone": {
+   "en": "Stone",
+   "de": "Stein"
+  },
+  "Wood": {
+   "en": "Wood",
+   "de": "Holz"
+  },
+  "Ironpit": {
+   "en": "Iron Pit",
+   "de": "Eisenschale"
+  },
+  "ElderBark": {
+   "en": "Ancient Bark",
+   "de": "Uralte Rinde"
+  },
+  "FineWood": {
+   "en": "Finewood",
+   "de": "Edelholz"
+  },
+  "RoundLog": {
+   "en": "Corewood",
+   "de": "Kernholz"
+  },
+  "SurtlingCore": {
+   "en": "Surtling Core",
+   "de": "Surtling-Kern"
+  },
+  "piece_stonecutter": {
+   "en": "Stonecutter",
+   "de": "Steinmetz"
+  },
+  "YggdrasilWood": {
+   "en": "Yggdrasil Wood",
+   "de": "Yggdrasil-Holz"
+  },
+  "Blackwood": {
+   "en": "Ashwood",
+   "de": "Aschenholz"
+  },
+  "Coal": {
+   "en": "Coal",
+   "de": "Kohle"
+  },
+  "BlackMarble": {
+   "en": "Black Marble",
+   "de": "Schwarzer Marmor"
+  },
+  "Grausten": {
+   "en": "Grausten",
+   "de": "Grausten"
+  },
+  "Charredskull": {
+   "en": "Charred Skull",
+   "de": "Verkohlter Schädel"
+  },
+  "BoneFragments": {
+   "en": "Bone Fragments",
+   "de": "Knochenfragmente"
+  },
+  "Chain": {
+   "en": "Chain",
+   "de": "Kette"
+  },
+  "Iron": {
+   "en": "Iron",
+   "de": "Eisen"
+  },
+  "forge": {
+   "en": "Forge",
+   "de": "Schmiede"
+  },
+  "Tin": {
+   "en": "Tin",
+   "de": "Zinn"
+  },
+  "Dandelion": {
+   "en": "Dandelion",
+   "de": "Löwenzahn"
+  },
+  "Mushroom": {
+   "en": "Mushroom",
+   "de": "Pilz"
+  },
+  "Thistle": {
+   "en": "Thistle",
+   "de": "Distel"
+  },
+  "piece_workbench": {
+   "en": "Workbench",
+   "de": "Werkbank"
+  },
+  "Silver": {
+   "en": "Silver",
+   "de": "Silber"
+  },
+  "BlackMetal": {
+   "en": "Black Metal",
+   "de": "Schwarzmetall"
+  },
+  "Copper": {
+   "en": "Copper",
+   "de": "Kupfer"
+  },
+  "FlametalNew": {
+   "en": "Flametal",
+   "de": "Flammenkern"
+  },
+  "LeatherScraps": {
+   "en": "Leather Scraps",
+   "de": "Lederreste"
+  },
+  "piece_artisanstation": {
+   "en": "Artisan Table",
+   "de": "Handwerkstisch"
+  },
+  "Flint": {
+   "en": "Flint",
+   "de": "Feuerstein"
+  },
+  "DeerHide": {
+   "en": "Deer Hide",
+   "de": "Hirschfell"
+  },
+  "Bronze": {
+   "en": "Bronze",
+   "de": "Bronze"
+  },
+  "Obsidian": {
+   "en": "Obsidian",
+   "de": "Obsidian"
+  },
+  "DragonTear": {
+   "en": "Dragon Tear",
+   "de": "Drachenträne"
+  },
+  "QueenDrop": {
+   "en": "Majestic Carapace",
+   "de": "Majestätischer Panzer"
+  },
+  "SharpeningStone": {
+   "en": "Sharpening Stone",
+   "de": "Wetzstein"
+  },
+  "BlackCore": {
+   "en": "Black Core",
+   "de": "Schwarzer Kern"
+  },
+  "Sap": {
+   "en": "Sap",
+   "de": "Harz"
+  },
+  "blackforge": {
+   "en": "Black Forge",
+   "de": "Schwarzschmiede"
+  },
+  "MechanicalSpring": {
+   "en": "Mechanical Spring",
+   "de": "Mechanische Feder"
+  },
+  "CharredBone": {
+   "en": "Charred Bone",
+   "de": "Verkohlter Knochen"
+  },
+  "GemstoneRed": {
+   "en": "Bloodstone",
+   "de": "Blutstein"
+  },
+  "MorgenSinew": {
+   "en": "Morgen Sinew",
+   "de": "Morgensehne"
+  },
+  "IronNails": {
+   "en": "Iron Nails",
+   "de": "Eisennägel"
+  },
+  "Tar": {
+   "en": "Tar",
+   "de": "Teer"
+  },
+  "BronzeNails": {
+   "en": "Bronze Nails",
+   "de": "Bronzenägel"
+  },
+  "Feathers": {
+   "en": "Feathers",
+   "de": "Federn"
+  },
+  "WolfPelt": {
+   "en": "Wolf Pelt",
+   "de": "Wolfspelz"
+  },
+  "AskHide": {
+   "en": "Asksvin Hide",
+   "de": "Asksvin-Haut"
+  },
+  "LoxPelt": {
+   "en": "Lox Pelt",
+   "de": "Lox-Pelz"
+  },
+  "BarrelRings": {
+   "en": "Barrel Hoops",
+   "de": "Fassreifen"
+  },
+  "ScaleHide": {
+   "en": "Scale Hide",
+   "de": "Schuppenhaut"
+  },
+  "Resin": {
+   "en": "Resin",
+   "de": "Harz"
+  },
+  "Guck": {
+   "en": "Guck",
+   "de": "Glibber"
+  },
+  "GreydwarfEye": {
+   "en": "Greydwarf Eye",
+   "de": "Grauzwergen-Auge"
+  },
+  "Wisp": {
+   "en": "Wisp",
+   "de": "Irrlicht"
+  },
+  "WolfClaw": {
+   "en": "Fenris Claw",
+   "de": "Fenris-Klaue"
+  },
+  "CandleWick": {
+   "en": "Candle Wick",
+   "de": "Kerzendocht"
+  },
+  "ProustitePowder": {
+   "en": "Proustite Powder",
+   "de": "Proustitpulver"
+  },
+  "SulfurStone": {
+   "en": "Sulfur",
+   "de": "Schwefel"
+  },
+  "MoltenCore": {
+   "en": "Molten Core",
+   "de": "Geschmolzener Kern"
+  },
+  "CeramicPlate": {
+   "en": "Ceramic Plate",
+   "de": "Keramikplatte"
+  },
+  "BjornHide": {
+   "en": "Bear Hide",
+   "de": "Bärenfell"
+  },
+  "BjornPaw": {
+   "en": "Bear Paw",
+   "de": "Bärentatze"
+  },
+  "TrophyBjorn": {
+   "en": "Bear Trophy",
+   "de": "Bären-Trophäe"
+  },
+  "JuteRed": {
+   "en": "Red Jute",
+   "de": "Rote Jute"
+  },
+  "JuteBlue": {
+   "en": "Blue Jute",
+   "de": "Blaue Jute"
+  },
+  "Blueberries": {
+   "en": "Blueberries",
+   "de": "Blaubeeren"
+  },
+  "Raspberry": {
+   "en": "Raspberries",
+   "de": "Himbeeren"
+  },
+  "Bloodbag": {
+   "en": "Bloodbag",
+   "de": "Blutsack"
+  },
+  "Cloudberry": {
+   "en": "Cloudberries",
+   "de": "Moltebeeren"
+  },
+  "QueenBee": {
+   "en": "Queen Bee",
+   "de": "Bienenkönigin"
+  },
+  "DvergrNeedle": {
+   "en": "Dvergr Extractor",
+   "de": "Dvergr-Extraktor"
+  },
+  "Coins": {
+   "en": "Coins",
+   "de": "Münzen"
+  },
+  "Ruby": {
+   "en": "Ruby",
+   "de": "Rubin"
+  },
+  "SilverNecklace": {
+   "en": "Silver Necklace",
+   "de": "Silberhalskette"
+  },
+  "Crystal": {
+   "en": "Crystal",
+   "de": "Kristall"
+  },
+  "Thunderstone": {
+   "en": "Thunder Stone",
+   "de": "Donnerstein"
+  },
+  "Eitr": {
+   "en": "Refined Eitr",
+   "de": "Verfeinertes Eitr"
+  },
+  "piece_magetable": {
+   "en": "Galdr Table",
+   "de": "Galdr-Tisch"
+  },
+  "TrophySkeleton": {
+   "en": "Skeleton Trophy",
+   "de": "Skelett-Trophäe"
+  },
+  "CelestialFeather": {
+   "en": "Celestial Feather",
+   "de": "Himmelsfeder"
+  },
+  "TrophyAsksvin": {
+   "en": "Asksvin Trophy",
+   "de": "Asksvin-Trophäe"
+  },
+  "YagluthDrop": {
+   "en": "Torn Spirit",
+   "de": "Zwiespältiger Geist"
+  },
+  "Lantern": {
+   "en": "Dvergr Lantern",
+   "de": "Dvergr-Laterne"
+  },
+  "BarberKit": {
+   "en": "Barber Kit",
+   "de": "Barbier-Rüstzeug"
+  },
+  "TrollHide": {
+   "en": "Troll Hide",
+   "de": "Trollleder"
+  },
+  "CharredCogwheel": {
+   "en": "Charred Cogwheel",
+   "de": "Verkohltes Zahnrad"
+  },
+  "ShieldCore": {
+   "en": "Shield Core",
+   "de": "Schildkern"
+  },
+  "CharcoalResin": {
+   "en": "Charcoal Resin",
+   "de": "Holzkohleharz"
+  },
+  "Pot_Shard_Green": {
+   "en": "Pot Shard",
+   "de": "Topfscherbe"
+  },
+  "Ectoplasm": {
+   "en": "Ectoplasm",
+   "de": "Ektoplasma"
+  },
+  "AsksvinCarrionNeck": {
+   "en": "Asksvin Neck",
+   "de": "Asksvin-Hals"
+  },
+  "AsksvinCarrionPelvic": {
+   "en": "Asksvin Pelvis",
+   "de": "Asksvin-Beckenknochen"
+  },
+  "AsksvinCarrionRibcage": {
+   "en": "Asksvin Ribcage",
+   "de": "Asksvin-Brustkorb"
+  },
+  "AsksvinCarrionSkull": {
+   "en": "Asksvin Skull",
+   "de": "Asksvin-Schädel"
+  }
+ }
+}

@@ -1,4 +1,4 @@
-import type { Kreatur, Lang } from './types.ts'
+import type { Benannt, Lang } from './types.ts'
 
 /**
  * Namenssuche fuer das Eingabefeld. Gesucht wird gleichzeitig im deutschen und
@@ -19,14 +19,14 @@ export function normalisiere(s: string): string {
 }
 
 export interface SuchIndex {
-  /** Treffer zur Eingabe, Wortanfaenge zuerst. */
+  /** Treffer zur Eingabe: ganzer Name, dann Wortanfaenge, dann der Rest. */
   search(text: string, limit: number): number[]
   /** Exakter Name (beide Sprachen), oder undefined. */
   exact(text: string): number | undefined
 }
 
-export function buildSearch(kreaturen: Kreatur[]): SuchIndex {
-  const eintraege = kreaturen.map((k, i) => ({
+export function buildSearch(liste: Benannt[]): SuchIndex {
+  const eintraege = liste.map((k, i) => ({
     index: i,
     de: normalisiere(k.name.de),
     en: normalisiere(k.name.en),
@@ -36,13 +36,16 @@ export function buildSearch(kreaturen: Kreatur[]): SuchIndex {
     search(text, limit) {
       const q = normalisiere(text)
       if (q.length === 0) return []
+      // Der ganze Name zuerst: "Holz" meint das Holz, nicht den Holzpfeil.
+      const genau: number[] = []
       const anfang: number[] = []
       const mitte: number[] = []
       for (const e of eintraege) {
-        if (e.de.startsWith(q) || e.en.startsWith(q)) anfang.push(e.index)
+        if (e.de === q || e.en === q) genau.push(e.index)
+        else if (e.de.startsWith(q) || e.en.startsWith(q)) anfang.push(e.index)
         else if (e.de.includes(q) || e.en.includes(q)) mitte.push(e.index)
       }
-      return [...anfang, ...mitte].slice(0, limit)
+      return [...genau, ...anfang, ...mitte].slice(0, limit)
     },
     exact(text) {
       const q = normalisiere(text)
@@ -52,8 +55,8 @@ export function buildSearch(kreaturen: Kreatur[]): SuchIndex {
 }
 
 /** Sortierung fuer Vorschlagslisten: nach Anzeigename der gewaehlten Sprache. */
-export function sortiertNachName(kreaturen: Kreatur[], lang: Lang): number[] {
-  return kreaturen
+export function sortiertNachName(liste: Benannt[], lang: Lang): number[] {
+  return liste
     .map((_, i) => i)
-    .sort((a, b) => kreaturen[a].name[lang].localeCompare(kreaturen[b].name[lang], lang))
+    .sort((a, b) => liste[a].name[lang].localeCompare(liste[b].name[lang], lang))
 }

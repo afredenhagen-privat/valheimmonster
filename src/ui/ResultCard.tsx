@@ -1,59 +1,50 @@
 import { useState } from 'react'
+import type { Benenner, Domaene } from '../core/domain.ts'
 import type { GameState } from '../core/game.ts'
 import { buildShareText, copyToClipboard } from '../core/share.ts'
-import type { Lang } from '../core/types.ts'
+import type { Benannt, Lang } from '../core/types.ts'
 import type { LoadedData } from '../data/load.ts'
 import { ladeStatistik } from '../data/storage.ts'
-import { angriffName, biomName, faktionName, schadenName, t, typName } from '../i18n/strings.ts'
+import { domaenenName, t } from '../i18n/strings.ts'
 
 /**
- * Die Aufloesung nach der Runde: die gesuchte Kreatur mit ihren Werten, das
+ * Die Aufloesung nach der Runde: der gesuchte Eintrag mit seinen Werten, das
  * Teilen-Feld und die Bilanz. Bewusst als Karteikarte im Kabinett-Stil.
  */
 
 interface Props {
+  dom: Domaene<Benannt>
   data: LoadedData
   state: GameState
   lang: Lang
+  name: Benenner
   /** Nummer des Tagesraetsels; fehlt sie, war es eine Endlos-Runde. */
   puzzle?: number
   onNewRound: () => void
 }
 
-/** "TrollHide" liest sich als "Troll Hide" — mehr Aufbereitung braucht es nicht. */
-function dropName(prefab: string): string {
-  return prefab.replace(/([a-z])([A-Z])/g, '$1 $2').replace(/_/g, ' ')
-}
-
-export function ResultCard({ data, state, lang, puzzle, onNewRound }: Props) {
+export function ResultCard({ dom, data, state, lang, name, puzzle, onNewRound }: Props) {
   const [kopiert, setKopiert] = useState(false)
-  const ziel = data.kreaturen[state.target]
+  const ziel = data.eintraege[state.target]
   const gewonnen = state.status === 'gewonnen'
-  const stat = ladeStatistik()
+  const stat = ladeStatistik(dom.id)
 
   async function teilen(): Promise<void> {
-    const text = buildShareText(state, { lang, puzzle, url: teilURL() })
+    const text = buildShareText(state, {
+      lang,
+      // Der Kreaturen-Modus teilt wie bisher ohne Zusatz.
+      modus: dom.id === 'kreaturen' ? undefined : domaenenName(lang, dom.id),
+      puzzle,
+      url: teilURL(),
+    })
     if (await copyToClipboard(text)) {
       setKopiert(true)
       setTimeout(() => setKopiert(false), 2200)
     }
   }
 
-  const werte: [string, string][] = [
-    [t(lang, 'katBiom'), ziel.biome.map((b) => biomName(lang, b)).join(', ')],
-    [t(lang, 'katFraktion'), faktionName(lang, ziel.faction)],
-    [t(lang, 'katTyp'), typName(lang, ziel.typ)],
-    [t(lang, 'katHealth'), String(ziel.health)],
-    [t(lang, 'katTempo'), String(ziel.speed)],
-    [
-      t(lang, 'katSchwaeche'),
-      ziel.weaknesses.length > 0 ? ziel.weaknesses.map((w) => schadenName(lang, w)).join(', ') : t(lang, 'keine'),
-    ],
-    [
-      t(lang, 'katAngriff'),
-      ziel.attacks.length > 0 ? ziel.attacks.map((a) => angriffName(lang, a)).join(', ') : t(lang, 'keine'),
-    ],
-  ]
+  const werte = dom.kategorien.map((k) => [k.label(lang), k.anzeige(ziel, lang, name).join(', ')] as const)
+  const details = dom.details(ziel, lang, name)
 
   return (
     <div className="animate-aufblenden border border-linie bg-kabinett/60 p-4">
@@ -77,12 +68,12 @@ export function ResultCard({ data, state, lang, puzzle, onNewRound }: Props) {
             <dd className="text-[13px] text-knochen">{wert}</dd>
           </div>
         ))}
-        {ziel.drops.length > 0 && (
-          <div className="col-span-2">
-            <dt className="etikett">{t(lang, 'drops')}</dt>
-            <dd className="text-[13px] text-knochen">{ziel.drops.map(dropName).join(', ')}</dd>
+        {details.map((d, i) => (
+          <div key={i} className="col-span-2">
+            <dt className="etikett">{d.label}</dt>
+            <dd className="text-[13px] text-knochen">{d.text}</dd>
           </div>
-        )}
+        ))}
       </dl>
 
       <div className="mt-4 flex flex-wrap gap-2">
@@ -104,7 +95,9 @@ export function ResultCard({ data, state, lang, puzzle, onNewRound }: Props) {
 
       {stat.gespielt > 0 && (
         <div className="mt-4 border-t border-linie pt-3">
-          <p className="etikett">{t(lang, 'statistik')}</p>
+          <p className="etikett">
+            {t(lang, 'statistik')} · {domaenenName(lang, dom.id)}
+          </p>
           <p className="mt-1 text-[12px] text-flechte">
             {stat.gespielt} {t(lang, 'statGespielt')} · {stat.gewonnen} {t(lang, 'statGewonnen')} ·{' '}
             {t(lang, 'statSerie')} {stat.serie} · {t(lang, 'statBesteSerie')} {stat.besteSerie}

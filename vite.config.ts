@@ -12,7 +12,7 @@ export default defineConfig({
       manifest: {
         name: 'Valheimmonster',
         short_name: 'Valheimmonster',
-        description: 'Errate die Valheim-Kreatur anhand ihrer Eigenschaften.',
+        description: 'Errate Valheim-Kreaturen, Gegenstaende und Bauteile an ihren Eigenschaften.',
         theme_color: '#14231f',
         background_color: '#0d1a18',
         display: 'standalone',
@@ -24,9 +24,9 @@ export default defineConfig({
         ],
       },
       workbox: {
-        // Die eine Datendatei kommt mit ins Precache: das Spiel ist damit
-        // vollstaendig offline spielbar, es gibt keine Nachzuegler.
-        globPatterns: ['**/*.{js,css,html,svg,png,woff2}', 'data/kreaturen.json'],
+        // Alle drei Datendateien kommen mit ins Precache: das Spiel ist damit
+        // vollstaendig offline spielbar, auch nach einem Moduswechsel.
+        globPatterns: ['**/*.{js,css,html,svg,png,woff2}', 'data/*.json'],
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
       },
     }),

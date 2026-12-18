@@ -1,5 +1,5 @@
 import { MAX_GUESSES } from '../core/game.ts'
-import type { Lang } from '../core/types.ts'
+import type { DomaenenId, Lang } from '../core/types.ts'
 
 /**
  * Ablage im Browser. Alles bleibt auf dem Geraet, es geht nichts an einen Server.
@@ -16,6 +16,8 @@ export interface Einstellungen {
   thema: Thema
   /** Versuche je Runde. Infinity heisst ohne Limit. */
   maxGuesses: number
+  /** Zuletzt gespielter Modus. */
+  domaene: DomaenenId
 }
 
 /**
@@ -57,6 +59,15 @@ function write(key: string, value: unknown): void {
   }
 }
 
+/*
+ * Tagesergebnis und Bilanz sind je Modus getrennt. Der Kreaturen-Modus behaelt
+ * die alten Schluessel ohne Zusatz, damit die Bilanz aus der Zeit vor der
+ * Erweiterung erhalten bleibt.
+ */
+function schluessel(basis: string, dom: DomaenenId): string {
+  return dom === 'kreaturen' ? basis : basis + ':' + dom
+}
+
 export function ladeEinstellungen(): Einstellungen {
   const gespeichert = read<Partial<Einstellungen>>('settings', {})
   const browserSprache =
@@ -66,6 +77,7 @@ export function ladeEinstellungen(): Einstellungen {
     thema: gespeichert.thema ?? 'system',
     maxGuesses:
       gespeichert.maxGuesses === OHNE_LIMIT ? Infinity : (gespeichert.maxGuesses ?? MAX_GUESSES),
+    domaene: gespeichert.domaene ?? 'kreaturen',
   }
 }
 
@@ -76,22 +88,23 @@ export function speichereEinstellungen(e: Einstellungen): void {
   })
 }
 
-export function ladeTagesErgebnis(tag: string): TagesErgebnis | null {
-  const alle = read<Record<string, TagesErgebnis>>('daily', {})
+export function ladeTagesErgebnis(dom: DomaenenId, tag: string): TagesErgebnis | null {
+  const alle = read<Record<string, TagesErgebnis>>(schluessel('daily', dom), {})
   return alle[tag] ?? null
 }
 
-export function speichereTagesErgebnis(e: TagesErgebnis): void {
-  const alle = read<Record<string, TagesErgebnis>>('daily', {})
+export function speichereTagesErgebnis(dom: DomaenenId, e: TagesErgebnis): void {
+  const key = schluessel('daily', dom)
+  const alle = read<Record<string, TagesErgebnis>>(key, {})
   alle[e.tag] = e
   // Nur das letzte Jahr behalten, damit die Ablage nicht endlos waechst.
-  const schluessel = Object.keys(alle).sort()
-  for (const k of schluessel.slice(0, Math.max(0, schluessel.length - 400))) delete alle[k]
-  write('daily', alle)
+  const tage = Object.keys(alle).sort()
+  for (const k of tage.slice(0, Math.max(0, tage.length - 400))) delete alle[k]
+  write(key, alle)
 }
 
-export function ladeStatistik(): Statistik {
-  return read<Statistik>('stats', {
+export function ladeStatistik(dom: DomaenenId): Statistik {
+  return read<Statistik>(schluessel('stats', dom), {
     gespielt: 0,
     gewonnen: 0,
     serie: 0,
@@ -100,8 +113,8 @@ export function ladeStatistik(): Statistik {
   })
 }
 
-export function buchePartie(gewonnen: boolean, versuche: number): Statistik {
-  const s = ladeStatistik()
+export function buchePartie(dom: DomaenenId, gewonnen: boolean, versuche: number): Statistik {
+  const s = ladeStatistik(dom)
   s.gespielt++
   if (gewonnen) {
     s.gewonnen++
@@ -111,6 +124,6 @@ export function buchePartie(gewonnen: boolean, versuche: number): Statistik {
   } else {
     s.serie = 0
   }
-  write('stats', s)
+  write(schluessel('stats', dom), s)
   return s
 }

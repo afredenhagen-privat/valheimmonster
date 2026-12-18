@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import { dailyIndex, dayKey, puzzleNumber } from './core/daily.ts'
+import { benenner, type Domaene } from './core/domain.ts'
 import { applyGuess, createGame, GUESS_OPTIONS, type GameState } from './core/game.ts'
-import type { Lang } from './core/types.ts'
+import { DOMAENEN_IDS, type Benannt, type DomaenenId, type Lang } from './core/types.ts'
 import { loadGameData, type LoadedData } from './data/load.ts'
 import {
   buchePartie,
@@ -11,7 +12,8 @@ import {
   speichereTagesErgebnis,
   type Thema,
 } from './data/storage.ts'
-import { t } from './i18n/strings.ts'
+import { DOMAENEN } from './domains/index.ts'
+import { domaenenName, t, type Key } from './i18n/strings.ts'
 import { GuessGrid } from './ui/GuessGrid.tsx'
 import { GuessInput } from './ui/GuessInput.tsx'
 import { Konfetti } from './ui/Konfetti.tsx'
@@ -19,29 +21,69 @@ import { ResultCard } from './ui/ResultCard.tsx'
 
 type Modus = 'tag' | 'endlos'
 
-export function App() {
-  const [data, setData] = useState<LoadedData | null>(null)
-  const [fehler, setFehler] = useState(false)
+const UNTERTITEL: Record<DomaenenId, Key> = {
+  kreaturen: 'untertitelKreaturen',
+  items: 'untertitelItems',
+  bauteile: 'untertitelBauteile',
+}
+const EINGABE: Record<DomaenenId, Key> = {
+  kreaturen: 'eingabeKreaturen',
+  items: 'eingabeItems',
+  bauteile: 'eingabeBauteile',
+}
 
+export function App() {
   const anfang = useMemo(ladeEinstellungen, [])
   const [lang, setLang] = useState<Lang>(anfang.lang)
   const [thema, setThema] = useState<Thema>(anfang.thema)
   const [maxGuesses, setMaxGuesses] = useState<number>(anfang.maxGuesses)
+  const [domaeneId, setDomaeneId] = useState<DomaenenId>(anfang.domaene)
   const [modus, setModus] = useState<Modus>('tag')
-  const [state, setState] = useState<GameState | null>(null)
+
+  const dom: Domaene<Benannt> = DOMAENEN[domaeneId]
+  /*
+   * Die geladenen Daten tragen die Id ihres Modus mit sich. So ist eindeutig,
+   * ob sie zum gerade gewaehlten Modus gehoeren oder noch zum vorherigen.
+   */
+  const [geladen, setGeladen] = useState<{ id: DomaenenId; data: LoadedData } | null>(null)
+  const [fehler, setFehler] = useState(false)
+  /*
+   * Auch die Runde traegt die Id ihres Modus: Nach dem Wechsel darf das
+   * Raster keine Tipps aus dem alten Modus gegen die neuen Daten halten,
+   * die Indizes passen nicht zusammen.
+   */
+  const [runde, setRundeState] = useState<{ id: DomaenenId; state: GameState } | null>(null)
+  const state = runde?.id === dom.id ? runde.state : null
+  const setState = useCallback((s: GameState) => setRundeState({ id: s.domaene, state: s }), [])
   /*
    * Zählt die Runden. Er dient als key des Konfettis: So läuft der Wurf je
-   * Runde genau einmal, auch wenn zweimal dieselbe Kreatur gesucht war.
+   * Runde genau einmal, auch wenn zweimal dasselbe gesucht war.
    */
-  const [runde, setRunde] = useState(0)
+  const [rundenZaehler, setRundenZaehler] = useState(0)
+
+  /*
+   * Beim Moduswechsel kommt die passende Datendatei. Die alte Runde bleibt
+   * stehen, bis die neue Datei da ist — sonst flackert die Seite leer.
+   */
+  useEffect(() => {
+    let aktuell = true
+    setFehler(false)
+    loadGameData(dom).then(
+      (d) => {
+        if (aktuell) setGeladen({ id: dom.id, data: d })
+      },
+      () => {
+        if (aktuell) setFehler(true)
+      },
+    )
+    return () => {
+      aktuell = false
+    }
+  }, [dom])
 
   useEffect(() => {
-    loadGameData().then(setData, () => setFehler(true))
-  }, [])
-
-  useEffect(() => {
-    speichereEinstellungen({ lang, thema, maxGuesses })
-  }, [lang, thema, maxGuesses])
+    speichereEinstellungen({ lang, thema, maxGuesses, domaene: domaeneId })
+  }, [lang, thema, maxGuesses, domaeneId])
 
   /*
    * Die Farbwahl haengt am Wurzelelement, damit sie ohne Ausnahme fuer alles
@@ -61,34 +103,38 @@ export function App() {
     }
   }, [thema])
 
-  const starte = useCallback((d: LoadedData, m: Modus, versuche: number) => {
+  const starte = useCallback((d: Domaene<Benannt>, daten: LoadedData, m: Modus, versuche: number) => {
     const index =
       m === 'tag'
-        ? dailyIndex(dayKey(), d.kreaturen.length)
-        : Math.floor(Math.random() * d.kreaturen.length)
-    setState(createGame(index, versuche))
-    setRunde((n) => n + 1)
-  }, [])
+        ? dailyIndex(dayKey(), daten.eintraege.length, d.salz)
+        : Math.floor(Math.random() * daten.eintraege.length)
+    setState(createGame(d.id, index, versuche))
+    setRundenZaehler((n) => n + 1)
+  }, [setState])
 
   /*
    * Eine andere Versuchszahl mitten in der Runde waere mehrdeutig: Wer schon
    * acht Mal geraten hat und auf sechs stellt, haette rueckwirkend verloren.
-   * Es beginnt deshalb eine neue Runde, wie in der ganzen Reihe.
+   * Es beginnt deshalb eine neue Runde, wie in der ganzen Reihe. Dasselbe
+   * gilt fuer den Moduswechsel — jeder Modus hat sein eigenes Raetsel.
    */
+  const data = geladen?.id === dom.id ? geladen.data : null
   useEffect(() => {
-    if (data) starte(data, modus, maxGuesses)
-  }, [data, modus, maxGuesses, starte])
+    if (data) starte(dom, data, modus, maxGuesses)
+  }, [dom, data, modus, maxGuesses, starte])
 
   // Tagesergebnis festhalten, damit es nach dem Neuladen erhalten bleibt.
   useEffect(() => {
     if (!state || modus !== 'tag' || state.status === 'laeuft') return
-    speichereTagesErgebnis({
+    speichereTagesErgebnis(dom.id, {
       tag: dayKey(),
       gewonnen: state.status === 'gewonnen',
       versuche: state.guesses.length,
     })
-    buchePartie(state.status === 'gewonnen', state.guesses.length)
-  }, [state, modus])
+    buchePartie(dom.id, state.status === 'gewonnen', state.guesses.length)
+  }, [state, modus, dom])
+
+  const name = useMemo(() => benenner(lang, data?.namen), [lang, data])
 
   if (fehler) {
     return (
@@ -105,6 +151,7 @@ export function App() {
     )
   }
 
+  // Daten oder Runde fehlen noch, oder die Daten gehoeren noch zum alten Modus.
   if (!data || !state) {
     return (
       <Zentriert>
@@ -114,12 +161,12 @@ export function App() {
   }
 
   const fertig = state.status !== 'laeuft'
-  const schonGespielt = modus === 'tag' ? ladeTagesErgebnis(dayKey()) : null
+  const schonGespielt = modus === 'tag' ? ladeTagesErgebnis(dom.id, dayKey()) : null
   const ohneLimit = !Number.isFinite(state.maxGuesses)
 
   return (
-    <div className="mx-auto flex min-h-dvh w-full max-w-3xl flex-col gap-5 p-4 lg:p-8">
-      {state.status === 'gewonnen' && <Konfetti key={runde} />}
+    <div className="mx-auto flex min-h-dvh w-full max-w-4xl flex-col gap-5 p-4 lg:p-8">
+      {state.status === 'gewonnen' && <Konfetti key={rundenZaehler} />}
 
       <header className="border-b border-linie pb-4">
         <div className="flex items-start justify-between gap-3">
@@ -127,8 +174,8 @@ export function App() {
             <h1 className="font-tafel text-[28px] leading-none tracking-tight text-knochen">
               {t(lang, 'titel')}
             </h1>
-            <p className="mt-1.5 max-w-[30ch] font-tafel text-[13px] italic leading-snug text-flechte">
-              {t(lang, 'untertitel')}
+            <p className="mt-1.5 max-w-[34ch] font-tafel text-[13px] italic leading-snug text-flechte">
+              {t(lang, UNTERTITEL[dom.id])}
             </p>
           </div>
           <div className="flex shrink-0 gap-1.5">
@@ -148,6 +195,16 @@ export function App() {
               {t(lang, 'sprache')}
             </button>
           </div>
+        </div>
+
+        {/* Die drei Spielmodi: was geraten wird. */}
+        <div className="mt-4">
+          <Segmente
+            werte={DOMAENEN_IDS}
+            aktiv={domaeneId}
+            beschriften={(id) => domaenenName(lang, id)}
+            waehlen={setDomaeneId}
+          />
         </div>
       </header>
 
@@ -191,7 +248,8 @@ export function App() {
             data={data}
             state={state}
             lang={lang}
-            onGuess={(kreatur) => setState(applyGuess(state, data, kreatur))}
+            platzhalter={EINGABE[dom.id]}
+            onGuess={(eintrag) => setState(applyGuess(state, dom, data, eintrag))}
           />
           <div className="flex items-center justify-between gap-3">
             <span className="etikett">
@@ -206,15 +264,20 @@ export function App() {
 
       {fertig && (
         <ResultCard
+          dom={dom}
           data={data}
           state={state}
           lang={lang}
+          name={name}
           puzzle={modus === 'tag' ? puzzleNumber(dayKey()) : undefined}
-          onNewRound={() => starte(data, 'endlos', maxGuesses)}
+          onNewRound={() => {
+            setModus('endlos')
+            starte(dom, data, 'endlos', maxGuesses)
+          }}
         />
       )}
 
-      <GuessGrid data={data} state={state} lang={lang} />
+      <GuessGrid dom={dom} data={data} state={state} lang={lang} name={name} />
 
       <footer className="mt-auto border-t border-linie pt-4 font-etikett text-[10px] leading-relaxed text-flechte/60">
         <p>{t(lang, 'datenstand', { datum: data.meta.builtAt })}</p>
