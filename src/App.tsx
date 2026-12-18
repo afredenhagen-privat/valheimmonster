@@ -15,6 +15,7 @@ import { t } from './i18n/strings.ts'
 import { GuessGrid } from './ui/GuessGrid.tsx'
 import { GuessInput } from './ui/GuessInput.tsx'
 import { Konfetti } from './ui/Konfetti.tsx'
+import { HubLink } from './ui/HubLink.tsx'
 import { ResultCard } from './ui/ResultCard.tsx'
 
 type Modus = 'tag' | 'endlos'
@@ -122,6 +123,7 @@ export function App() {
       {state.status === 'gewonnen' && <Konfetti key={runde} />}
 
       <header className="border-b border-linie pb-4">
+        <HubLink className="etikett mb-2 inline-block py-1 transition hover:text-knochen" />
         <div className="flex items-start justify-between gap-3">
           <div>
             <h1 className="font-tafel text-[28px] leading-none tracking-tight text-knochen">
