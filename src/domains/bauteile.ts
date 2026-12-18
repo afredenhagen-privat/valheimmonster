@@ -45,14 +45,14 @@ export const BAUTEILE: Domaene<Bauteil> = {
       key: 'haltbarkeit',
       art: 'zahl',
       wert: (b) => b.haltbarkeit,
-      anzeige: (b) => [zahl(b.haltbarkeit)],
+      anzeige: (b, lang) => [zahl(b.haltbarkeit, lang)],
       label: (lang) => t(lang, 'katHaltbarkeit'),
     },
     {
       key: 'komfort',
       art: 'zahl',
       wert: (b) => b.komfort,
-      anzeige: (b) => [zahl(b.komfort)],
+      anzeige: (b, lang) => [zahl(b.komfort, lang)],
       label: (lang) => t(lang, 'katKomfort'),
     },
     {

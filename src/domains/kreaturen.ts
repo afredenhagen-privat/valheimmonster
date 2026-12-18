@@ -38,14 +38,14 @@ export const KREATUREN: Domaene<Kreatur> = {
       key: 'health',
       art: 'zahl',
       wert: (k) => k.health,
-      anzeige: (k) => [zahl(k.health)],
+      anzeige: (k, lang) => [zahl(k.health, lang)],
       label: (lang) => t(lang, 'katHealth'),
     },
     {
       key: 'speed',
       art: 'zahl',
       wert: (k) => k.speed,
-      anzeige: (k) => [zahl(k.speed)],
+      anzeige: (k, lang) => [zahl(k.speed, lang)],
       label: (lang) => t(lang, 'katTempo'),
     },
     {

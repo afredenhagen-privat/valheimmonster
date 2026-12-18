@@ -75,14 +75,14 @@ export const ITEMS: Domaene<Item> = {
       key: 'gewicht',
       art: 'zahl',
       wert: (i) => i.gewicht,
-      anzeige: (i) => [zahl(i.gewicht)],
+      anzeige: (i, lang) => [zahl(i.gewicht, lang)],
       label: (lang) => t(lang, 'katGewicht'),
     },
     {
       key: 'stapel',
       art: 'zahl',
       wert: (i) => i.stapel,
-      anzeige: (i) => [zahl(i.stapel)],
+      anzeige: (i, lang) => [zahl(i.stapel, lang)],
       label: (lang) => t(lang, 'katStapel'),
     },
     {

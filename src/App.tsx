@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react'
 import { dailyIndex, dayKey, puzzleNumber } from './core/daily.ts'
 import { benenner, type Domaene } from './core/domain.ts'
 import { applyGuess, createGame, GUESS_OPTIONS, type GameState } from './core/game.ts'
+import { aktualisiereRunde, merkeRunde, passendeRunde, type Modus, type Runden } from './core/runden.ts'
 import { DOMAENEN_IDS, type Benannt, type DomaenenId, type Lang } from './core/types.ts'
 import { loadGameData, type LoadedData } from './data/load.ts'
 import {
@@ -19,8 +20,6 @@ import { GuessInput } from './ui/GuessInput.tsx'
 import { Konfetti } from './ui/Konfetti.tsx'
 import { HubLink } from './ui/HubLink.tsx'
 import { ResultCard } from './ui/ResultCard.tsx'
-
-type Modus = 'tag' | 'endlos'
 
 const UNTERTITEL: Record<DomaenenId, Key> = {
   kreaturen: 'untertitelKreaturen',
@@ -49,13 +48,13 @@ export function App() {
   const [geladen, setGeladen] = useState<{ id: DomaenenId; data: LoadedData } | null>(null)
   const [fehler, setFehler] = useState(false)
   /*
-   * Auch die Runde traegt die Id ihres Modus: Nach dem Wechsel darf das
-   * Raster keine Tipps aus dem alten Modus gegen die neuen Daten halten,
-   * die Indizes passen nicht zusammen.
+   * Jeder Spielmodus behaelt seine eigene Runde (core/runden.ts): Wer kurz
+   * zu den Bauteilen wechselt, findet beim Zurueckkommen seine Item-Tipps
+   * wieder. Die Runde traegt die Id ihres Modus, so haelt das Raster nie
+   * Tipps aus dem einen Modus gegen die Daten des anderen.
    */
-  const [runde, setRundeState] = useState<{ id: DomaenenId; state: GameState } | null>(null)
-  const state = runde?.id === dom.id ? runde.state : null
-  const setState = useCallback((s: GameState) => setRundeState({ id: s.domaene, state: s }), [])
+  const [runden, setRunden] = useState<Runden>({})
+  const state = passendeRunde(runden, dom.id, modus, maxGuesses, dayKey())
   /*
    * Zählt die Runden. Er dient als key des Konfettis: So läuft der Wurf je
    * Runde genau einmal, auch wenn zweimal dasselbe gesucht war.
@@ -109,31 +108,40 @@ export function App() {
       m === 'tag'
         ? dailyIndex(dayKey(), daten.eintraege.length, d.salz)
         : Math.floor(Math.random() * daten.eintraege.length)
-    setState(createGame(d.id, index, versuche))
+    setRunden((r) => merkeRunde(r, m, createGame(d.id, index, versuche), dayKey()))
     setRundenZaehler((n) => n + 1)
-  }, [setState])
+  }, [])
 
   /*
    * Eine andere Versuchszahl mitten in der Runde waere mehrdeutig: Wer schon
    * acht Mal geraten hat und auf sechs stellt, haette rueckwirkend verloren.
    * Es beginnt deshalb eine neue Runde, wie in der ganzen Reihe. Dasselbe
-   * gilt fuer den Moduswechsel — jeder Modus hat sein eigenes Raetsel.
+   * gilt fuer Tagesraetsel/Endlos. Der Wechsel zwischen Kreaturen, Items und
+   * Bauteilen dagegen holt die gemerkte Runde des Modus zurueck.
    */
   const data = geladen?.id === dom.id ? geladen.data : null
+  const hatRunde = state !== null
   useEffect(() => {
-    if (data) starte(dom, data, modus, maxGuesses)
-  }, [dom, data, modus, maxGuesses, starte])
+    if (data && !hatRunde) starte(dom, data, modus, maxGuesses)
+  }, [dom, data, modus, maxGuesses, starte, hatRunde])
 
-  // Tagesergebnis festhalten, damit es nach dem Neuladen erhalten bleibt.
-  useEffect(() => {
-    if (!state || modus !== 'tag' || state.status === 'laeuft') return
+  /*
+   * Ein Tipp. Endet damit das Tagesraetsel, wird das Ergebnis genau hier
+   * festgehalten und gebucht — nicht in einem Effekt, der beim Zurueckwechseln
+   * zu einer fertigen Runde ein zweites Mal liefe.
+   */
+  const rate = (vorher: GameState, eintrag: number) => {
+    if (!data) return
+    const nachher = applyGuess(vorher, dom, data, eintrag)
+    setRunden((r) => aktualisiereRunde(r, nachher))
+    if (modus !== 'tag' || vorher.status !== 'laeuft' || nachher.status === 'laeuft') return
     speichereTagesErgebnis(dom.id, {
       tag: dayKey(),
-      gewonnen: state.status === 'gewonnen',
-      versuche: state.guesses.length,
+      gewonnen: nachher.status === 'gewonnen',
+      versuche: nachher.guesses.length,
     })
-    buchePartie(dom.id, state.status === 'gewonnen', state.guesses.length)
-  }, [state, modus, dom])
+    buchePartie(dom.id, nachher.status === 'gewonnen', nachher.guesses.length)
+  }
 
   const name = useMemo(() => benenner(lang, data?.namen), [lang, data])
 
@@ -251,7 +259,7 @@ export function App() {
             state={state}
             lang={lang}
             platzhalter={EINGABE[dom.id]}
-            onGuess={(eintrag) => setState(applyGuess(state, dom, data, eintrag))}
+            onGuess={(eintrag) => rate(state, eintrag)}
           />
           <div className="flex items-center justify-between gap-3">
             <span className="etikett">
